@@ -48,5 +48,10 @@
 - Focused business-establishments job `f3b14221-4cf` completed successfully but failed the core claim under Qwen2.5-1.5B: LME Spearman was -0.306 versus text-output Spearman 0.101.
 - Began scaling only the model resource to Qwen2.5-7B-Instruct, closer to the paper's 8B setting, while keeping the LME algorithm and focused variable fixed.
 
+### [2026-05-26 18:32] - method_runs
+- Reviewed the latest reported completion and confirmed it was the already documented Qwen2.5-1.5B focused run, not the intended 7B follow-up.
+- Hardened the job script to assert the Qwen2.5-7B model files before execution and verify `run_metadata.json` after method execution.
+- Reduced the 7B batch size to 4 to lower memory pressure on the GPU test node.
+
 ## Stop Justification
 - Completed at milestone `method_runs`.

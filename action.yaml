@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: method_runs
-notes: "Run the focused business-establishments compact benchmark with Qwen2.5-7B-Instruct, keeping the LME algorithm fixed while scaling the model toward the paper's 8B setting."
+notes: "Run the hardened focused business-establishments benchmark with Qwen2.5-7B-Instruct; the script asserts 7B files and verifies run metadata before evaluation."

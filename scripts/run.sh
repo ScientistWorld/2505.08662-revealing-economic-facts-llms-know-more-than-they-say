@@ -14,11 +14,32 @@ export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 
+MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
+OUTPUT_DIR="method/outputs/core"
+
+echo "Run script revision: qwen25-7b-business-v2"
+echo "Requested model path: ${MODEL_PATH}"
+test -f "${MODEL_PATH}/config.json"
+test -f "${MODEL_PATH}/model.safetensors.index.json"
+
 python3 data/build_county_dataset.py --max-counties 450
 python3 method/lme_county.py \
-  --model-path data/downloads/Qwen2.5-7B-Instruct \
+  --model-path "${MODEL_PATH}" \
   --limit-variables business_establishments_per_100k \
-  --batch-size 8 \
+  --batch-size 4 \
   --max-new-tokens 10 \
-  --output-dir method/outputs/core
-bash scripts/evaluate.sh method/outputs/core/predictions.csv
+  --output-dir "${OUTPUT_DIR}"
+
+python3 - <<'PY'
+import json
+from pathlib import Path
+
+metadata = json.loads(Path("method/outputs/core/run_metadata.json").read_text())
+expected = "data/downloads/Qwen2.5-7B-Instruct"
+actual = metadata.get("model_path")
+if actual != expected:
+    raise SystemExit(f"Expected model_path {expected!r}, got {actual!r}")
+print(f"Verified method metadata model_path={actual}", flush=True)
+PY
+
+bash scripts/evaluate.sh "${OUTPUT_DIR}/predictions.csv"

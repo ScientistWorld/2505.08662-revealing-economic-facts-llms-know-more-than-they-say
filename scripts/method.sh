@@ -12,10 +12,13 @@ export PYTHONDONTWRITEBYTECODE=1
 cd /home/user
 
 if [ "$#" -eq 0 ]; then
+  MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
+  test -f "${MODEL_PATH}/config.json"
+  echo "Running default LME method with ${MODEL_PATH}"
   python3 method/lme_county.py \
-    --model-path data/downloads/Qwen2.5-7B-Instruct \
+    --model-path "${MODEL_PATH}" \
     --limit-variables business_establishments_per_100k \
-    --batch-size 8 \
+    --batch-size 4 \
     --max-new-tokens 10
 else
   python3 method/lme_county.py "$@"

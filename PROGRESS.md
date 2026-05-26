@@ -38,11 +38,17 @@ Qwen2.5-1.5B LME failed on this paper-aligned variable as well: LME Spearman was
 -0.306 versus text-output Spearman 0.101. This blocks `core_claim` for the
 small-model compact setting.
 
+The latest job notification for `f3b14221-4cf` was a duplicate/late report of
+that same 1.5B run. The prepared 7B follow-up had not yet produced fresh
+artifacts, so the next submission explicitly checks the 7B files before running
+and verifies that `run_metadata.json` records the 7B model path.
+
 ## Remaining
 
 - Run the focused business-establishments benchmark with Qwen2.5-7B-Instruct,
   scaling the language model toward the paper's 8B resource setting while
-  keeping the LME procedure unchanged.
+  keeping the LME procedure unchanged. The next run uses batch size 4 and a
+  metadata assertion so stale 1.5B artifacts cannot be mistaken for this test.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
