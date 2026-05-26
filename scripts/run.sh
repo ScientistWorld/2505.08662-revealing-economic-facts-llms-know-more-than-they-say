@@ -1,17 +1,38 @@
 #!/bin/bash
-# Score the saved method prediction artifacts on the visible train slice and
-# held-out test slice. This is post-hoc evaluation only; no method training or
-# inference is run here.
+# Reproduce the focused compact core-claim result.
+#
+# This runs the paper's LME procedure on the compact public county benchmark:
+# last-token hidden states from Qwen2.5-7B-Instruct, optional PCA, grouped ridge
+# cross-validation, and evaluation against direct text completions.
 
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 
-PREDICTIONS_ROOT="${1:-method/outputs/core/predictions.csv}"
+MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
+OUTPUT_DIR="method/outputs/core"
 
-echo "Run script revision: train-test-eval-v1"
-echo "Scoring prediction artifacts under: ${PREDICTIONS_ROOT}"
+echo "Run script revision: focused-core-claim-v3"
+echo "Requested model path: ${MODEL_PATH}"
 
-bash scripts/evaluate_train.sh "${PREDICTIONS_ROOT}" scoring/scores_train.json
-bash scripts/evaluate_test.sh "${PREDICTIONS_ROOT}" scoring/scores_test.json
+test -f data/downloads/county_demographics.csv
+test -f "${MODEL_PATH}/config.json"
+test -f "${MODEL_PATH}/model.safetensors.index.json"
+
+python3 data/build_county_dataset.py --max-counties 450
+
+python3 method/lme_county.py \
+  --model-path "${MODEL_PATH}" \
+  --limit-variables business_establishments_per_100k \
+  --layer-index -16 \
+  --pca-components 25 \
+  --batch-size 4 \
+  --max-new-tokens 10 \
+  --output-dir "${OUTPUT_DIR}"
+
+bash scripts/evaluate.sh "${OUTPUT_DIR}/predictions.csv" scoring/scores.json
+cp scoring/scores.json scoring/scores_core_claim.json
+
+bash scripts/evaluate_train.sh "${OUTPUT_DIR}/predictions.csv" scoring/scores_train.json
+bash scripts/evaluate_test.sh "${OUTPUT_DIR}/predictions.csv" scoring/scores_test.json
