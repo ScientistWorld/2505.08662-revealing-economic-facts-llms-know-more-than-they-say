@@ -71,6 +71,9 @@ with the same compact experiment keys.
 - To improve the compact benchmark, tune layer selection and regularization on
   held-out groups, especially for the income and home-value variables where
   direct text is currently strong.
+- Current next job sweeps Qwen2.5-7B hidden-state layers `-16`, `-12`, `-8`,
+  and `-4` on the six-variable compact benchmark while reusing the existing
+  direct-text baseline, then writes per-layer score files and a layer summary.
 
 ## Issues
 
