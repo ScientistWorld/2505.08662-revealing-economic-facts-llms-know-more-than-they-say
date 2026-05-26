@@ -13,8 +13,9 @@
 # Usage:
 #   bash scripts/baseline.sh <name>
 
-set -e
+set -euo pipefail
 
 cd /home/user
 
-# TODO: run baseline
+PREDICTIONS="${1:-method/outputs/core/predictions.csv}"
+python eval/evaluate_county.py --predictions "$PREDICTIONS" --output scoring/scores.json

@@ -2,36 +2,33 @@
 
 ## What Works
 
-<!-- What has been successfully reproduced so far. -->
+- Implemented the paper's LME pipeline: completion prompts, last-token hidden
+  states, grouped ridge cross-validation, and Spearman scoring against parsed
+  text completions.
+- Verified download URLs for the public county dataset and Qwen model metadata.
+- Linked the already cached Qwen2.5-1.5B-Instruct weights into
+  `data/downloads/` for no-internet compute jobs.
 
 ## Results
 
-<!-- Reproduced numbers compared to the paper's reported numbers. -->
+No compute result yet. The first submitted job will run the compact
+county-statistics benchmark and write `scoring/scores.json`.
 
 ## Remaining
 
-<!-- What still needs to be done to reach higher milestones. -->
+- Run the GPU smoke job and inspect whether LME beats direct text output.
+- If the result supports the core claim, package wrap-up scoring docs and submit
+  a broader run over all compact benchmark variables.
 
 ## Issues
 
-<!-- Blockers, bugs, or difficulties encountered. -->
+Local Python lacks pandas/torch, so processing and model execution are deferred
+to the container job after `environment/setup.sh` installs dependencies.
 
 ## Deviations from Paper
 
-<!-- Do not edit this section unless you deviated from the paper's original setup.
-     For each deviation, document: what the paper used, what you substituted, and why.
-
-     ACCEPTABLE deviations (data/resource/scale substitutions — milestones still valid):
-       - Replaced a proprietary dataset with a public one
-       - Used a smaller model of the same architecture
-       - Scaled down training (fewer epochs, smaller batch)
-       - Used a different library for the same algorithm
-
-     UNACCEPTABLE deviations (algorithm substitutions — milestones above 'none' are void):
-       - Replaced the paper's algorithm with a fundamentally different one
-       - Wrote a generic model trained to approximate the method's outputs
-         instead of implementing the method's computational steps
-
-     The test: could someone reading your code identify which algorithm from
-     the paper you implemented? If not, you replaced the method. -->
-
+- The paper's main result uses Llama 3 8B on an assembled 2019 US-county dataset.
+  This first reproduction uses cached Qwen2.5-1.5B-Instruct and the public
+  CORGIS county demographics CSV to fit the budget and avoid gated/multi-source
+  dataset assembly. The algorithm is unchanged: LLM hidden states plus ridge
+  grouped CV, compared against direct text output.

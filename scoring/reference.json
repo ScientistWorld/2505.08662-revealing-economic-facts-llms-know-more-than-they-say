@@ -1,0 +1,27 @@
+{
+  "experiments": {
+    "county_statistics_core": {
+      "description": "US county statistics, grouped cross-validation, mean Spearman correlation across the paper's nine US county variables from Table AIII.",
+      "weight": 1.0,
+      "primary_metric": "mean_spearman",
+      "metrics": {
+        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0},
+        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5},
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1}
+      },
+      "results": {
+        "llama3_8b_text_output": {
+          "type": "baseline",
+          "mean_spearman": 0.5311111111111111,
+          "text_response_rate": 1.0
+        },
+        "llama3_8b_lme": {
+          "type": "proposed",
+          "mean_spearman": 0.6922222222222222,
+          "spearman_gain_vs_text": 0.1611111111111111,
+          "text_response_rate": 1.0
+        }
+      }
+    }
+  }
+}

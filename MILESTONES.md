@@ -15,7 +15,9 @@
 
 ## Progress Log
 
-<!-- Write your progress here -->
+### [2026-05-26 05:35] - none
+- Read the paper and identified the core LME procedure.
+- Implemented method/evaluation scripts and prepared a first GPU smoke job.
 
 ## Stop Justification
-- Completed at milestone `none`.
+- Not stopped.
