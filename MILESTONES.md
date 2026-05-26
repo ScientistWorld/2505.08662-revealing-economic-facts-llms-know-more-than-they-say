@@ -4,6 +4,16 @@
 
 ## Progress Log
 
+### [2026-05-26 19:06] - core_claim_plus
+- Continuation audit confirmed the implementation is a real LME reproduction,
+  not a surrogate: it extracts last-token hidden states, trains grouped ridge
+  probes, and scores saved predictions independently in `eval/`.
+- Verified `bash scripts/evaluate.sh method/outputs/core/predictions.csv`
+  works standalone and `python3 validate.py --compare` passes.
+- Fixed `scripts/reproduce.sh` so the compute-side reproduction no longer calls
+  the internet-dependent download script; it now checks that required local data
+  and model files already exist before running the method.
+
 ### [2026-05-26 19:01] - core_claim_plus
 - Confirmed the implementation performs the paper's actual LME computation:
   last-token hidden states, grouped ridge cross-validation, alpha tuning, and

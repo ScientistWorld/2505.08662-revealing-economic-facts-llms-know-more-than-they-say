@@ -89,6 +89,12 @@ defaults now run the focused Qwen2.5-7B, layer `-16`, PCA-25 configuration and
 write `scoring/scores.json`, so future jobs reproduce the selected core-claim
 path directly.
 
+Continuation audit on 2026-05-26 re-ran the structural validator and standalone
+evaluation path. The audit found one deliverable issue: `scripts/reproduce.sh`
+called `scripts/download.sh`, which would fail or hang on no-internet compute
+nodes. The script now treats downloads as a precondition, checks for the compact
+county data and Qwen2.5-7B config, and then runs `scripts/method.sh`.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable

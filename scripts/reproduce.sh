@@ -7,7 +7,8 @@
 #
 # Assumes:
 #   - Container is built (environment/container.sif)
-#   - Data and models are downloaded (via scripts/download.sh)
+#   - Data and models were already downloaded on an internet-enabled node via
+#     scripts/download.sh
 #   - Working directory is /home/user
 #
 # This is the "gold standard" reproduction — 
@@ -19,5 +20,7 @@ export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 
-bash scripts/download.sh
+test -f data/processed/county_economic.csv
+test -f data/processed/county_variables.csv
+test -f data/downloads/Qwen2.5-7B-Instruct/config.json
 bash scripts/method.sh
