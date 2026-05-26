@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: none
-notes: "GPU smoke test for the LME pipeline: build compact county data, extract Qwen hidden states/text outputs for three variables, run grouped ridge CV, and write scores.json."
+notes: "Retry GPU smoke test after fixing missing python command: build compact county data, extract Qwen hidden states/text outputs for three variables, run grouped ridge CV, and write scores.json."
