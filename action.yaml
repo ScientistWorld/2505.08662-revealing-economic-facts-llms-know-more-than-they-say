@@ -5,4 +5,4 @@ action: submit
 gpus: 1
 test: false
 milestone: core_claim_plus
-notes: "Run Qwen2.5-7B LME layer sweep on the compact six-variable county benchmark, reusing the existing direct-text baseline, to try to strengthen the multivariable core-claim result."
+notes: "Run Qwen2.5-7B PCA robustness sweep on layers -16 and -4 with 25/50/100 components to address ridge ill-conditioning and test whether the paper's PCA variant strengthens the compact benchmark."

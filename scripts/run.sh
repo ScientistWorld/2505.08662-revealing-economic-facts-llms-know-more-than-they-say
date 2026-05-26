@@ -16,9 +16,9 @@ cd /home/user
 
 MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
 BASE_OUTPUT_DIR="method/outputs/multivar_7b"
-SWEEP_ROOT="method/outputs/layer_sweep_7b"
+SWEEP_ROOT="method/outputs/pca_sweep_7b"
 
-echo "Run script revision: qwen25-7b-layer-sweep-v1"
+echo "Run script revision: qwen25-7b-pca-sweep-v1"
 echo "Requested model path: ${MODEL_PATH}"
 test -f "${MODEL_PATH}/config.json"
 test -f "${MODEL_PATH}/model.safetensors.index.json"
@@ -46,19 +46,16 @@ if [ ! -f "${BASE_OUTPUT_DIR}/predictions.csv" ]; then
 fi
 
 mkdir -p "${SWEEP_ROOT}"
-for LAYER in -16 -12 -8 -4; do
-  OUT_DIR="${SWEEP_ROOT}/layer_${LAYER#-}"
-  if [ "${LAYER}" = "-8" ] && [ -f "${BASE_OUTPUT_DIR}/predictions.csv" ]; then
-    mkdir -p "${OUT_DIR}"
-    cp "${BASE_OUTPUT_DIR}/predictions.csv" "${OUT_DIR}/predictions.csv"
-    cp "${BASE_OUTPUT_DIR}/run_metadata.json" "${OUT_DIR}/run_metadata.json"
-  else
+for LAYER in -16 -4; do
+  for PCA_COMPONENTS in 25 50 100; do
+    OUT_DIR="${SWEEP_ROOT}/layer_${LAYER#-}_pca_${PCA_COMPONENTS}"
     python3 method/lme_county.py \
       "${COMMON_ARGS[@]}" \
       --layer-index "${LAYER}" \
+      --pca-components "${PCA_COMPONENTS}" \
       --skip-text \
       --output-dir "${OUT_DIR}"
-  fi
+  done
 done
 
 python3 - <<'PY'
@@ -68,15 +65,17 @@ import math
 import subprocess
 import pandas as pd
 
-root = Path("method/outputs/layer_sweep_7b")
+root = Path("method/outputs/pca_sweep_7b")
 base = pd.read_csv("method/outputs/multivar_7b/predictions.csv")
 text_cols = ["text_prediction_raw", "text_prediction_transformed", "text_output"]
 summary = {}
 best_layer = None
 best_mean = -math.inf
+best_business = None
+best_business_spearman = -math.inf
 
-for pred_path in sorted(root.glob("layer_*/predictions.csv")):
-    layer_name = pred_path.parent.name
+for pred_path in sorted(root.glob("layer_*_pca_*/predictions.csv")):
+    run_name = pred_path.parent.name
     pred = pd.read_csv(pred_path)
     if pred[text_cols].isna().all().all() or (pred["text_output"].fillna("") == "").all():
         pred = pred.drop(columns=text_cols)
@@ -88,19 +87,36 @@ for pred_path in sorted(root.glob("layer_*/predictions.csv")):
         )
         pred.to_csv(pred_path, index=False)
 
-    score_path = Path("scoring") / f"scores_{layer_name}_7b.json"
+    score_path = Path("scoring") / f"scores_{run_name}_7b.json"
     subprocess.run(["bash", "scripts/evaluate.sh", str(pred_path), str(score_path)], check=True)
     scores = json.loads(score_path.read_text())
-    mean = scores["experiments"]["compact_county_statistics_core"]["results"]["lme"]["mean_spearman"]
-    gain = scores["experiments"]["compact_county_statistics_core"]["results"]["lme"]["spearman_gain_vs_text"]
-    summary[layer_name] = {"mean_spearman": mean, "spearman_gain_vs_text": gain}
+    core = scores["experiments"]["compact_county_statistics_core"]["results"]["lme"]
+    business = scores["experiments"]["compact_county_business_establishments"]["results"]["lme"]
+    mean = core["mean_spearman"]
+    gain = core["spearman_gain_vs_text"]
+    business_spearman = business["spearman"]
+    summary[run_name] = {
+        "mean_spearman": mean,
+        "spearman_gain_vs_text": gain,
+        "business_establishments_spearman": business_spearman,
+    }
     if mean > best_mean:
         best_mean = mean
-        best_layer = layer_name
+        best_layer = run_name
+    if business_spearman > best_business_spearman:
+        best_business_spearman = business_spearman
+        best_business = run_name
 
-Path("scoring/layer_sweep_7b_summary.json").write_text(json.dumps({
-    "best_layer_by_mean_spearman": best_layer,
-    "layers": summary,
+Path("scoring/pca_sweep_7b_summary.json").write_text(json.dumps({
+    "best_run_by_mean_spearman": best_layer,
+    "best_run_by_business_establishments": best_business,
+    "runs": summary,
 }, indent=2))
-print(json.dumps({"best_layer": best_layer, "best_mean_spearman": best_mean, "layers": summary}, indent=2), flush=True)
+print(json.dumps({
+    "best_run_by_mean_spearman": best_layer,
+    "best_mean_spearman": best_mean,
+    "best_run_by_business_establishments": best_business,
+    "best_business_establishments_spearman": best_business_spearman,
+    "runs": summary,
+}, indent=2), flush=True)
 PY

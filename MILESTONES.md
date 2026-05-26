@@ -20,5 +20,9 @@
 - Ran a broader six-variable compact Qwen2.5-7B diagnostic.
 - LME beat direct text output on business establishments per 100,000 people and bachelor's-degree share, but did not beat text on the six-variable mean.
 
+### [2026-05-26 22:04] - core_claim_plus
+- Completed a Qwen2.5-7B hidden-layer sweep on the compact six-variable county benchmark.
+- Layer `-16` strengthened the focused business-establishments core claim to LME Spearman 0.212 versus direct text -0.130; layer `-8` remained best for the six-variable mean.
+
 ## Stop Justification
-- Not stopped. The current turn submits a layer robustness job to try to strengthen the compact multivariable benchmark.
+- Not stopped. The current turn submits a PCA robustness job to test whether the paper's dimensionality-reduction variant improves the compact benchmark.

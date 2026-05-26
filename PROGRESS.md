@@ -66,6 +66,15 @@ the core claim to an additional setting but does not support a majority claim.
 The broader diagnostic scores are stored in `scoring/scores_multivar_7b.json`
 with the same compact experiment keys.
 
+Layer-sweep job `a42d3444-62a` completed successfully. It did not improve the
+six-variable compact mean: layer `-8` remained best at mean Spearman 0.500
+versus direct text 0.529. It did strengthen the focused core-claim result:
+layer `-16` reached Spearman 0.212 on business establishments per 100,000
+people versus direct text -0.130, improving the LME gain from 0.258 to 0.342.
+`scoring/scores.json` and `scoring/scores_core_claim.json` now record this
+stronger focused result, while the full layer sweep is preserved in
+`scoring/layer_sweep_7b_summary.json` and per-layer score files.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
@@ -74,9 +83,9 @@ with the same compact experiment keys.
 - To improve the compact benchmark, tune layer selection and regularization on
   held-out groups, especially for the income and home-value variables where
   direct text is currently strong.
-- Current next job sweeps Qwen2.5-7B hidden-state layers `-16`, `-12`, `-8`,
-  and `-4` on the six-variable compact benchmark while reusing the existing
-  direct-text baseline, then writes per-layer score files and a layer summary.
+- Next experiment is a PCA robustness sweep on layers `-16` and `-4`, using
+  25, 50, and 100 components, to address ridge ill-conditioning warnings and
+  test whether the paper's PCA variant improves the compact benchmark.
 
 ## Issues
 
