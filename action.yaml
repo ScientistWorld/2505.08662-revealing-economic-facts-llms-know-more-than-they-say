@@ -2,4 +2,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Final verification passed. The compact resource-scaled LME gym is usable, with method-agnostic docs cleaned and artifact-based scoring validated."
+notes: "Final verification passed after hardening the generic evaluator, same-row text/LME comparison, and compact target docs. No further GPU job is needed for the packaged core_claim_plus reproduction."
