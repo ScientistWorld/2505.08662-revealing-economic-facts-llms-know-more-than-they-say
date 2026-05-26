@@ -4,3 +4,4 @@ median_household_income,median household income,log,US dollars
 per_capita_income,per capita income,log,US dollars
 median_home_value,median value of owner-occupied housing units,log,US dollars
 bachelor_degree_or_higher,percentage of adults with a bachelor's degree or higher,none,percent
+business_establishments_per_100k,"number of business establishments per 100,000 people",log,"establishments per 100,000 people"
