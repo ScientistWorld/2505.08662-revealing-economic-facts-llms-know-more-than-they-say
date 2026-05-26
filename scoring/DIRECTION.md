@@ -2,25 +2,24 @@
 
 ## Research Problem
 
-The paper studies whether open-weight language models contain useful latent
-economic knowledge about named regions and firms that can be used for numeric
-data estimation. The benchmark asks for estimates that generalize across
-held-out geographic groups and outperform direct numeric text completions.
+The benchmark studies whether open-weight language models can support numeric
+estimation of economic facts about named regions and firms. A useful system
+should generalize across held-out geographic groups and outperform direct
+numeric text completions from the same model resource.
 
 ## Core Contribution
 
-The contribution is to use internal language-model representations as features
-for economic-statistic estimation, while preserving a direct comparison to what
-the same model says in text. Improvements should stay focused on extracting,
-selecting, calibrating, or transferring information from model representations
-for numeric entity-level prediction.
+The research direction is language-model-based estimation for entity-level
+economic statistics, with a direct comparison to what the model states in text.
+Improvements should focus on making better numeric estimates under the same
+data, grouping, and model-resource constraints.
 
 ## Approach Scope
 
-In-scope work includes alternative prompt formulations, hidden-layer selection,
-regularization, dimensionality reduction, calibration, cross-variable transfer,
-and robust numeric parsing, as long as the system still uses language-model
-representations of the entity-variable prompt as the central information source.
+In-scope work includes alternative ways to query, extract, calibrate, combine,
+or validate information from the permitted local model resource. Methods must
+use only the provided entity, variable, year, and benchmark data at prediction
+time, and must emit the standard prediction artifact for evaluation.
 
 ## Out of Bounds
 

@@ -108,6 +108,12 @@ same valid rows. `TARGETS.md` and `EXPERIMENTS.md` now list only the runnable
 compact score targets, while the paper-scale Table AIII values remain
 contextual references in `scoring/reference.json`.
 
+Final verifier pass confirmed the download endpoints return HTTP 200, train and
+test slices carry distinct metadata with matching method keys, and
+`python3 validate.py --compare` passes. `scoring/DIRECTION.md` was generalized
+to avoid leaking representation-level tactics in from-scratch-facing guidance,
+and compact substitute entries in `reference.json` now include explicit notes.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable

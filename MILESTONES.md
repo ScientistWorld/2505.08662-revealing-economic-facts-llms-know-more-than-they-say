@@ -5,6 +5,15 @@
 ## Progress Log
 
 ### [2026-05-26 20:35] - core_claim_plus
+- Final verifier confirmed the compact gym passes structural/scoring checks,
+  download endpoints are reachable, and train/test evaluators score matching
+  method keys with distinct slice metadata.
+- Generalized `scoring/DIRECTION.md` to avoid exposing representation-level
+  tactics in from-scratch-facing guidance.
+- Added explicit notes to compact substitute entries in `scoring/reference.json`
+  and rewrote `VERIFICATION.md` with the final judgment.
+
+### [2026-05-26 20:35] - core_claim_plus
 - Follow-up audit hardened the scoring contract: the standard evaluator now
   discovers a generic method prediction column instead of requiring the
   paper-method column name, and compares LME/text metrics on the same valid

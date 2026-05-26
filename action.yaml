@@ -2,4 +2,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Final verification passed after hardening the generic evaluator, same-row text/LME comparison, and compact target docs. No further GPU job is needed for the packaged core_claim_plus reproduction."
+notes: "Final verification passed: scoring/eval separation, download endpoints, train/test slices, and method-agnostic docs are ready for the compact core_claim_plus gym."

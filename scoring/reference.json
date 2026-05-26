@@ -51,6 +51,7 @@
     "compact_county_statistics_core": {
       "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the current reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
       "reference_kind": "runnable_substitute_anchor",
+      "notes": "The paper reports the county_statistics_core values above on its full US-county dataset. This compact experiment uses public CORGIS data and the reproduced artifact as a baseline anchor for future gym users.",
       "weight": 0.649,
       "primary_metric": "mean_spearman",
       "metrics": {
@@ -80,6 +81,7 @@
     "compact_county_business_establishments": {
       "description": "Compact public-data reproduction benchmark for business establishments per 100,000 residents from CORGIS counties. These are not paper-reported values; they anchor the runnable substitute benchmark.",
       "reference_kind": "runnable_substitute_anchor",
+      "notes": "The paper-scale business-establishments reference is county_business_establishments above. This compact score is a public-data substitute baseline, not a claimed paper-reported number.",
       "weight": 0.349,
       "primary_metric": "spearman",
       "metrics": {
