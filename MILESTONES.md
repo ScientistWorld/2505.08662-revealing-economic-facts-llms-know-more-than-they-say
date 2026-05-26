@@ -23,5 +23,10 @@
 - Reviewed the second smoke job: preprocessing completed, but the job was killed before writing method outputs.
 - Batched embedding/text extraction, reduced the smoke run to one variable over 80 counties, and fixed batched last-token indexing under left padding.
 
+### [2026-05-26 17:35] - none
+- Confirmed the implementation is the paper's LME algorithm but currently uses a compact Qwen/CORGIS benchmark rather than the full Llama 3 8B US-county setting.
+- Replaced scoring documentation placeholders and validated repository structure with `python3 validate.py`.
+- Prepared a GPU test job to run the compact one-variable LME smoke test end to end.
+
 ## Stop Justification
 - Completed at milestone `none`.

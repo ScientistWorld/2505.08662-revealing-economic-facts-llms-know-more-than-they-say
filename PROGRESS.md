@@ -8,6 +8,10 @@
 - Verified download URLs for the public county dataset and Qwen model metadata.
 - Linked the already cached Qwen2.5-1.5B-Instruct weights into
   `data/downloads/` for no-internet compute jobs.
+- Validated repository structure with `python3 validate.py`; evaluation is
+  separated from `method/` and reads method prediction artifacts.
+- Replaced placeholder scoring docs with compact benchmark targets,
+  constraints, experiment overview, and research direction.
 
 ## Results
 
@@ -19,6 +23,9 @@ county-statistics benchmark and write `scoring/scores.json`.
 - Run the GPU smoke job and inspect whether LME beats direct text output.
 - If the result supports the core claim, package wrap-up scoring docs and submit
   a broader run over all compact benchmark variables.
+- For paper-scale reproduction, assemble the full 2019 US-county nine-variable
+  dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
+  substitute.
 
 ## Issues
 
@@ -32,6 +39,8 @@ county-statistics benchmark and write `scoring/scores.json`.
   the next smoke run uses one variable over about 80 counties.
 - Local Python lacks pandas/torch, so processing and model execution are deferred
   to the container job after `environment/setup.sh` installs dependencies.
+- Current `scripts/run.sh` is intentionally an 80-county, one-variable smoke
+  test. A successful job can justify `method_runs`, not `core_claim`.
 
 ## Deviations from Paper
 

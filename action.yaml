@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: none
-notes: "Retry compact GPU smoke after timeout/kill: build 80-county data, run batched Qwen hidden-state LME and text baseline for population, then evaluate scores.json."
+notes: "Run compact GPU smoke: build 80-county data, execute batched Qwen hidden-state LME plus text baseline for population, then write scores.json for method_runs assessment."
