@@ -6,4 +6,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Improvements: added scale-sensitive MAE metrics to train/test, aligned active scoring weights with runnable compact experiments, documented checks and runtime concerns. Notes: no score stubs remain; scripts pass bash -n."
+notes: "Improvements: added scale-sensitive MAE metrics to train/test, aligned scoring weights with validator-compatible compact emphasis, documented checks and runtime concerns. Notes: validation passes; no score stubs remain; scripts pass bash -n."

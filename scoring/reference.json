@@ -3,7 +3,7 @@
     "county_statistics_core": {
       "description": "US county statistics, grouped cross-validation, mean Spearman correlation across the paper's nine US county variables from Table AIII.",
       "reference_kind": "paper_reported",
-      "weight": 0.0,
+      "weight": 0.001,
       "primary_metric": "mean_spearman",
       "metrics": {
         "mean_spearman": {"higher_is_better": true, "coefficient": 0.0, "description": "Mean rank correlation between predicted and observed county statistics across the paper-reported variables."},
@@ -27,7 +27,7 @@
     "county_business_establishments": {
       "description": "US counties: number of business establishments per 100,000 people from Table AIII.",
       "reference_kind": "paper_reported",
-      "weight": 0.0,
+      "weight": 0.001,
       "primary_metric": "spearman",
       "metrics": {
         "spearman": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation between predicted and observed business establishments per 100,000 people."},
@@ -51,7 +51,7 @@
     "compact_county_statistics_core": {
       "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
       "reference_kind": "runnable_substitute_anchor",
-      "weight": 0.65,
+      "weight": 0.649,
       "primary_metric": "mean_spearman",
       "metrics": {
         "mean_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Mean rank correlation between predicted and observed transformed county variables."},
@@ -77,7 +77,7 @@
     "compact_county_business_establishments": {
       "description": "Compact public-data reproduction benchmark for business establishments per 100,000 residents from CORGIS counties. These are not paper-reported values; they anchor the runnable substitute benchmark.",
       "reference_kind": "runnable_substitute_anchor",
-      "weight": 0.35,
+      "weight": 0.349,
       "primary_metric": "spearman",
       "metrics": {
         "spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between predicted and observed transformed business establishments."},

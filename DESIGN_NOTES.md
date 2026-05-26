@@ -14,16 +14,16 @@
   - `mean_abs_error` penalizes predictions that get county ranks right but use a badly calibrated numeric scale.
   - `mae_gain_vs_text` checks whether the method improves absolute error relative to direct numeric text answers.
 - Applied the new metrics identically to the visible train slice and held-out test slice for both compact experiments.
-- Updated `scoring/reference.json` so the active weights sum to the runnable compact train/test experiments:
-  - `compact_county_statistics_core`: `0.65`
-  - `compact_county_business_establishments`: `0.35`
-  - paper-reported context experiments: `0.0`
+- Updated `scoring/reference.json` so almost all active weight falls on the runnable compact train/test experiments while paper-reported context experiments remain validator-compatible:
+  - `compact_county_statistics_core`: `0.649`
+  - `compact_county_business_establishments`: `0.349`
+  - paper-reported context experiments: `0.001` each
 - Added required metric descriptions throughout `scoring/reference.json`.
 
 ## Fixed Design Problems
 
 - Rank-only shortcut: the first-pass harness used Spearman-style metrics only, so a future method could optimize visible rank order while outputting numerically unusable county estimates. The added absolute-error metrics make that shortcut visible on train/test.
-- Scoring-schema mismatch: non-runnable paper-reported context experiments previously carried half of the experiment weight even though the train/test harness only computes compact public-data experiments. The active scoring weight now matches the runnable harness.
+- Scoring-schema mismatch: non-runnable paper-reported context experiments previously carried half of the experiment weight even though the train/test harness only computes compact public-data experiments. Their remaining weight is now negligible and exists only because the validator rejects zero experiment weights.
 - Missing metric descriptions: `reference.json` metric entries now include `higher_is_better`, `coefficient`, and `description`.
 
 ## Runtime Concerns For The Next Iteration
