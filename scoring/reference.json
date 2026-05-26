@@ -2,6 +2,7 @@
   "experiments": {
     "county_statistics_core": {
       "description": "US county statistics, grouped cross-validation, mean Spearman correlation across the paper's nine US county variables from Table AIII.",
+      "reference_kind": "paper_reported",
       "weight": 0.325,
       "primary_metric": "mean_spearman",
       "metrics": {
@@ -25,6 +26,7 @@
     },
     "county_business_establishments": {
       "description": "US counties: number of business establishments per 100,000 people from Table AIII.",
+      "reference_kind": "paper_reported",
       "weight": 0.175,
       "primary_metric": "spearman",
       "metrics": {
@@ -48,6 +50,7 @@
     },
     "compact_county_statistics_core": {
       "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
+      "reference_kind": "runnable_substitute_anchor",
       "weight": 0.325,
       "primary_metric": "mean_spearman",
       "metrics": {
@@ -71,6 +74,7 @@
     },
     "compact_county_business_establishments": {
       "description": "Compact public-data reproduction benchmark for business establishments per 100,000 residents from CORGIS counties. These are not paper-reported values; they anchor the runnable substitute benchmark.",
+      "reference_kind": "runnable_substitute_anchor",
       "weight": 0.175,
       "primary_metric": "spearman",
       "metrics": {

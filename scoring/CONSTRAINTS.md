@@ -19,10 +19,10 @@ substituted, document it and keep the variable definition as close as possible.
 ## Model Resource
 
 When comparing against a compact reproduced score, use the model path recorded
-in `method/outputs/core/run_metadata.json`. The early compact scores used
-`Qwen/Qwen2.5-1.5B-Instruct`; the focused paper-aligned follow-up scales to
-`Qwen/Qwen2.5-7B-Instruct`, closer to the paper's 8B setting. Do not compare
-scores across model sizes without recording the model resource.
+in the relevant `run_metadata.json`. The current focused core-claim score uses
+`Qwen/Qwen2.5-7B-Instruct`, closer to the paper's 8B setting. Earlier diagnostic
+runs with `Qwen/Qwen2.5-1.5B-Instruct` should not be compared under the same
+method name unless the model resource is recorded.
 
 ## Evaluation
 
@@ -34,7 +34,7 @@ same prompts and model resource used by the proposed estimator.
 ## Compliance Checklist
 
 - [ ] Compact benchmark uses only the provided CORGIS-derived county table.
-- [ ] Compact benchmark uses `Qwen/Qwen2.5-1.5B-Instruct` unless renamed.
+- [ ] Compact benchmark records the exact model resource in `run_metadata.json`.
 - [ ] Regional splits keep all counties from a state in either train or test.
 - [ ] `eval/` reads prediction artifacts and does not import from `method/`.
 - [ ] Scores include both task performance and gain over direct text output.

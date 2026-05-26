@@ -5,6 +5,9 @@
 - Implemented the paper's LME pipeline: completion prompts, last-token hidden
   states, grouped ridge cross-validation, and Spearman scoring against parsed
   text completions.
+- Continuation audit confirmed the implementation is the paper's actual LME
+  computation rather than a surrogate, and confirmed `eval/` scores saved
+  prediction artifacts without importing `method/`.
 - Verified download URLs for the public county dataset and Qwen model metadata.
 - Linked the already cached Qwen2.5-1.5B-Instruct weights into
   `data/downloads/` for no-internet compute jobs.
