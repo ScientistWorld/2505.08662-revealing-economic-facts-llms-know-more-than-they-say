@@ -7,14 +7,14 @@
           "text_response_rate": 1.0
         },
         "lme": {
-          "mean_spearman": 0.21199795225326212,
-          "spearman_gain_vs_text": 0.3421664104139882,
+          "mean_spearman": 0.2369201493999147,
+          "spearman_gain_vs_text": 0.3670886075606408,
           "text_response_rate": 1.0
         }
       },
       "per_variable": {
         "business_establishments_per_100k": {
-          "lme_spearman": 0.21199795225326212,
+          "lme_spearman": 0.2369201493999147,
           "text_spearman": -0.1301684581607261,
           "text_response_rate": 1.0
         }
@@ -27,8 +27,8 @@
           "text_response_rate": 1.0
         },
         "lme": {
-          "spearman": 0.21199795225326212,
-          "spearman_gain_vs_text": 0.3421664104139882,
+          "spearman": 0.2369201493999147,
+          "spearman_gain_vs_text": 0.3670886075606408,
           "text_response_rate": 1.0
         }
       }

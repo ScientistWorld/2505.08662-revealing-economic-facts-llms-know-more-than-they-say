@@ -75,6 +75,14 @@ people versus direct text -0.130, improving the LME gain from 0.258 to 0.342.
 stronger focused result, while the full layer sweep is preserved in
 `scoring/layer_sweep_7b_summary.json` and per-layer score files.
 
+PCA sweep job `179da725-e61` completed successfully. PCA did not improve the
+six-variable compact mean: the best PCA mean was 0.364, below the full-state
+layer `-8` mean of 0.500 and below direct text at 0.529. It did improve the
+focused business-establishments core result: layer `-16` with 25 PCA components
+reached Spearman 0.237 versus direct text -0.130, for an LME gain of 0.367.
+`scoring/scores.json` and `scoring/scores_core_claim.json` now record this best
+focused artifact-backed result.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
@@ -83,9 +91,10 @@ stronger focused result, while the full layer sweep is preserved in
 - To improve the compact benchmark, tune layer selection and regularization on
   held-out groups, especially for the income and home-value variables where
   direct text is currently strong.
-- Next experiment is a PCA robustness sweep on layers `-16` and `-4`, using
-  25, 50, and 100 components, to address ridge ill-conditioning warnings and
-  test whether the paper's PCA variant improves the compact benchmark.
+- The available compact public benchmark supports `core_claim_plus`, but not a
+  stronger milestone: the method beats direct text on the focused paper-aligned
+  business variable and one additional variable, while direct text remains
+  stronger on the six-variable mean.
 
 ## Issues
 

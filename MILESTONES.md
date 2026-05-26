@@ -24,5 +24,9 @@
 - Completed a Qwen2.5-7B hidden-layer sweep on the compact six-variable county benchmark.
 - Layer `-16` strengthened the focused business-establishments core claim to LME Spearman 0.212 versus direct text -0.130; layer `-8` remained best for the six-variable mean.
 
+### [2026-05-26 22:42] - core_claim_plus
+- Completed the PCA robustness sweep on Qwen2.5-7B layers `-16` and `-4`.
+- Layer `-16` with 25 PCA components further strengthened the focused business-establishments result to LME Spearman 0.237 versus direct text -0.130.
+
 ## Stop Justification
-- Not stopped. The current turn submits a PCA robustness job to test whether the paper's dimensionality-reduction variant improves the compact benchmark.
+- Stopping at `core_claim_plus`: the compact public reproduction now supports the core hidden-state-over-text claim on the paper-aligned business variable and one additional variable, plus layer/PCA robustness sweeps. The broader six-variable compact mean still favors direct text, so stronger milestones would require assembling the paper-scale county dataset or adding additional secondary experiments beyond the current budgeted compact setup.

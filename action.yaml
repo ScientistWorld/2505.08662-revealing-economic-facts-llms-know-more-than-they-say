@@ -1,8 +1,8 @@
 # IMPORTANT: Once you set action to 'submit' or 'done', STOP immediately.
 # Do NOT sleep, poll, or wait for jobs. The system reads this file
 # only after your turn ends. Sleeping blocks the entire pipeline.
-action: submit
-gpus: 1
+action: done
+gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Run Qwen2.5-7B PCA robustness sweep on layers -16 and -4 with 25/50/100 components to address ridge ill-conditioning and test whether the paper's PCA variant strengthens the compact benchmark."
+notes: "Completed compact public-data reproduction at core_claim_plus. Qwen2.5-7B LME reproduces the hidden-state-over-text effect on business establishments, extends to one additional variable, and includes layer/PCA robustness sweeps; broader six-variable mean still favors direct text, so stronger milestones are not claimed."
