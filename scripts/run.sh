@@ -8,7 +8,7 @@ export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 
-PREDICTIONS_ROOT="${1:-method/outputs}"
+PREDICTIONS_ROOT="${1:-method/outputs/core/predictions.csv}"
 
 echo "Run script revision: train-test-eval-v1"
 echo "Scoring prediction artifacts under: ${PREDICTIONS_ROOT}"

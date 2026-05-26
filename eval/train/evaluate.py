@@ -109,7 +109,9 @@ def discover_prediction_files(root: Path) -> list[Path]:
     return []
 
 
-def method_name_for_path(path: Path) -> str:
+def method_name_for_path(path: Path, prediction_column: str | None = None) -> str:
+    if prediction_column and prediction_column.endswith("_prediction"):
+        return prediction_column.removesuffix("_prediction")
     try:
         rel_parent = path.parent.relative_to(Path("method/outputs"))
         name = "__".join(rel_parent.parts)
@@ -157,7 +159,7 @@ def score_prediction_file(path: Path) -> tuple[str, dict, dict | None]:
             "use one predictions.csv per method variant"
         )
     prediction_column = prediction_columns[0]
-    method_name = method_name_for_path(path)
+    method_name = method_name_for_path(path, prediction_column)
 
     by_variable: dict[str, list[dict[str, str]]] = {}
     for row in rows:
