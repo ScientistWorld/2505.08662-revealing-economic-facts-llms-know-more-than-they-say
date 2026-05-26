@@ -13,8 +13,8 @@ set -euo pipefail
 
 cd /home/user
 
-python data/build_county_dataset.py --max-counties 320
-python method/lme_county.py \
+python3 data/build_county_dataset.py --max-counties 320
+python3 method/lme_county.py \
   --limit-variables population median_household_income per_capita_income \
   --output-dir method/outputs/core
 bash scripts/evaluate.sh method/outputs/core/predictions.csv

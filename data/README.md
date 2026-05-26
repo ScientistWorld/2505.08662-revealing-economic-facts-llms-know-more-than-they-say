@@ -7,5 +7,5 @@ problem type: infer county economic and demographic statistics from language
 model prompts about county entities.
 
 Run `bash scripts/download.sh` to fetch `data/downloads/county_demographics.csv`,
-then `python data/build_county_dataset.py` to create the tracked-format processed
+then `python3 data/build_county_dataset.py` to create the tracked-format processed
 CSV used by the method and evaluation scripts.

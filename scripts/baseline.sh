@@ -18,4 +18,4 @@ set -euo pipefail
 cd /home/user
 
 PREDICTIONS="${1:-method/outputs/core/predictions.csv}"
-python eval/evaluate_county.py --predictions "$PREDICTIONS" --output scoring/scores.json
+python3 eval/evaluate_county.py --predictions "$PREDICTIONS" --output scoring/scores.json

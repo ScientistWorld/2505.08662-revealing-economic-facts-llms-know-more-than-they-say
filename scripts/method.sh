@@ -10,5 +10,5 @@ set -euo pipefail
 
 cd /home/user
 
-python method/lme_county.py "$@"
+python3 method/lme_county.py "$@"
 bash scripts/evaluate.sh method/outputs/core/predictions.csv

@@ -22,8 +22,11 @@ county-statistics benchmark and write `scoring/scores.json`.
 
 ## Issues
 
-Local Python lacks pandas/torch, so processing and model execution are deferred
-to the container job after `environment/setup.sh` installs dependencies.
+- First GPU smoke job failed before method execution because the CUDA container
+  had `python3` but no `python` command. Scripts now call `python3`, and the
+  container definition creates a `python` symlink for robustness.
+- Local Python lacks pandas/torch, so processing and model execution are deferred
+  to the container job after `environment/setup.sh` installs dependencies.
 
 ## Deviations from Paper
 

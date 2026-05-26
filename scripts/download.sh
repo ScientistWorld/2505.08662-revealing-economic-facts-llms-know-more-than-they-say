@@ -33,4 +33,4 @@ if [ ! -e data/downloads/Qwen2.5-1.5B-Instruct ]; then
     --local-dir-use-symlinks False
 fi
 
-python data/build_county_dataset.py
+python3 data/build_county_dataset.py
