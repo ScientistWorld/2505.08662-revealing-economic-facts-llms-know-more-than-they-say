@@ -1,0 +1,62 @@
+{
+  "experiments": {
+    "county_statistics_core": {
+      "results": {
+        "text_output": {
+          "mean_spearman": 0.5285563386474674,
+          "text_response_rate": 1.0
+        },
+        "lme": {
+          "mean_spearman": 0.4997369293342428,
+          "spearman_gain_vs_text": -0.02881940931322463,
+          "text_response_rate": 1.0
+        }
+      },
+      "per_variable": {
+        "bachelor_degree_or_higher": {
+          "lme_spearman": 0.5453555503326057,
+          "text_spearman": 0.5031927461993362,
+          "text_response_rate": 1.0
+        },
+        "business_establishments_per_100k": {
+          "lme_spearman": 0.13202112932244933,
+          "text_spearman": -0.13016845816072617,
+          "text_response_rate": 1.0
+        },
+        "median_home_value": {
+          "lme_spearman": 0.49330627625339557,
+          "text_spearman": 0.6885926431393388,
+          "text_response_rate": 1.0
+        },
+        "median_household_income": {
+          "lme_spearman": 0.5083270869371933,
+          "text_spearman": 0.6641902923658107,
+          "text_response_rate": 1.0
+        },
+        "per_capita_income": {
+          "lme_spearman": 0.522146927827947,
+          "text_spearman": 0.623508855077534,
+          "text_response_rate": 1.0
+        },
+        "population": {
+          "lme_spearman": 0.7972646053318658,
+          "text_spearman": 0.8220219532635114,
+          "text_response_rate": 1.0
+        }
+      }
+    },
+    "county_business_establishments": {
+      "results": {
+        "text_output": {
+          "spearman": -0.13016845816072617,
+          "text_response_rate": 1.0
+        },
+        "lme": {
+          "spearman": 0.13202112932244933,
+          "spearman_gain_vs_text": 0.2621895874831755,
+          "text_response_rate": 1.0
+        }
+      }
+    }
+  }
+}
