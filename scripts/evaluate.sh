@@ -21,6 +21,7 @@
 # Called from run.sh after training, or independently.
 
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 

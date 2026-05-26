@@ -16,6 +16,7 @@
 # clone can reproduce the environment without machine-specific caches.
 
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 

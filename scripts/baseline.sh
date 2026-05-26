@@ -14,6 +14,7 @@
 #   bash scripts/baseline.sh <name>
 
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 

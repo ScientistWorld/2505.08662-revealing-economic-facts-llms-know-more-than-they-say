@@ -19,5 +19,9 @@
 - Read the paper and identified the core LME procedure.
 - Implemented method/evaluation scripts and prepared a first GPU smoke job.
 
+### [2026-05-26 06:55] - none
+- Reviewed the second smoke job: preprocessing completed, but the job was killed before writing method outputs.
+- Batched embedding/text extraction, reduced the smoke run to one variable over 80 counties, and fixed batched last-token indexing under left padding.
+
 ## Stop Justification
 - Not stopped.

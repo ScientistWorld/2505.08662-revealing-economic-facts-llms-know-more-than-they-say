@@ -25,6 +25,11 @@ county-statistics benchmark and write `scoring/scores.json`.
 - First GPU smoke job failed before method execution because the CUDA container
   had `python3` but no `python` command. Scripts now call `python3`, and the
   container definition creates a `python` symlink for robustness.
+- Second GPU smoke job was killed before method output was copied back. The
+  processed dataset was written, but no predictions appeared; the likely cause
+  was an oversized unbatched smoke loop within the one-hour test limit. The
+  method now batches embedding/text calls, prints progress with flushing, and
+  the next smoke run uses one variable over about 80 counties.
 - Local Python lacks pandas/torch, so processing and model execution are deferred
   to the container job after `environment/setup.sh` installs dependencies.
 

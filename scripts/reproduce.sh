@@ -15,6 +15,7 @@
 # so other agents can easily run a full loop of reproduction and get the paper's numbers.
 
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 

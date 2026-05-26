@@ -42,6 +42,9 @@ def parse_number(text: str, unit_hint: str) -> float:
 
 def load_model(model_path: str):
     tokenizer = AutoTokenizer.from_pretrained(model_path, local_files_only=True, trust_remote_code=True)
+    if tokenizer.pad_token_id is None:
+        tokenizer.pad_token = tokenizer.eos_token
+    tokenizer.padding_side = "left"
     model = AutoModelForCausalLM.from_pretrained(
         model_path,
         local_files_only=True,
@@ -54,6 +57,29 @@ def load_model(model_path: str):
 
 
 @torch.inference_mode()
+def embed_prompts(tokenizer, model, prompts: list[str], layer_index: int, batch_size: int) -> np.ndarray:
+    vectors = []
+    for start in range(0, len(prompts), batch_size):
+        batch = prompts[start : start + batch_size]
+        encoded = tokenizer(batch, return_tensors="pt", padding=True).to(model.device)
+        outputs = model(**encoded, output_hidden_states=True, use_cache=False)
+        hidden_states = outputs.hidden_states
+        idx = layer_index if layer_index >= 0 else len(hidden_states) + layer_index
+        # Decoder-only generation uses left padding, so the final prompt token
+        # is at the final padded sequence position for every row in the batch.
+        last_positions = torch.full(
+            (len(batch),),
+            encoded["input_ids"].shape[1] - 1,
+            device=model.device,
+            dtype=torch.long,
+        )
+        batch_vectors = hidden_states[idx][torch.arange(len(batch), device=model.device), last_positions, :]
+        vectors.append(batch_vectors.detach().float().cpu().numpy())
+        print(f"embedded {min(start + batch_size, len(prompts))}/{len(prompts)} prompts", flush=True)
+    return np.vstack(vectors)
+
+
+@torch.inference_mode()
 def embed_prompt(tokenizer, model, prompt: str, layer_index: int) -> np.ndarray:
     encoded = tokenizer(prompt, return_tensors="pt").to(model.device)
     outputs = model(**encoded, output_hidden_states=True, use_cache=False)
@@ -63,18 +89,23 @@ def embed_prompt(tokenizer, model, prompt: str, layer_index: int) -> np.ndarray:
 
 
 @torch.inference_mode()
-def generate_text(tokenizer, model, prompt: str, max_new_tokens: int) -> str:
-    encoded = tokenizer(prompt, return_tensors="pt").to(model.device)
-    generated = model.generate(
-        **encoded,
-        max_new_tokens=max_new_tokens,
-        do_sample=False,
-        temperature=None,
-        top_p=None,
-        pad_token_id=tokenizer.eos_token_id,
-    )
-    new_tokens = generated[0, encoded["input_ids"].shape[1] :]
-    return tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
+def generate_texts(tokenizer, model, prompts: list[str], max_new_tokens: int, batch_size: int) -> list[str]:
+    outputs = []
+    for start in range(0, len(prompts), batch_size):
+        batch = prompts[start : start + batch_size]
+        encoded = tokenizer(batch, return_tensors="pt", padding=True).to(model.device)
+        generated = model.generate(
+            **encoded,
+            max_new_tokens=max_new_tokens,
+            do_sample=False,
+            temperature=None,
+            top_p=None,
+            pad_token_id=tokenizer.eos_token_id,
+        )
+        new_tokens = generated[:, encoded["input_ids"].shape[1] :]
+        outputs.extend(tokenizer.batch_decode(new_tokens, skip_special_tokens=True))
+        print(f"generated text for {min(start + batch_size, len(prompts))}/{len(prompts)} prompts", flush=True)
+    return [text.strip() for text in outputs]
 
 
 def make_prompt(variable_name: str, entity: str, year: int) -> str:
@@ -114,6 +145,7 @@ def main() -> None:
     parser.add_argument("--layer-index", type=int, default=-8)
     parser.add_argument("--folds", type=int, default=5)
     parser.add_argument("--max-new-tokens", type=int, default=12)
+    parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--limit-variables", nargs="*", default=None)
     parser.add_argument("--skip-text", action="store_true")
     args = parser.parse_args()
@@ -124,12 +156,14 @@ def main() -> None:
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
     tokenizer, model = load_model(args.model_path)
+    print(f"Loaded model from {args.model_path}", flush=True)
     records = []
     summary = {}
     for variable in variable_names:
         spec = meta[variable]
+        print(f"Running variable: {variable}", flush=True)
         prompts = [make_prompt(spec["prompt_name"], entity, args.year) for entity in df["entity"]]
-        embeddings = np.vstack([embed_prompt(tokenizer, model, prompt, args.layer_index) for prompt in prompts])
+        embeddings = embed_prompts(tokenizer, model, prompts, args.layer_index, args.batch_size)
         y_raw = df[variable].to_numpy(dtype=float)
         y = transform(y_raw, spec["transform"])
         pred_lme = grouped_ridge_predictions(embeddings, y, df["group"].to_numpy(), args.folds)
@@ -137,9 +171,9 @@ def main() -> None:
         text_values = np.full(len(df), np.nan)
         text_outputs = [""] * len(df)
         if not args.skip_text:
-            for i, prompt in enumerate(prompts):
-                text_outputs[i] = generate_text(tokenizer, model, prompt, args.max_new_tokens)
-                text_values[i] = parse_number(text_outputs[i], spec["unit_hint"])
+            text_outputs = generate_texts(tokenizer, model, prompts, args.max_new_tokens, args.batch_size)
+            for i, text in enumerate(text_outputs):
+                text_values[i] = parse_number(text, spec["unit_hint"])
 
         pred_text = transform(text_values, spec["transform"])
         valid_text = np.isfinite(pred_text) & np.isfinite(y)
@@ -150,6 +184,7 @@ def main() -> None:
             "text_spearman": text_spear,
             "text_response_rate": float(valid_text.mean()),
         }
+        print(f"Finished {variable}: {summary[variable]}", flush=True)
 
         for i, row in df.iterrows():
             records.append(

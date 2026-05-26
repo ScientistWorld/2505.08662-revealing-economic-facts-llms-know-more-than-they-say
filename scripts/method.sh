@@ -7,6 +7,7 @@
 #   bash scripts/method.sh
 
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 cd /home/user
 

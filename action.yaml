@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: none
-notes: "Retry GPU smoke test after fixing missing python command: build compact county data, extract Qwen hidden states/text outputs for three variables, run grouped ridge CV, and write scores.json."
+notes: "Retry compact GPU smoke after timeout/kill: build 80-county data, run batched Qwen hidden-state LME and text baseline for population, then evaluate scores.json."

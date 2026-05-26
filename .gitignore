@@ -105,6 +105,7 @@ pip-cache/
 hf_cache/
 .huggingface/
 huggingface_hub/
+.nv/
 # Extracted package trees (e.g. torch25_extracted/)
 *_extracted/
 **/*_extracted/
