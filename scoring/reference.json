@@ -58,7 +58,7 @@
         "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5, "description": "Rank-correlation gain over direct numeric text answers, preserving the paper's comparison against text output."},
         "mean_abs_error": {"higher_is_better": false, "coefficient": -0.35, "description": "Mean absolute error on the transformed county-statistic scale, catching rank-only or badly scaled shortcuts."},
         "mae_gain_vs_text": {"higher_is_better": true, "coefficient": 0.25, "description": "Reduction in transformed-scale absolute error relative to direct numeric text answers."},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses; reported for diagnostics but unweighted because the first real split run showed it saturated."}
       },
       "results": {
         "text_output": {
@@ -84,7 +84,7 @@
         "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5, "description": "Rank-correlation gain over direct numeric text answers for business establishments."},
         "mean_abs_error": {"higher_is_better": false, "coefficient": -0.35, "description": "Mean absolute error on the transformed business-establishments scale, penalizing miscalibrated rank-only outputs."},
         "mae_gain_vs_text": {"higher_is_better": true, "coefficient": 0.25, "description": "Reduction in transformed-scale absolute error relative to direct numeric text answers."},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses; reported for diagnostics but unweighted because the first real split run showed it saturated."}
       },
       "results": {
         "text_output": {
