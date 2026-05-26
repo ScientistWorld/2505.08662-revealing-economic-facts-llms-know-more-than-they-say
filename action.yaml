@@ -1,8 +1,8 @@
 # IMPORTANT: Once you set action to 'submit' or 'done', STOP immediately.
 # Do NOT sleep, poll, or wait for jobs. The system reads this file
 # only after your turn ends. Sleeping blocks the entire pipeline.
-action: done
-gpus: 0
+action: pending
+gpus: 1
 test: false
-milestone: core_claim_plus
-notes: "Completed compact public-data reproduction at core_claim_plus. Qwen2.5-7B LME reproduces the hidden-state-over-text effect on business establishments, extends to one additional variable, and includes layer/PCA robustness sweeps; broader six-variable mean still favors direct text, so stronger milestones are not claimed."
+milestone: core_claim
+notes: ""
