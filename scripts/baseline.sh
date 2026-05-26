@@ -16,7 +16,7 @@
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
-cd /home/user
+cd "$(dirname "$0")/.."
 
 PREDICTIONS="${1:-method/outputs/core/predictions.csv}"
 python3 eval/evaluate_county.py --predictions "$PREDICTIONS" --output scoring/scores.json

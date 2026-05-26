@@ -18,7 +18,7 @@
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
-cd /home/user
+cd "$(dirname "$0")/.."
 
 mkdir -p data/downloads data/processed
 
@@ -29,12 +29,12 @@ if [ ! -e data/downloads/county_demographics.csv ]; then
 fi
 
 if [ ! -e data/downloads/Qwen2.5-1.5B-Instruct ]; then
-  hf download Qwen/Qwen2.5-1.5B-Instruct \
+  huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct \
     --local-dir data/downloads/Qwen2.5-1.5B-Instruct
 fi
 
 if [ ! -e data/downloads/Qwen2.5-7B-Instruct ]; then
-  hf download Qwen/Qwen2.5-7B-Instruct \
+  huggingface-cli download Qwen/Qwen2.5-7B-Instruct \
     --local-dir data/downloads/Qwen2.5-7B-Instruct
 fi
 

@@ -7,7 +7,7 @@
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
-cd /home/user
+cd "$(dirname "$0")/.."
 
 mkdir -p scoring
 

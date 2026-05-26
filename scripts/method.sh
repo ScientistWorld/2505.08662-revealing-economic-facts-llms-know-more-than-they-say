@@ -9,7 +9,7 @@
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
-cd /home/user
+cd "$(dirname "$0")/.."
 
 if [ "$#" -eq 0 ]; then
   MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"

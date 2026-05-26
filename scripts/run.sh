@@ -8,7 +8,7 @@
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
-cd /home/user
+cd "$(dirname "$0")/.."
 
 MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
 OUTPUT_DIR="method/outputs/core"
