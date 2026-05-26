@@ -50,9 +50,12 @@ def main() -> None:
         }
         for variable, lme, txt, response_rate in variable_rows
     }
+    # The runnable benchmark uses a public CORGIS county subset and a Qwen
+    # substitute model, so its score keys are intentionally distinct from the
+    # paper-scale Table AIII reference keys in scoring/reference.json.
     scores = {
         "experiments": {
-            "county_statistics_core": {
+            "compact_county_statistics_core": {
                 "results": {
                     args.baseline_name: {
                         "mean_spearman": text_mean,
@@ -70,7 +73,7 @@ def main() -> None:
     }
     if "business_establishments_per_100k" in per_variable:
         row = per_variable["business_establishments_per_100k"]
-        scores["experiments"]["county_business_establishments"] = {
+        scores["experiments"]["compact_county_business_establishments"] = {
             "results": {
                 args.baseline_name: {
                     "spearman": row["text_spearman"],

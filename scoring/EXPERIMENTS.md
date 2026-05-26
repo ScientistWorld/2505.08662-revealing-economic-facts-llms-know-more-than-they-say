@@ -2,6 +2,12 @@
 
 ## county_statistics_core
 
+Paper-scale reference experiment from Table AIII. It is retained in
+`scoring/reference.json` for context, but the runnable compact reproduction
+uses `compact_county_statistics_core`.
+
+## compact_county_statistics_core
+
 Tests whether a county-statistics estimation system can produce useful numeric
 rankings for held-out geographic groups. The experiment compares estimates with
 observed county statistics and also checks whether the estimates improve on the
@@ -10,6 +16,12 @@ compact public-data version used to verify the reproduction pipeline; the paper
 reference numbers document the full US-county target.
 
 ## county_business_establishments
+
+Paper-scale reference experiment from Table AIII. It is retained in
+`scoring/reference.json` for context, but the runnable compact reproduction
+uses `compact_county_business_establishments`.
+
+## compact_county_business_establishments
 
 Tests one county-level statistic from the paper's US-county table: business
 establishments per 100,000 people. The purpose is to provide a focused minimum

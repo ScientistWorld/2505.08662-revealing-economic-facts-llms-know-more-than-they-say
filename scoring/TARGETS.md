@@ -1,6 +1,12 @@
 # Evaluation Targets
 
-## Primary: county_statistics_core
+## Paper Reference: county_statistics_core
+
+Documents the paper-scale Table AIII target in `scoring/reference.json`. The
+runnable public-data substitute below uses distinct `compact_*` score keys so
+validation does not compare substitute numbers directly to paper-scale numbers.
+
+## Primary: compact_county_statistics_core
 
 Tests whether numeric estimates for county-level statistics rank held-out
 counties similarly to observed values under grouped-by-state evaluation.
@@ -19,7 +25,12 @@ prediction task.
 - **Evaluation**: `scripts/evaluate.sh` computes the gain from the same
   prediction artifact used for the primary metric.
 
-## Primary: county_business_establishments
+## Paper Reference: county_business_establishments
+
+Documents the paper-scale business-establishments row in
+`scoring/reference.json`.
+
+## Primary: compact_county_business_establishments
 
 Tests a paper-reported county variable where direct text answers are weak:
 business establishments per 100,000 people. This is the focused minimum setting

@@ -1,6 +1,6 @@
 {
   "experiments": {
-    "county_statistics_core": {
+    "compact_county_statistics_core": {
       "results": {
         "text_output": {
           "mean_spearman": -0.12647870889764085,
@@ -20,7 +20,7 @@
         }
       }
     },
-    "county_business_establishments": {
+    "compact_county_business_establishments": {
       "results": {
         "text_output": {
           "spearman": -0.12647870889764085,

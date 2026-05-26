@@ -50,7 +50,9 @@ text output reached -0.126, for a gain of 0.258 with a 100% parseable-response
 rate. This supports the core paper claim in the compact setting: hidden-state
 linear decoding reveals economic information that direct generation does not.
 The current `scoring/scores.json` and `scoring/scores_core_claim.json` preserve
-this result.
+this result using `compact_*` experiment keys, because the runnable benchmark
+uses public CORGIS data and Qwen2.5-7B rather than the paper's exact Table AIII
+county dataset and Llama 3 8B.
 
 Broader Qwen2.5-7B job `c328a3af-81e` completed successfully across all six
 compact county variables. LME beat direct text on two settings:
@@ -58,7 +60,8 @@ business-establishments per 100,000 people (0.132 versus -0.130) and
 bachelor's-degree share (0.545 versus 0.503). The six-variable mean did not
 beat text, with LME mean Spearman 0.500 versus text mean 0.529, so this extends
 the core claim to an additional setting but does not support a majority claim.
-The broader diagnostic scores are stored in `scoring/scores_multivar_7b.json`.
+The broader diagnostic scores are stored in `scoring/scores_multivar_7b.json`
+with the same compact experiment keys.
 
 ## Remaining
 

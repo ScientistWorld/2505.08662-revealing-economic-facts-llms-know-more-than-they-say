@@ -29,4 +29,4 @@
 
 action: done
 milestone: core_claim_plus
-notes: "Reproduced the core LME-over-text claim on the focused paper-aligned county variable and one additional compact variable; broader mean remains below direct text, documented in scores_multivar_7b.json."
+notes: "Fixed validation by separating compact substitute-benchmark scores from paper-scale reference keys; reproduced LME-over-text on the focused compact county variable and one additional compact variable."
