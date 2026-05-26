@@ -27,8 +27,8 @@
 #   milestone: core_claim
 #   notes: "Reproduced the core claim. Environment packaged."
 
-action: pending
+action: submit
 gpus: 1
-test: false
+test: true
 milestone: none
-notes: ""
+notes: "GPU smoke test for the LME pipeline: build compact county data, extract Qwen hidden states/text outputs for three variables, run grouped ridge CV, and write scores.json."
