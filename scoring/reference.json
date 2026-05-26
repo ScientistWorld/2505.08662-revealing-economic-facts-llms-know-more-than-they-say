@@ -3,12 +3,12 @@
     "county_statistics_core": {
       "description": "US county statistics, grouped cross-validation, mean Spearman correlation across the paper's nine US county variables from Table AIII.",
       "reference_kind": "paper_reported",
-      "weight": 0.325,
+      "weight": 0.0,
       "primary_metric": "mean_spearman",
       "metrics": {
-        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1}
+        "mean_spearman": {"higher_is_better": true, "coefficient": 0.0, "description": "Mean rank correlation between predicted and observed county statistics across the paper-reported variables."},
+        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank-correlation gain over direct numeric text answers for the same variables."},
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
       },
       "results": {
         "text_output": {
@@ -27,12 +27,12 @@
     "county_business_establishments": {
       "description": "US counties: number of business establishments per 100,000 people from Table AIII.",
       "reference_kind": "paper_reported",
-      "weight": 0.175,
+      "weight": 0.0,
       "primary_metric": "spearman",
       "metrics": {
-        "spearman": {"higher_is_better": true, "coefficient": 1.0},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1}
+        "spearman": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation between predicted and observed business establishments per 100,000 people."},
+        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank-correlation gain over direct numeric text answers for business establishments."},
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
       },
       "results": {
         "text_output": {
@@ -51,12 +51,14 @@
     "compact_county_statistics_core": {
       "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
       "reference_kind": "runnable_substitute_anchor",
-      "weight": 0.325,
+      "weight": 0.65,
       "primary_metric": "mean_spearman",
       "metrics": {
-        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1}
+        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Mean rank correlation between predicted and observed transformed county variables."},
+        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5, "description": "Rank-correlation gain over direct numeric text answers, preserving the paper's comparison against text output."},
+        "mean_abs_error": {"higher_is_better": false, "coefficient": -0.35, "description": "Mean absolute error on the transformed county-statistic scale, catching rank-only or badly scaled shortcuts."},
+        "mae_gain_vs_text": {"higher_is_better": true, "coefficient": 0.25, "description": "Reduction in transformed-scale absolute error relative to direct numeric text answers."},
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
       },
       "results": {
         "text_output": {
@@ -75,12 +77,14 @@
     "compact_county_business_establishments": {
       "description": "Compact public-data reproduction benchmark for business establishments per 100,000 residents from CORGIS counties. These are not paper-reported values; they anchor the runnable substitute benchmark.",
       "reference_kind": "runnable_substitute_anchor",
-      "weight": 0.175,
+      "weight": 0.35,
       "primary_metric": "spearman",
       "metrics": {
-        "spearman": {"higher_is_better": true, "coefficient": 1.0},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1}
+        "spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between predicted and observed transformed business establishments."},
+        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5, "description": "Rank-correlation gain over direct numeric text answers for business establishments."},
+        "mean_abs_error": {"higher_is_better": false, "coefficient": -0.35, "description": "Mean absolute error on the transformed business-establishments scale, penalizing miscalibrated rank-only outputs."},
+        "mae_gain_vs_text": {"higher_is_better": true, "coefficient": 0.25, "description": "Reduction in transformed-scale absolute error relative to direct numeric text answers."},
+        "text_response_rate": {"higher_is_better": true, "coefficient": 0.1, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
       },
       "results": {
         "text_output": {

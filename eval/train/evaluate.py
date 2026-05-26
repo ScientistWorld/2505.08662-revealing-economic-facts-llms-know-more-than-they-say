@@ -82,6 +82,13 @@ def spearman(a: list[float], b: list[float]) -> float:
     return pearson(rankdata(list(ax)), rankdata(list(bx)))
 
 
+def mean_absolute_error(a: list[float], b: list[float]) -> float:
+    errors = [abs(x - y) for x, y in zip(a, b) if finite(x) and finite(y)]
+    if not errors:
+        return math.nan
+    return sum(errors) / len(errors)
+
+
 def mean(values: list[float]) -> float:
     finite_values = [value for value in values if finite(value)]
     if not finite_values:
@@ -164,21 +171,28 @@ def score_prediction_file(path: Path) -> tuple[str, dict, dict | None]:
         per_variable[variable] = {
             "method_spearman": spearman(truth, method_pred),
             "text_spearman": spearman(truth, text_pred),
+            "method_mean_abs_error": mean_absolute_error(truth, method_pred),
+            "text_mean_abs_error": mean_absolute_error(truth, text_pred),
             "text_response_rate": sum(finite(value) for value in text_pred) / len(text_pred),
             "n_rows": len(variable_rows),
         }
 
     method_values = [row["method_spearman"] for row in per_variable.values()]
     text_values = [row["text_spearman"] for row in per_variable.values()]
+    method_errors = [row["method_mean_abs_error"] for row in per_variable.values()]
+    text_errors = [row["text_mean_abs_error"] for row in per_variable.values()]
     response_rates = [row["text_response_rate"] for row in per_variable.values()]
     core = {
         "method": {
             "mean_spearman": mean(method_values),
             "spearman_gain_vs_text": mean(method_values) - mean(text_values),
+            "mean_abs_error": mean(method_errors),
+            "mae_gain_vs_text": mean(text_errors) - mean(method_errors),
             "text_response_rate": mean(response_rates),
         },
         "text": {
             "mean_spearman": mean(text_values),
+            "mean_abs_error": mean(text_errors),
             "text_response_rate": mean(response_rates),
         },
         "per_variable": per_variable,
@@ -191,10 +205,13 @@ def score_prediction_file(path: Path) -> tuple[str, dict, dict | None]:
             "method": {
                 "spearman": row["method_spearman"],
                 "spearman_gain_vs_text": row["method_spearman"] - row["text_spearman"],
+                "mean_abs_error": row["method_mean_abs_error"],
+                "mae_gain_vs_text": row["text_mean_abs_error"] - row["method_mean_abs_error"],
                 "text_response_rate": row["text_response_rate"],
             },
             "text": {
                 "spearman": row["text_spearman"],
+                "mean_abs_error": row["text_mean_abs_error"],
                 "text_response_rate": row["text_response_rate"],
             },
         }
@@ -234,6 +251,7 @@ def merge_scores(prediction_files: list[Path]) -> dict:
             core_exp["per_variable"]["text_output"] = {
                 variable: {
                     "text_spearman": values["text_spearman"],
+                    "text_mean_abs_error": values["text_mean_abs_error"],
                     "text_response_rate": values["text_response_rate"],
                     "n_rows": values["n_rows"],
                 }
