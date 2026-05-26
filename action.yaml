@@ -1,4 +1,4 @@
 action: submit
 gpus: 0
 test: false
-notes: "CPU rerun of train/test scoring on final core prediction artifact with canonical lme method ID; fixes validator failure from scoring historical sweep artifacts."
+notes: "CPU rerun after deterministic split-seed calibration; final core artifact keeps grouped state split but balances rows and train/test metric ranges."

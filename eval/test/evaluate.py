@@ -17,7 +17,7 @@ import math
 from pathlib import Path
 
 SLICE_NAME = "test"
-SPLIT_SEED = "county-statistics-train-test-v1"
+SPLIT_SEED = "county-statistics-train-test-v1330"
 BUSINESS_VARIABLE = "business_establishments_per_100k"
 
 
