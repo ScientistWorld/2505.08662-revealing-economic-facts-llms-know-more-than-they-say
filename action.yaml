@@ -27,8 +27,6 @@
 #   milestone: core_claim
 #   notes: "Reproduced the core claim. Environment packaged."
 
-action: submit
-gpus: 1
-test: true
-milestone: core_claim
-notes: "Run a broader Qwen2.5-7B compact benchmark across all six county variables, writing scores_multivar_7b.json while preserving the focused core-claim scores.json."
+action: done
+milestone: core_claim_plus
+notes: "Reproduced the core LME-over-text claim on the focused paper-aligned county variable and one additional compact variable; broader mean remains below direct text, documented in scores_multivar_7b.json."

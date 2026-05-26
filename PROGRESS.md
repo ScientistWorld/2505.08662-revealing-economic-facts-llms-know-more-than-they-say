@@ -52,14 +52,22 @@ linear decoding reveals economic information that direct generation does not.
 The current `scoring/scores.json` and `scoring/scores_core_claim.json` preserve
 this result.
 
+Broader Qwen2.5-7B job `c328a3af-81e` completed successfully across all six
+compact county variables. LME beat direct text on two settings:
+business-establishments per 100,000 people (0.132 versus -0.130) and
+bachelor's-degree share (0.545 versus 0.503). The six-variable mean did not
+beat text, with LME mean Spearman 0.500 versus text mean 0.529, so this extends
+the core claim to an additional setting but does not support a majority claim.
+The broader diagnostic scores are stored in `scoring/scores_multivar_7b.json`.
+
 ## Remaining
 
-- Run a broader Qwen2.5-7B compact benchmark across all six county variables
-  to test `core_claim_plus`. This run writes to `scoring/scores_multivar_7b.json`
-  so the artifact-backed minimum `core_claim` score remains available.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
+- To improve the compact benchmark, tune layer selection and regularization on
+  held-out groups, especially for the income and home-value variables where
+  direct text is currently strong.
 
 ## Issues
 

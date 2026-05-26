@@ -1,6 +1,6 @@
 # Reproduction Milestones
 
-**Current: core_claim**
+**Current: core_claim_plus**
 
 <!-- Milestone levels (update "Current" above as you progress):
   none             — just started, no meaningful progress yet
@@ -59,5 +59,11 @@
 - Preserved this artifact-backed core result in `scoring/scores.json` and `scoring/scores_core_claim.json`.
 - Prepared a broader 7B run across all six compact county variables to test whether the claim extends beyond the minimum setting.
 
+### [2026-05-26 19:02] - core_claim_plus
+- Broader Qwen2.5-7B compact job `c328a3af-81e` completed successfully across six county variables.
+- LME beat direct text on two variables: business establishments per 100,000 people (0.132 versus -0.130) and bachelor's-degree share (0.545 versus 0.503).
+- The six-variable mean did not beat direct text: LME mean Spearman 0.500 versus text mean 0.529, so this does not support a majority-style claim.
+- Saved the broader diagnostic result in `scoring/scores_multivar_7b.json` while keeping the focused core-claim result in `scoring/scores.json`.
+
 ## Stop Justification
-- Completed at milestone `core_claim`.
+- Completed at milestone `core_claim_plus`.
