@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: method_runs
-notes: "Run a focused paper-aligned compact benchmark for business establishments per 100,000 people using full-dimensional LME, then evaluate whether LME beats text output for core_claim."
+notes: "Run the focused business-establishments compact benchmark with Qwen2.5-7B-Instruct, keeping the LME algorithm fixed while scaling the model toward the paper's 8B setting."

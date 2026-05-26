@@ -16,8 +16,9 @@ cd /home/user
 
 python3 data/build_county_dataset.py --max-counties 450
 python3 method/lme_county.py \
+  --model-path data/downloads/Qwen2.5-7B-Instruct \
   --limit-variables business_establishments_per_100k \
-  --batch-size 16 \
+  --batch-size 8 \
   --max-new-tokens 10 \
   --output-dir method/outputs/core
 bash scripts/evaluate.sh method/outputs/core/predictions.csv

@@ -9,8 +9,8 @@
 #
 # Update the storage estimate below as you add downloads.
 #
-# Estimated total download size: about 3.2 GB
-# Estimated disk usage after extraction: about 3.3 GB
+# Estimated total download size: about 18 GB
+# Estimated disk usage after extraction: about 19 GB
 #
 # This portability script downloads only to workspace-local paths so a fresh
 # clone can reproduce the environment without machine-specific caches.
@@ -29,9 +29,13 @@ if [ ! -e data/downloads/county_demographics.csv ]; then
 fi
 
 if [ ! -e data/downloads/Qwen2.5-1.5B-Instruct ]; then
-  huggingface-cli download Qwen/Qwen2.5-1.5B-Instruct \
-    --local-dir data/downloads/Qwen2.5-1.5B-Instruct \
-    --local-dir-use-symlinks False
+  hf download Qwen/Qwen2.5-1.5B-Instruct \
+    --local-dir data/downloads/Qwen2.5-1.5B-Instruct
+fi
+
+if [ ! -e data/downloads/Qwen2.5-7B-Instruct ]; then
+  hf download Qwen/Qwen2.5-7B-Instruct \
+    --local-dir data/downloads/Qwen2.5-7B-Instruct
 fi
 
 python3 data/build_county_dataset.py

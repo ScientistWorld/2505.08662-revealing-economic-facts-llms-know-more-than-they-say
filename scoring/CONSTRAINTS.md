@@ -18,11 +18,11 @@ substituted, document it and keep the variable definition as close as possible.
 
 ## Model Resource
 
-When comparing against the compact reproduced scores, use the same cached
-`Qwen/Qwen2.5-1.5B-Instruct` weights unless the new run is explicitly recorded
-under a different method name. Larger models can be useful for paper-scale
-reproduction, but they should not be mixed into the compact benchmark as if they
-were the same resource setting.
+When comparing against a compact reproduced score, use the model path recorded
+in `method/outputs/core/run_metadata.json`. The early compact scores used
+`Qwen/Qwen2.5-1.5B-Instruct`; the focused paper-aligned follow-up scales to
+`Qwen/Qwen2.5-7B-Instruct`, closer to the paper's 8B setting. Do not compare
+scores across model sizes without recording the model resource.
 
 ## Evaluation
 

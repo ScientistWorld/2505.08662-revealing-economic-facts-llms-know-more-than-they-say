@@ -33,11 +33,16 @@ broader compact result: mean LME Spearman was 0.268 against the same text-output
 mean of 0.453. The result suggests the issue is the substitute variable mix,
 not simply high-dimensional ridge instability.
 
+Focused business-establishments job `f3b14221-4cf` completed successfully, but
+Qwen2.5-1.5B LME failed on this paper-aligned variable as well: LME Spearman was
+-0.306 versus text-output Spearman 0.101. This blocks `core_claim` for the
+small-model compact setting.
+
 ## Remaining
 
-- Run a focused benchmark on a CORGIS-derived business-establishments-per-100k
-  variable, matching one of the paper's US-county variables where the paper
-  reports a large LME-over-text gap.
+- Run the focused business-establishments benchmark with Qwen2.5-7B-Instruct,
+  scaling the language model toward the paper's 8B resource setting while
+  keeping the LME procedure unchanged.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
@@ -64,6 +69,9 @@ not simply high-dimensional ridge instability.
 - PCA with 50 components worsened the broader compact mean, so the next run
   returns to the full-dimensional ridge baseline and changes only the evaluated
   variable to a paper-aligned business-establishments target.
+- The focused business-establishments result indicates Qwen2.5-1.5B hidden
+  states are not sufficient for this compact reproduction; the next attempt
+  uses Qwen2.5-7B-Instruct before declaring the compact setting exhausted.
 
 ## Deviations from Paper
 
