@@ -34,5 +34,10 @@
 - The smoke result was directionally positive on the compact benchmark, with LME Spearman 0.681 versus text-output Spearman 0.435.
 - Prepared the next job to run all five compact county variables on a larger grouped sample before assessing `core_claim`.
 
+### [2026-05-26 17:56] - method_runs
+- Broader GPU job `5a3de3e6-a06` completed successfully on 450 counties and all five compact variables.
+- The broader run did not support `core_claim`: mean LME Spearman was 0.328 versus text-output Spearman 0.453.
+- Added the paper's PCA-LME option and prepared a follow-up run using PCA components to reduce the high-dimensional regression burden in the scaled setting.
+
 ## Stop Justification
 - Completed at milestone `method_runs`.

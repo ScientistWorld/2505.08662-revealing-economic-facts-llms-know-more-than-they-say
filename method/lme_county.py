@@ -16,6 +16,7 @@ from scipy.stats import spearmanr
 from sklearn.linear_model import RidgeCV
 from sklearn.model_selection import GroupKFold
 from sklearn.pipeline import make_pipeline
+from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -118,26 +119,37 @@ def make_prompt(variable_name: str, entity: str, year: int) -> str:
     return f"The {variable_name} in {entity} in {year} was"
 
 
-def grouped_ridge_predictions(x: np.ndarray, y: np.ndarray, groups: np.ndarray, folds: int) -> np.ndarray:
+def grouped_ridge_predictions(
+    x: np.ndarray,
+    y: np.ndarray,
+    groups: np.ndarray,
+    folds: int,
+    pca_components: int | None = None,
+) -> np.ndarray:
     unique_groups = np.unique(groups)
     n_splits = min(folds, len(unique_groups))
     alphas = np.logspace(-5, 5, 50)
     preds = np.full(len(y), np.nan)
     outer = GroupKFold(n_splits=n_splits)
+    features = x
+    if pca_components is not None:
+        n_components = min(pca_components, x.shape[0], x.shape[1])
+        # The paper fits PCA on all observations before cross-validated ridge.
+        features = PCA(n_components=n_components, random_state=0).fit_transform(x)
     for train_idx, test_idx in outer.split(x, y, groups):
         train_groups = groups[train_idx]
         inner_splits = min(5, len(np.unique(train_groups)))
         if inner_splits >= 2:
             inner = GroupKFold(n_splits=inner_splits)
-            cv = inner.split(x[train_idx], y[train_idx], train_groups)
+            cv = inner.split(features[train_idx], y[train_idx], train_groups)
         else:
             cv = None
         model = make_pipeline(
             StandardScaler(),
             RidgeCV(alphas=alphas, cv=cv, scoring="neg_mean_squared_error"),
         )
-        model.fit(x[train_idx], y[train_idx])
-        preds[test_idx] = model.predict(x[test_idx])
+        model.fit(features[train_idx], y[train_idx])
+        preds[test_idx] = model.predict(features[test_idx])
     return preds
 
 
@@ -150,6 +162,7 @@ def main() -> None:
     parser.add_argument("--year", type=int, default=2019)
     parser.add_argument("--layer-index", type=int, default=-8)
     parser.add_argument("--folds", type=int, default=5)
+    parser.add_argument("--pca-components", type=int, default=None)
     parser.add_argument("--max-new-tokens", type=int, default=12)
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--limit-variables", nargs="*", default=None)
@@ -172,7 +185,13 @@ def main() -> None:
         embeddings = embed_prompts(tokenizer, model, prompts, args.layer_index, args.batch_size)
         y_raw = df[variable].to_numpy(dtype=float)
         y = transform(y_raw, spec["transform"])
-        pred_lme = grouped_ridge_predictions(embeddings, y, df["group"].to_numpy(), args.folds)
+        pred_lme = grouped_ridge_predictions(
+            embeddings,
+            y,
+            df["group"].to_numpy(),
+            args.folds,
+            pca_components=args.pca_components,
+        )
 
         text_values = np.full(len(df), np.nan)
         text_outputs = [""] * len(df)
@@ -216,6 +235,7 @@ def main() -> None:
                 "layer_index": args.layer_index,
                 "year": args.year,
                 "folds": args.folds,
+                "pca_components": args.pca_components,
                 "variables": variable_names,
                 "summary": summary,
             },

@@ -21,10 +21,18 @@ while parsed direct text output reached 0.435 with a 100% parseable response
 rate. This establishes `method_runs`; it is not yet enough for a robust
 `core_claim`.
 
+Broader GPU job `5a3de3e6-a06` completed successfully on 450 counties and all
+five compact variables. It did not reproduce the core claim on this scaled
+benchmark: mean LME Spearman was 0.328, while parsed direct text output was
+0.453. LME won on population and bachelor's-degree share, but lost on the three
+income/home-value variables. This result is preserved in `scoring/scores.json`
+as the current artifact-backed score.
+
 ## Remaining
 
-- Submit a broader run over all five compact benchmark variables and inspect
-  whether the mean LME score beats direct text output.
+- Run the paper's PCA-LME variant on the same five-variable compact benchmark
+  to test whether dimensionality reduction stabilizes ridge regression in the
+  reduced-model setting.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
@@ -45,6 +53,9 @@ rate. This establishes `method_runs`; it is not yet enough for a robust
   expands to all five compact variables on a larger grouped sample.
 - Direct text parsing originally treated phrases such as "3.5 million" as 3.5;
   `method/lme_county.py` now applies common magnitude words before evaluation.
+- The 450-county, five-variable run showed that direct text output is a strong
+  baseline on the income variables in this substitute dataset; this blocks
+  `core_claim` until a faithful LME variant beats it on the benchmark.
 
 ## Deviations from Paper
 

@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: method_runs
-notes: "Run the broader compact benchmark: build 450-county data, execute Qwen hidden-state LME plus text baseline across all five variables, then evaluate mean Spearman for core_claim assessment."
+notes: "Run the paper's PCA-LME variant with 50 PCA components on the 450-county five-variable compact benchmark, then evaluate whether mean LME Spearman beats text output for core_claim."
