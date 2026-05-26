@@ -24,4 +24,4 @@
 - Batched embedding/text extraction, reduced the smoke run to one variable over 80 counties, and fixed batched last-token indexing under left padding.
 
 ## Stop Justification
-- Not stopped.
+- Completed at milestone `none`.
