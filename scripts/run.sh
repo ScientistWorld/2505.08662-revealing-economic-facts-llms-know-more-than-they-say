@@ -15,9 +15,9 @@ export PYTHONDONTWRITEBYTECODE=1
 cd /home/user
 
 MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
-OUTPUT_DIR="method/outputs/core"
+OUTPUT_DIR="method/outputs/multivar_7b"
 
-echo "Run script revision: qwen25-7b-business-v2"
+echo "Run script revision: qwen25-7b-multivar-v1"
 echo "Requested model path: ${MODEL_PATH}"
 test -f "${MODEL_PATH}/config.json"
 test -f "${MODEL_PATH}/model.safetensors.index.json"
@@ -25,7 +25,13 @@ test -f "${MODEL_PATH}/model.safetensors.index.json"
 python3 data/build_county_dataset.py --max-counties 450
 python3 method/lme_county.py \
   --model-path "${MODEL_PATH}" \
-  --limit-variables business_establishments_per_100k \
+  --limit-variables \
+    population \
+    median_household_income \
+    per_capita_income \
+    median_home_value \
+    bachelor_degree_or_higher \
+    business_establishments_per_100k \
   --batch-size 4 \
   --max-new-tokens 10 \
   --output-dir "${OUTPUT_DIR}"
@@ -34,7 +40,7 @@ python3 - <<'PY'
 import json
 from pathlib import Path
 
-metadata = json.loads(Path("method/outputs/core/run_metadata.json").read_text())
+metadata = json.loads(Path("method/outputs/multivar_7b/run_metadata.json").read_text())
 expected = "data/downloads/Qwen2.5-7B-Instruct"
 actual = metadata.get("model_path")
 if actual != expected:
@@ -42,4 +48,4 @@ if actual != expected:
 print(f"Verified method metadata model_path={actual}", flush=True)
 PY
 
-bash scripts/evaluate.sh "${OUTPUT_DIR}/predictions.csv"
+bash scripts/evaluate.sh "${OUTPUT_DIR}/predictions.csv" scoring/scores_multivar_7b.json

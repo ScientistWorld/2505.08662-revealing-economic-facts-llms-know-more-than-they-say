@@ -43,12 +43,20 @@ that same 1.5B run. The prepared 7B follow-up had not yet produced fresh
 artifacts, so the next submission explicitly checks the 7B files before running
 and verifies that `run_metadata.json` records the 7B model path.
 
+Qwen2.5-7B focused job `4fe038ca-478` completed successfully and verified the
+intended model path in method metadata. On 450 counties for the paper-aligned
+business-establishments variable, LME reached Spearman 0.132 while parsed direct
+text output reached -0.126, for a gain of 0.258 with a 100% parseable-response
+rate. This supports the core paper claim in the compact setting: hidden-state
+linear decoding reveals economic information that direct generation does not.
+The current `scoring/scores.json` and `scoring/scores_core_claim.json` preserve
+this result.
+
 ## Remaining
 
-- Run the focused business-establishments benchmark with Qwen2.5-7B-Instruct,
-  scaling the language model toward the paper's 8B resource setting while
-  keeping the LME procedure unchanged. The next run uses batch size 4 and a
-  metadata assertion so stale 1.5B artifacts cannot be mistaken for this test.
+- Run a broader Qwen2.5-7B compact benchmark across all six county variables
+  to test `core_claim_plus`. This run writes to `scoring/scores_multivar_7b.json`
+  so the artifact-backed minimum `core_claim` score remains available.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
@@ -76,13 +84,15 @@ and verifies that `run_metadata.json` records the 7B model path.
   returns to the full-dimensional ridge baseline and changes only the evaluated
   variable to a paper-aligned business-establishments target.
 - The focused business-establishments result indicates Qwen2.5-1.5B hidden
-  states are not sufficient for this compact reproduction; the next attempt
-  uses Qwen2.5-7B-Instruct before declaring the compact setting exhausted.
+  states were not sufficient for this compact reproduction, but scaling to
+  Qwen2.5-7B recovered the LME-over-text effect on the paper-aligned variable.
+  The broader compact variable mix may still be harder than the paper's full
+  dataset because public CORGIS variables differ from several paper variables.
 
 ## Deviations from Paper
 
 - The paper's main result uses Llama 3 8B on an assembled 2019 US-county dataset.
-  This first reproduction uses cached Qwen2.5-1.5B-Instruct and the public
-  CORGIS county demographics CSV to fit the budget and avoid gated/multi-source
-  dataset assembly. The algorithm is unchanged: LLM hidden states plus ridge
-  grouped CV, compared against direct text output.
+  This reproduction uses Qwen2.5-7B-Instruct and the public CORGIS county
+  demographics CSV to fit the budget and avoid gated/multi-source dataset
+  assembly. The algorithm is unchanged: LLM hidden states plus ridge grouped
+  CV, compared against direct text output.

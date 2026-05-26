@@ -1,6 +1,6 @@
 # Reproduction Milestones
 
-**Current: method_runs**
+**Current: core_claim**
 
 <!-- Milestone levels (update "Current" above as you progress):
   none             — just started, no meaningful progress yet
@@ -53,5 +53,11 @@
 - Hardened the job script to assert the Qwen2.5-7B model files before execution and verify `run_metadata.json` after method execution.
 - Reduced the 7B batch size to 4 to lower memory pressure on the GPU test node.
 
+### [2026-05-26 18:45] - core_claim
+- Qwen2.5-7B focused job `4fe038ca-478` completed successfully and verified the intended model path in `run_metadata.json`.
+- On the paper-aligned business-establishments variable over 450 counties, LME reached Spearman 0.132 versus direct text-output Spearman -0.126, a positive gain of 0.258 with 100% parseable text responses.
+- Preserved this artifact-backed core result in `scoring/scores.json` and `scoring/scores_core_claim.json`.
+- Prepared a broader 7B run across all six compact county variables to test whether the claim extends beyond the minimum setting.
+
 ## Stop Justification
-- Completed at milestone `method_runs`.
+- Completed at milestone `core_claim`.

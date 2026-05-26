@@ -28,4 +28,5 @@ cd /home/user
 mkdir -p scoring
 
 PREDICTIONS="${1:-method/outputs/core/predictions.csv}"
-python3 eval/evaluate_county.py --predictions "$PREDICTIONS" --output scoring/scores.json
+OUTPUT="${2:-scoring/scores.json}"
+python3 eval/evaluate_county.py --predictions "$PREDICTIONS" --output "$OUTPUT"

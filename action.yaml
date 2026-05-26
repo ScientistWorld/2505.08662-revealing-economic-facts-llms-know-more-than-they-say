@@ -30,5 +30,5 @@
 action: submit
 gpus: 1
 test: true
-milestone: method_runs
-notes: "Run the hardened focused business-establishments benchmark with Qwen2.5-7B-Instruct; the script asserts 7B files and verifies run metadata before evaluation."
+milestone: core_claim
+notes: "Run a broader Qwen2.5-7B compact benchmark across all six county variables, writing scores_multivar_7b.json while preserving the focused core-claim scores.json."
