@@ -24,8 +24,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--predictions", type=Path, default=Path("method/outputs/core/predictions.csv"))
     parser.add_argument("--output", type=Path, default=Path("scoring/scores.json"))
-    parser.add_argument("--method-name", default="qwen_lme")
-    parser.add_argument("--baseline-name", default="qwen_text_output")
+    parser.add_argument("--method-name", default="lme")
+    parser.add_argument("--baseline-name", default="text_output")
     args = parser.parse_args()
 
     pred = pd.read_csv(args.predictions)

@@ -30,5 +30,5 @@
 action: submit
 gpus: 1
 test: true
-milestone: none
-notes: "Run compact GPU smoke: build 80-county data, execute batched Qwen hidden-state LME plus text baseline for population, then write scores.json for method_runs assessment."
+milestone: method_runs
+notes: "Run the broader compact benchmark: build 450-county data, execute Qwen hidden-state LME plus text baseline across all five variables, then evaluate mean Spearman for core_claim assessment."

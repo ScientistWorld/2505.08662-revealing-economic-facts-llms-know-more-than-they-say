@@ -15,14 +15,16 @@
 
 ## Results
 
-No compute result yet. The first submitted job will run the compact
-county-statistics benchmark and write `scoring/scores.json`.
+GPU smoke job `760996c2-e60` completed successfully on the compact benchmark
+with one variable and 80 counties. LME reached Spearman 0.681 for population,
+while parsed direct text output reached 0.435 with a 100% parseable response
+rate. This establishes `method_runs`; it is not yet enough for a robust
+`core_claim`.
 
 ## Remaining
 
-- Run the GPU smoke job and inspect whether LME beats direct text output.
-- If the result supports the core claim, package wrap-up scoring docs and submit
-  a broader run over all compact benchmark variables.
+- Submit a broader run over all five compact benchmark variables and inspect
+  whether the mean LME score beats direct text output.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
@@ -39,8 +41,10 @@ county-statistics benchmark and write `scoring/scores.json`.
   the next smoke run uses one variable over about 80 counties.
 - Local Python lacks pandas/torch, so processing and model execution are deferred
   to the container job after `environment/setup.sh` installs dependencies.
-- Current `scripts/run.sh` is intentionally an 80-county, one-variable smoke
-  test. A successful job can justify `method_runs`, not `core_claim`.
+- The first successful run used only 80 counties and one variable. The next job
+  expands to all five compact variables on a larger grouped sample.
+- Direct text parsing originally treated phrases such as "3.5 million" as 3.5;
+  `method/lme_county.py` now applies common magnitude words before evaluation.
 
 ## Deviations from Paper
 

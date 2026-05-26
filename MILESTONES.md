@@ -1,6 +1,6 @@
 # Reproduction Milestones
 
-**Current: none**
+**Current: method_runs**
 
 <!-- Milestone levels (update "Current" above as you progress):
   none             — just started, no meaningful progress yet
@@ -28,5 +28,11 @@
 - Replaced scoring documentation placeholders and validated repository structure with `python3 validate.py`.
 - Prepared a GPU test job to run the compact one-variable LME smoke test end to end.
 
+### [2026-05-26 17:43] - method_runs
+- GPU smoke job `760996c2-e60` completed successfully.
+- Ran the paper's LME computation end to end on 80 counties for population: completion prompts, last-token hidden states, grouped ridge CV, direct text generation, and artifact-based evaluation.
+- The smoke result was directionally positive on the compact benchmark, with LME Spearman 0.681 versus text-output Spearman 0.435.
+- Prepared the next job to run all five compact county variables on a larger grouped sample before assessing `core_claim`.
+
 ## Stop Justification
-- Completed at milestone `none`.
+- Completed at milestone `method_runs`.

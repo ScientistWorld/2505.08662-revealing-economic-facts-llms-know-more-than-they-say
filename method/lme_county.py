@@ -35,6 +35,12 @@ def parse_number(text: str, unit_hint: str) -> float:
         return math.nan
     value = float(matches[-1].replace(",", ""))
     lower = text.lower()
+    if re.search(r"\b(billion|bn)\b", lower):
+        value *= 1_000_000_000.0
+    elif re.search(r"\b(million|mn)\b", lower):
+        value *= 1_000_000.0
+    elif re.search(r"\b(thousand|k)\b", lower):
+        value *= 1_000.0
     if unit_hint == "percent" and 0 <= value <= 1 and ("%" in text or "percent" in lower):
         value *= 100.0
     return value

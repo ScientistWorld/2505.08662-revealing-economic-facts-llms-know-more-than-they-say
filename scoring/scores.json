@@ -2,11 +2,11 @@
   "experiments": {
     "county_statistics_core": {
       "results": {
-        "qwen_text_output": {
+        "text_output": {
           "mean_spearman": 0.4354951889501408,
           "text_response_rate": 1.0
         },
-        "qwen_lme": {
+        "lme": {
           "mean_spearman": 0.6809657759024847,
           "spearman_gain_vs_text": 0.24547058695234397,
           "text_response_rate": 1.0
