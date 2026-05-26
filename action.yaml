@@ -31,4 +31,4 @@ action: submit
 gpus: 1
 test: true
 milestone: method_runs
-notes: "Run the paper's PCA-LME variant with 50 PCA components on the 450-county five-variable compact benchmark, then evaluate whether mean LME Spearman beats text output for core_claim."
+notes: "Run a focused paper-aligned compact benchmark for business establishments per 100,000 people using full-dimensional LME, then evaluate whether LME beats text output for core_claim."

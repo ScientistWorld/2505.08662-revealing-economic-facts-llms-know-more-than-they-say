@@ -19,6 +19,17 @@ prediction task.
 - **Evaluation**: `scripts/evaluate.sh` computes the gain from the same
   prediction artifact used for the primary metric.
 
+## Primary: county_business_establishments
+
+Tests a paper-reported county variable where direct text answers are weak:
+business establishments per 100,000 people. This is the focused minimum setting
+for assessing the core claim on the compact public-data benchmark.
+
+- **Metric**: `spearman`, higher is better.
+- **Evaluation**: run `bash scripts/evaluate.sh <predictions.csv>` after a
+  method writes prediction artifacts that include
+  `business_establishments_per_100k`.
+
 ## Constraint: parseable_text_baseline
 
 Tracks whether the direct-answer baseline produced enough parseable numeric

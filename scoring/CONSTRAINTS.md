@@ -8,6 +8,10 @@ add external labelled county statistics to improve the score unless creating a
 separate experiment name. The purpose of the compact benchmark is to compare
 methods under identical observed labels and state-grouped splits.
 
+The compact business-establishments variable must be derived only from CORGIS
+firm counts and population. Do not replace it with a separately downloaded
+business registry under the same experiment name.
+
 For the paper-scale target, use the 2019 US-county variables listed in the
 paper's Table AIII and keep state as the grouping variable. If a source is
 substituted, document it and keep the variable definition as close as possible.

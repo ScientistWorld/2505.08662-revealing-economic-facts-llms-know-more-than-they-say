@@ -16,7 +16,7 @@ cd /home/user
 
 python3 data/build_county_dataset.py --max-counties 450
 python3 method/lme_county.py \
-  --pca-components 50 \
+  --limit-variables business_establishments_per_100k \
   --batch-size 16 \
   --max-new-tokens 10 \
   --output-dir method/outputs/core

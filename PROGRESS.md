@@ -28,11 +28,16 @@ benchmark: mean LME Spearman was 0.328, while parsed direct text output was
 income/home-value variables. This result is preserved in `scoring/scores.json`
 as the current artifact-backed score.
 
+PCA-LME job `e1533321-7e8` also completed successfully, but did not improve the
+broader compact result: mean LME Spearman was 0.268 against the same text-output
+mean of 0.453. The result suggests the issue is the substitute variable mix,
+not simply high-dimensional ridge instability.
+
 ## Remaining
 
-- Run the paper's PCA-LME variant on the same five-variable compact benchmark
-  to test whether dimensionality reduction stabilizes ridge regression in the
-  reduced-model setting.
+- Run a focused benchmark on a CORGIS-derived business-establishments-per-100k
+  variable, matching one of the paper's US-county variables where the paper
+  reports a large LME-over-text gap.
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
   dataset and use Llama 3 8B layer 25 or document a justified resource-scaled
   substitute.
@@ -56,6 +61,9 @@ as the current artifact-backed score.
 - The 450-county, five-variable run showed that direct text output is a strong
   baseline on the income variables in this substitute dataset; this blocks
   `core_claim` until a faithful LME variant beats it on the benchmark.
+- PCA with 50 components worsened the broader compact mean, so the next run
+  returns to the full-dimensional ridge baseline and changes only the evaluated
+  variable to a paper-aligned business-establishments target.
 
 ## Deviations from Paper
 

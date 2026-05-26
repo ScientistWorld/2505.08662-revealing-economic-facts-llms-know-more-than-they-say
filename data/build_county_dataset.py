@@ -40,6 +40,16 @@ VARIABLES = {
         "transform": "none",
         "unit_hint": "percent",
     },
+    "business_establishments_per_100k": {
+        "source": None,
+        "prompt_name": "number of business establishments per 100,000 people",
+        "transform": "log",
+        "unit_hint": "establishments per 100,000 people",
+    },
+}
+
+DERIVED_COLUMNS = {
+    "business_establishments_per_100k": ["Employment.Firms.Total", "Population.2020 Population"],
 }
 
 
@@ -52,7 +62,9 @@ def main() -> None:
     args = parser.parse_args()
 
     raw = pd.read_csv(args.input)
-    columns = ["County", "State"] + [spec["source"] for spec in VARIABLES.values()]
+    source_columns = [spec["source"] for spec in VARIABLES.values() if spec["source"] is not None]
+    derived_columns = sorted({col for cols in DERIVED_COLUMNS.values() for col in cols})
+    columns = list(dict.fromkeys(["County", "State"] + source_columns + derived_columns))
     df = raw[columns].copy()
     df = df.replace(-1, pd.NA).dropna()
     df["entity"] = df["County"].astype(str) + ", " + df["State"].astype(str)
@@ -60,9 +72,14 @@ def main() -> None:
 
     out = df[["entity", "group"]].copy()
     for name, spec in VARIABLES.items():
-        out[name] = pd.to_numeric(df[spec["source"]], errors="coerce")
+        if name == "business_establishments_per_100k":
+            firms = pd.to_numeric(df["Employment.Firms.Total"], errors="coerce")
+            population = pd.to_numeric(df["Population.2020 Population"], errors="coerce")
+            out[name] = firms / population * 100_000.0
+        else:
+            out[name] = pd.to_numeric(df[spec["source"]], errors="coerce")
     out = out.dropna()
-    out = out[out["population"] > 0]
+    out = out[(out["population"] > 0) & (out["business_establishments_per_100k"] > 0)]
 
     # Keep whole state groups together to preserve grouped evaluation semantics.
     states = pd.Series(out["group"].unique()).sample(frac=1.0, random_state=args.seed).tolist()

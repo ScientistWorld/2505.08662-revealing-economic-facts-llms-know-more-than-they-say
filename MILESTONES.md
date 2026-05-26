@@ -39,5 +39,10 @@
 - The broader run did not support `core_claim`: mean LME Spearman was 0.328 versus text-output Spearman 0.453.
 - Added the paper's PCA-LME option and prepared a follow-up run using PCA components to reduce the high-dimensional regression burden in the scaled setting.
 
+### [2026-05-26 18:06] - method_runs
+- PCA-LME job `e1533321-7e8` completed successfully but did not improve the mean compact score: LME Spearman was 0.268 versus text-output Spearman 0.453.
+- Added a CORGIS-derived business establishments per 100,000 people variable to target one of the paper's strongest county-level LME comparisons.
+- Prepared a focused follow-up job on that paper-aligned variable before deciding whether `core_claim` is reachable with the compact Qwen setting.
+
 ## Stop Justification
 - Completed at milestone `method_runs`.

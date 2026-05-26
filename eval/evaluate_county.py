@@ -42,6 +42,14 @@ def main() -> None:
     lme_mean = float(np.mean(lme_values)) if lme_values else math.nan
     text_mean = float(np.mean(text_values)) if text_values else math.nan
 
+    per_variable = {
+        variable: {
+            "lme_spearman": lme,
+            "text_spearman": txt,
+            "text_response_rate": response_rate,
+        }
+        for variable, lme, txt, response_rate in variable_rows
+    }
     scores = {
         "experiments": {
             "county_statistics_core": {
@@ -56,17 +64,25 @@ def main() -> None:
                         "text_response_rate": float(np.mean(response_rates)),
                     },
                 },
-                "per_variable": {
-                    variable: {
-                        "lme_spearman": lme,
-                        "text_spearman": txt,
-                        "text_response_rate": response_rate,
-                    }
-                    for variable, lme, txt, response_rate in variable_rows
-                },
+                "per_variable": per_variable,
             }
         }
     }
+    if "business_establishments_per_100k" in per_variable:
+        row = per_variable["business_establishments_per_100k"]
+        scores["experiments"]["county_business_establishments"] = {
+            "results": {
+                args.baseline_name: {
+                    "spearman": row["text_spearman"],
+                    "text_response_rate": row["text_response_rate"],
+                },
+                args.method_name: {
+                    "spearman": row["lme_spearman"],
+                    "spearman_gain_vs_text": row["lme_spearman"] - row["text_spearman"],
+                    "text_response_rate": row["text_response_rate"],
+                },
+            }
+        }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w") as f:
         json.dump(scores, f, indent=2)
