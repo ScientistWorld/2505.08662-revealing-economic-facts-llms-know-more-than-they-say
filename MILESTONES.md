@@ -29,4 +29,4 @@
 - Layer `-16` with 25 PCA components further strengthened the focused business-establishments result to LME Spearman 0.237 versus direct text -0.130.
 
 ## Stop Justification
-- Stopping at `core_claim_plus`: the compact public reproduction now supports the core hidden-state-over-text claim on the paper-aligned business variable and one additional variable, plus layer/PCA robustness sweeps. The broader six-variable compact mean still favors direct text, so stronger milestones would require assembling the paper-scale county dataset or adding additional secondary experiments beyond the current budgeted compact setup.
+- Completed at milestone `core_claim_plus`.
