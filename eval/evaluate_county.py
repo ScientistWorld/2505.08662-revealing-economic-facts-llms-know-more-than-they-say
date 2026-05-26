@@ -84,10 +84,19 @@ def evaluate_rows(rows: list[dict[str, str]], method_name: str, baseline_name: s
                 text_pred.append(math.nan)
         lme = finite_spearman_lists(truth, lme_pred)
         txt = finite_spearman_lists(truth, text_pred)
+        lme_mae = finite_mae_lists(truth, lme_pred)
+        text_mae = finite_mae_lists(truth, text_pred)
         response_rate = sum(math.isfinite(x) for x in text_pred) / len(text_pred)
-        variable_rows.append((variable, lme, txt, response_rate))
+        variable_rows.append((variable, lme, txt, lme_mae, text_mae, response_rate))
 
     return build_scores(variable_rows, method_name, baseline_name)
+
+
+def finite_mae_lists(a: list[float], b: list[float]) -> float:
+    pairs = [(x, y) for x, y in zip(a, b) if math.isfinite(x) and math.isfinite(y)]
+    if not pairs:
+        return math.nan
+    return sum(abs(x - y) for x, y in pairs) / len(pairs)
 
 
 def build_scores(variable_rows, method_name: str, baseline_name: str) -> dict:
@@ -99,17 +108,23 @@ def build_scores(variable_rows, method_name: str, baseline_name: str) -> dict:
         mean = np.mean
     lme_values = [row[1] for row in variable_rows if finite(row[1])]
     text_values = [row[2] for row in variable_rows if finite(row[2])]
-    response_rates = [row[3] for row in variable_rows]
+    lme_maes = [row[3] for row in variable_rows if finite(row[3])]
+    text_maes = [row[4] for row in variable_rows if finite(row[4])]
+    response_rates = [row[5] for row in variable_rows]
     lme_mean = float(mean(lme_values)) if lme_values else math.nan
     text_mean = float(mean(text_values)) if text_values else math.nan
+    lme_mean_mae = float(mean(lme_maes)) if lme_maes else math.nan
+    text_mean_mae = float(mean(text_maes)) if text_maes else math.nan
 
     per_variable = {
         variable: {
             "lme_spearman": lme,
             "text_spearman": txt,
+            "lme_mean_abs_error": lme_mae,
+            "text_mean_abs_error": text_mae,
             "text_response_rate": response_rate,
         }
-        for variable, lme, txt, response_rate in variable_rows
+        for variable, lme, txt, lme_mae, text_mae, response_rate in variable_rows
     }
     scores = {
         "experiments": {
@@ -117,11 +132,14 @@ def build_scores(variable_rows, method_name: str, baseline_name: str) -> dict:
                 "results": {
                     baseline_name: {
                         "mean_spearman": text_mean,
+                        "mean_abs_error": text_mean_mae,
                         "text_response_rate": float(mean(response_rates)),
                     },
                     method_name: {
                         "mean_spearman": lme_mean,
                         "spearman_gain_vs_text": lme_mean - text_mean,
+                        "mean_abs_error": lme_mean_mae,
+                        "mae_gain_vs_text": text_mean_mae - lme_mean_mae,
                         "text_response_rate": float(mean(response_rates)),
                     },
                 },
@@ -135,11 +153,14 @@ def build_scores(variable_rows, method_name: str, baseline_name: str) -> dict:
             "results": {
                 baseline_name: {
                     "spearman": row["text_spearman"],
+                    "mean_abs_error": row["text_mean_abs_error"],
                     "text_response_rate": row["text_response_rate"],
                 },
                 method_name: {
                     "spearman": row["lme_spearman"],
                     "spearman_gain_vs_text": row["lme_spearman"] - row["text_spearman"],
+                    "mean_abs_error": row["lme_mean_abs_error"],
+                    "mae_gain_vs_text": row["text_mean_abs_error"] - row["lme_mean_abs_error"],
                     "text_response_rate": row["text_response_rate"],
                 },
             }
@@ -164,8 +185,15 @@ def main() -> None:
         for variable, group in pred.groupby("variable"):
             lme = finite_spearman(group["truth_transformed"], group["lme_prediction"])
             txt = finite_spearman(group["truth_transformed"], group["text_prediction_transformed"])
+            truth = group["truth_transformed"].to_numpy(dtype=float)
+            lme_pred = group["lme_prediction"].to_numpy(dtype=float)
+            text_pred = group["text_prediction_transformed"].to_numpy(dtype=float)
+            lme_mask = np.isfinite(truth) & np.isfinite(lme_pred)
+            text_mask = np.isfinite(truth) & np.isfinite(text_pred)
+            lme_mae = float(np.mean(np.abs(truth[lme_mask] - lme_pred[lme_mask]))) if lme_mask.any() else math.nan
+            text_mae = float(np.mean(np.abs(truth[text_mask] - text_pred[text_mask]))) if text_mask.any() else math.nan
             response_rate = float(np.isfinite(group["text_prediction_transformed"].to_numpy(dtype=float)).mean())
-            variable_rows.append((variable, lme, txt, response_rate))
+            variable_rows.append((variable, lme, txt, lme_mae, text_mae, response_rate))
         scores = build_scores(variable_rows, args.method_name, args.baseline_name)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w") as f:

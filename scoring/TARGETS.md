@@ -21,9 +21,19 @@ Tests whether the system improves on direct numeric answers from the same
 prompted language model, rather than merely solving an easier supervised
 prediction task.
 
-- **Metric**: `spearman_gain_vs_text`, higher is better.
+- **Metrics**: `spearman_gain_vs_text` and `mae_gain_vs_text`, higher is
+  better.
 - **Evaluation**: `scripts/evaluate.sh` computes the gain from the same
   prediction artifact used for the primary metric.
+
+## Constraint: calibrated_transformed_values
+
+Checks that a method does not only improve rank order while producing
+badly-scaled transformed values.
+
+- **Metric**: `mean_abs_error`, lower is better.
+- **Evaluation**: `scripts/evaluate.sh` computes absolute error on the
+  transformed scale from saved prediction artifacts.
 
 ## Paper Reference: county_business_establishments
 

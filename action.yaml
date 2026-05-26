@@ -2,4 +2,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Replaced HF download aliases with executable huggingface-cli commands and made scripts resolve paths from the clone root; public URLs were HEAD-checked."
+notes: "Final audit complete. The compact LME reproduction implements the paper method, scores saved artifacts independently, and now reports both Spearman benefit and MAE/gain constraint metrics."

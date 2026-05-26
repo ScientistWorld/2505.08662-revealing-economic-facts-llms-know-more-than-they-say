@@ -4,6 +4,16 @@
 
 ## Progress Log
 
+### [2026-05-26 20:10] - core_claim_plus
+- Final audit confirmed `method/` implements the paper's actual LME computation
+  and `eval/` scores saved prediction artifacts without importing method code.
+- Regenerated `scoring/scores.json` from the focused core-claim artifact with
+  both benefit metrics and constraint metrics: Spearman gain over direct text,
+  transformed-scale MAE, and MAE gain over direct text.
+- The milestone remains a compact, resource-scaled reproduction: Qwen2.5-7B,
+  public CORGIS county data, one focused county variable in the standard score,
+  plus broader diagnostic artifacts.
+
 ### [2026-05-26 19:06] - core_claim_plus
 - Continuation audit confirmed the implementation is a real LME reproduction,
   not a surrogate: it extracts last-token hidden states, trains grouped ridge

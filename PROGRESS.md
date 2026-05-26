@@ -95,6 +95,12 @@ called `scripts/download.sh`, which would fail or hang on no-internet compute
 nodes. The script now treats downloads as a precondition, checks for the compact
 county data and Qwen2.5-7B config, and then runs `scripts/method.sh`.
 
+Final scoring-contract audit added transformed-scale absolute-error metrics to
+the standard evaluator and regenerated `scoring/scores.json` from the saved
+prediction artifact. The focused core-claim run now reports both the benefit
+and constraint sides: LME Spearman 0.237 versus direct text -0.130, LME MAE
+0.238 versus direct text MAE 3.604, and positive gains on both metrics.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
@@ -107,6 +113,10 @@ county data and Qwen2.5-7B config, and then runs `scripts/method.sh`.
   stronger milestone: the method beats direct text on the focused paper-aligned
   business variable and one additional variable, while direct text remains
   stronger on the six-variable mean.
+- The standard `scores.json` intentionally remains focused on the compact
+  business-establishments artifact. The broader diagnostic artifacts remain in
+  `scoring/scores_multivar_7b.json` and sweep summaries, but they do not support
+  a majority-style claim.
 
 ## Issues
 
