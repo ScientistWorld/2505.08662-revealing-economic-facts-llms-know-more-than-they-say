@@ -1,10 +1,10 @@
 # Evaluation Targets
 
-## Paper Reference: county_statistics_core
+## Paper Context
 
-Documents the paper-scale Table AIII target in `scoring/reference.json`. The
-runnable public-data substitute below uses distinct `compact_*` score keys so
-validation does not compare substitute numbers directly to paper-scale numbers.
+`scoring/reference.json` retains the paper-scale US-county Table AIII numbers
+for context. They are not runnable targets in the compact public-data gym, so
+they are intentionally not listed as score targets here.
 
 ## Primary: compact_county_statistics_core
 
@@ -34,11 +34,6 @@ badly-scaled transformed values.
 - **Metric**: `mean_abs_error`, lower is better.
 - **Evaluation**: `scripts/evaluate.sh` computes absolute error on the
   transformed scale from saved prediction artifacts.
-
-## Paper Reference: county_business_establishments
-
-Documents the paper-scale business-establishments row in
-`scoring/reference.json`.
 
 ## Primary: compact_county_business_establishments
 

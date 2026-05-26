@@ -49,7 +49,7 @@
       }
     },
     "compact_county_statistics_core": {
-      "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
+      "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the current reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
       "reference_kind": "runnable_substitute_anchor",
       "weight": 0.649,
       "primary_metric": "mean_spearman",
@@ -63,13 +63,16 @@
       "results": {
         "text_output": {
           "type": "baseline",
-          "mean_spearman": -0.12647870889764085,
+          "mean_spearman": -0.1301684581607261,
+          "mean_abs_error": 3.603737730202633,
           "text_response_rate": 1.0
         },
         "lme": {
           "type": "proposed",
-          "mean_spearman": 0.1318841124115548,
-          "spearman_gain_vs_text": 0.25836282130919563,
+          "mean_spearman": 0.2369201493999147,
+          "spearman_gain_vs_text": 0.3670886075606408,
+          "mean_abs_error": 0.2378340526928562,
+          "mae_gain_vs_text": 3.365903677509777,
           "text_response_rate": 1.0
         }
       }
@@ -89,13 +92,16 @@
       "results": {
         "text_output": {
           "type": "baseline",
-          "spearman": -0.12647870889764085,
+          "spearman": -0.1301684581607261,
+          "mean_abs_error": 3.603737730202633,
           "text_response_rate": 1.0
         },
         "lme": {
           "type": "proposed",
-          "spearman": 0.1318841124115548,
-          "spearman_gain_vs_text": 0.25836282130919563,
+          "spearman": 0.2369201493999147,
+          "spearman_gain_vs_text": 0.3670886075606408,
+          "mean_abs_error": 0.2378340526928562,
+          "mae_gain_vs_text": 3.365903677509777,
           "text_response_rate": 1.0
         }
       }

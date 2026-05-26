@@ -1,10 +1,10 @@
 # Experiment Overview
 
-## county_statistics_core
+## Paper Context
 
-Paper-scale reference experiment from Table AIII. It is retained in
-`scoring/reference.json` for context, but the runnable compact reproduction
-uses `compact_county_statistics_core`.
+Paper-scale US-county Table AIII values are retained in
+`scoring/reference.json` for context. The runnable benchmark uses the compact
+public-data experiments below.
 
 ## compact_county_statistics_core
 
@@ -14,12 +14,6 @@ observed county statistics and also checks whether the estimates improve on the
 same model's direct numeric text answers. The current runnable benchmark is a
 compact public-data version used to verify the reproduction pipeline; the paper
 reference numbers document the full US-county target.
-
-## county_business_establishments
-
-Paper-scale reference experiment from Table AIII. It is retained in
-`scoring/reference.json` for context, but the runnable compact reproduction
-uses `compact_county_business_establishments`.
 
 ## compact_county_business_establishments
 

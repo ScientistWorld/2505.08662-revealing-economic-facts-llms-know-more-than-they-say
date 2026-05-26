@@ -101,6 +101,13 @@ prediction artifact. The focused core-claim run now reports both the benefit
 and constraint sides: LME Spearman 0.237 versus direct text -0.130, LME MAE
 0.238 versus direct text MAE 3.604, and positive gains on both metrics.
 
+Follow-up audit hardened the reusable scoring path. `eval/evaluate_county.py`
+now discovers a generic method prediction column, so future methods do not have
+to emit an `lme_prediction` column, and it computes method/text metrics on the
+same valid rows. `TARGETS.md` and `EXPERIMENTS.md` now list only the runnable
+compact score targets, while the paper-scale Table AIII values remain
+contextual references in `scoring/reference.json`.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
@@ -117,6 +124,10 @@ and constraint sides: LME Spearman 0.237 versus direct text -0.130, LME MAE
   business-establishments artifact. The broader diagnostic artifacts remain in
   `scoring/scores_multivar_7b.json` and sweep summaries, but they do not support
   a majority-style claim.
+- The full paper procedure averages 25 repeats of 5-fold grouped CV. The
+  compact artifact uses a single grouped CV pass to stay within the resource
+  budget; extending this evaluator to repeated grouped splits is the next
+  paper-fidelity improvement.
 
 ## Issues
 

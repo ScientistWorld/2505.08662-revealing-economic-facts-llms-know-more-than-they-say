@@ -202,12 +202,28 @@ def main() -> None:
 
         pred_text = transform(text_values, spec["transform"])
         valid_text = np.isfinite(pred_text) & np.isfinite(y)
-        lme_spear = float(spearmanr(y, pred_lme, nan_policy="omit").statistic)
-        text_spear = float(spearmanr(y[valid_text], pred_text[valid_text]).statistic) if valid_text.sum() >= 3 else math.nan
+        valid_compare = valid_text & np.isfinite(pred_lme)
+        if args.skip_text:
+            lme_spear = float(spearmanr(y, pred_lme, nan_policy="omit").statistic)
+            text_spear = math.nan
+        else:
+            # Match the paper's comparison protocol: text and LME are evaluated
+            # on the same parseable direct-output observations.
+            lme_spear = (
+                float(spearmanr(y[valid_compare], pred_lme[valid_compare]).statistic)
+                if valid_compare.sum() >= 3
+                else math.nan
+            )
+            text_spear = (
+                float(spearmanr(y[valid_compare], pred_text[valid_compare]).statistic)
+                if valid_compare.sum() >= 3
+                else math.nan
+            )
         summary[variable] = {
             "lme_spearman": lme_spear,
             "text_spearman": text_spear,
             "text_response_rate": float(valid_text.mean()),
+            "comparison_observations": int(valid_compare.sum()),
         }
         print(f"Finished {variable}: {summary[variable]}", flush=True)
 

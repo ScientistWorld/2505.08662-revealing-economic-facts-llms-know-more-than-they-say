@@ -66,7 +66,23 @@ def finite_spearman(a, b) -> float:
     return float(spearmanr(a.to_numpy(dtype=float)[mask], b.to_numpy(dtype=float)[mask]).statistic)
 
 
-def evaluate_rows(rows: list[dict[str, str]], method_name: str, baseline_name: str) -> dict:
+def method_prediction_columns(rows: list[dict[str, str]]) -> list[str]:
+    if not rows:
+        return []
+    ignored = {
+        "text_prediction_raw",
+        "text_prediction_transformed",
+    }
+    columns = []
+    for column in rows[0].keys():
+        if column in ignored:
+            continue
+        if column.endswith("_prediction") or column == "prediction":
+            columns.append(column)
+    return columns
+
+
+def evaluate_rows(rows: list[dict[str, str]], method_name: str, baseline_name: str, prediction_column: str) -> dict:
     grouped: dict[str, list[dict[str, str]]] = {}
     for row in rows:
         grouped.setdefault(row["variable"], []).append(row)
@@ -74,7 +90,7 @@ def evaluate_rows(rows: list[dict[str, str]], method_name: str, baseline_name: s
     variable_rows = []
     for variable, group in grouped.items():
         truth = [float(row["truth_transformed"]) for row in group]
-        lme_pred = [float(row["lme_prediction"]) for row in group]
+        method_pred = [float(row[prediction_column]) for row in group]
         text_pred = []
         for row in group:
             value = row.get("text_prediction_transformed", "")
@@ -82,10 +98,14 @@ def evaluate_rows(rows: list[dict[str, str]], method_name: str, baseline_name: s
                 text_pred.append(float(value))
             except ValueError:
                 text_pred.append(math.nan)
-        lme = finite_spearman_lists(truth, lme_pred)
-        txt = finite_spearman_lists(truth, text_pred)
-        lme_mae = finite_mae_lists(truth, lme_pred)
-        text_mae = finite_mae_lists(truth, text_pred)
+        valid = [math.isfinite(x) and math.isfinite(y) and math.isfinite(z) for x, y, z in zip(truth, method_pred, text_pred)]
+        truth_valid = [x for x, keep in zip(truth, valid) if keep]
+        method_valid = [x for x, keep in zip(method_pred, valid) if keep]
+        text_valid = [x for x, keep in zip(text_pred, valid) if keep]
+        lme = finite_spearman_lists(truth_valid, method_valid)
+        txt = finite_spearman_lists(truth_valid, text_valid)
+        lme_mae = finite_mae_lists(truth_valid, method_valid)
+        text_mae = finite_mae_lists(truth_valid, text_valid)
         response_rate = sum(math.isfinite(x) for x in text_pred) / len(text_pred)
         variable_rows.append((variable, lme, txt, lme_mae, text_mae, response_rate))
 
@@ -174,24 +194,44 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=Path("scoring/scores.json"))
     parser.add_argument("--method-name", default="lme")
     parser.add_argument("--baseline-name", default="text_output")
+    parser.add_argument("--prediction-column", default=None)
     args = parser.parse_args()
 
     if pd is None:
         with args.predictions.open(newline="") as f:
-            scores = evaluate_rows(list(csv.DictReader(f)), args.method_name, args.baseline_name)
+            rows = list(csv.DictReader(f))
+        prediction_columns = [args.prediction_column] if args.prediction_column else method_prediction_columns(rows)
+        if len(prediction_columns) != 1:
+            raise ValueError(f"Expected exactly one method prediction column, found {prediction_columns}")
+        scores = evaluate_rows(rows, args.method_name, args.baseline_name, prediction_columns[0])
     else:
         pred = pd.read_csv(args.predictions)
+        if args.prediction_column:
+            prediction_columns = [args.prediction_column]
+        else:
+            prediction_columns = [
+                column
+                for column in pred.columns
+                if (column.endswith("_prediction") or column == "prediction")
+                and column not in {"text_prediction_raw", "text_prediction_transformed"}
+            ]
+        if len(prediction_columns) != 1:
+            raise ValueError(f"Expected exactly one method prediction column, found {prediction_columns}")
+        prediction_column = prediction_columns[0]
         variable_rows = []
         for variable, group in pred.groupby("variable"):
-            lme = finite_spearman(group["truth_transformed"], group["lme_prediction"])
-            txt = finite_spearman(group["truth_transformed"], group["text_prediction_transformed"])
             truth = group["truth_transformed"].to_numpy(dtype=float)
-            lme_pred = group["lme_prediction"].to_numpy(dtype=float)
+            lme_pred = group[prediction_column].to_numpy(dtype=float)
             text_pred = group["text_prediction_transformed"].to_numpy(dtype=float)
-            lme_mask = np.isfinite(truth) & np.isfinite(lme_pred)
-            text_mask = np.isfinite(truth) & np.isfinite(text_pred)
-            lme_mae = float(np.mean(np.abs(truth[lme_mask] - lme_pred[lme_mask]))) if lme_mask.any() else math.nan
-            text_mae = float(np.mean(np.abs(truth[text_mask] - text_pred[text_mask]))) if text_mask.any() else math.nan
+            valid_mask = np.isfinite(truth) & np.isfinite(lme_pred) & np.isfinite(text_pred)
+            if valid_mask.sum() >= 3:
+                lme = float(spearmanr(truth[valid_mask], lme_pred[valid_mask]).statistic)
+                txt = float(spearmanr(truth[valid_mask], text_pred[valid_mask]).statistic)
+            else:
+                lme = math.nan
+                txt = math.nan
+            lme_mae = float(np.mean(np.abs(truth[valid_mask] - lme_pred[valid_mask]))) if valid_mask.any() else math.nan
+            text_mae = float(np.mean(np.abs(truth[valid_mask] - text_pred[valid_mask]))) if valid_mask.any() else math.nan
             response_rate = float(np.isfinite(group["text_prediction_transformed"].to_numpy(dtype=float)).mean())
             variable_rows.append((variable, lme, txt, lme_mae, text_mae, response_rate))
         scores = build_scores(variable_rows, args.method_name, args.baseline_name)

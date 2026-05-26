@@ -4,6 +4,17 @@
 
 ## Progress Log
 
+### [2026-05-26 20:35] - core_claim_plus
+- Follow-up audit hardened the scoring contract: the standard evaluator now
+  discovers a generic method prediction column instead of requiring the
+  paper-method column name, and compares LME/text metrics on the same valid
+  rows.
+- Updated target and experiment docs so only runnable compact experiments are
+  listed as score targets; paper-scale Table AIII numbers remain contextual in
+  `scoring/reference.json`.
+- Re-ran `bash scripts/evaluate.sh method/outputs/core/predictions.csv
+  scoring/scores.json` and `python3 validate.py --compare`; all checks passed.
+
 ### [2026-05-26 20:34] - core_claim_plus
 - Final verification confirmed the compact gym is usable in improve and
   from-scratch modes: evaluation reads artifacts, train/test scoring is wired,
