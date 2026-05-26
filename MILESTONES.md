@@ -4,6 +4,14 @@
 
 ## Progress Log
 
+### [2026-05-26 20:34] - core_claim_plus
+- Final verification confirmed the compact gym is usable in improve and
+  from-scratch modes: evaluation reads artifacts, train/test scoring is wired,
+  download sources are reachable, and method-agnostic docs no longer leak the
+  solution algorithm.
+- Wrote `VERIFICATION.md` documenting the final judgment and the key limitation:
+  this is a compact public-data reproduction, not the full paper-scale result.
+
 ### [2026-05-26 20:10] - core_claim_plus
 - Final audit confirmed `method/` implements the paper's actual LME computation
   and `eval/` scores saved prediction artifacts without importing method code.

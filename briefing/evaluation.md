@@ -13,7 +13,7 @@ as numeric values.
 
 The main baseline is direct numeric text output from the same prompted language
 model. The target level comes from the paper's US county Table AIII: mean
-Spearman 0.531 for direct text output and 0.692 for the proposed LME system
+Spearman 0.531 for direct text output and 0.692 for the best reported system
 across nine county variables.
 
 ## Evaluation Protocol
