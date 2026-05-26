@@ -14,10 +14,12 @@ cd /home/user
 if [ "$#" -eq 0 ]; then
   MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
   test -f "${MODEL_PATH}/config.json"
-  echo "Running default LME method with ${MODEL_PATH}"
+  echo "Running focused compact LME method with ${MODEL_PATH}"
   python3 method/lme_county.py \
     --model-path "${MODEL_PATH}" \
     --limit-variables business_establishments_per_100k \
+    --layer-index -16 \
+    --pca-components 25 \
     --batch-size 4 \
     --max-new-tokens 10
 else

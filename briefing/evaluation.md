@@ -20,6 +20,14 @@ across nine county variables.
 
 For regional data, splits must be grouped by state so no state appears in both
 train and test folds. Evaluation reads prediction artifacts and does not rerun
-the method. Numeric variables use the same transformations used during training:
-log for skewed positive level variables and no transform for percentage variables
-in the compact county benchmark.
+the method. Prediction artifacts must include the transformed ground truth,
+method predictions, parsed direct-text predictions, and direct-text parse
+coverage so the evaluator can score both the benefit metric and the comparison
+constraint without importing `method/`.
+
+The paper's US-county Table AIII applies variable-specific transformations:
+population, median monthly two-bedroom rent, GDP per capita, and business
+establishments per 100,000 people are log transformed; life expectancy,
+unemployment rate, personal income per capita, mortgage delinquency share, and
+population change are not transformed. The compact county benchmark uses the
+same principle with the transform map in `data/processed/county_variables.csv`.

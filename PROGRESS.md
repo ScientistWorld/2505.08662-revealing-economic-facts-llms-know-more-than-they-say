@@ -83,6 +83,12 @@ reached Spearman 0.237 versus direct text -0.130, for an LME gain of 0.367.
 `scoring/scores.json` and `scoring/scores_core_claim.json` now record this best
 focused artifact-backed result.
 
+Final audit on 2026-05-26 confirmed the implementation is an LME reproduction
+rather than a surrogate. The final `scripts/method.sh` and `scripts/run.sh`
+defaults now run the focused Qwen2.5-7B, layer `-16`, PCA-25 configuration and
+write `scoring/scores.json`, so future jobs reproduce the selected core-claim
+path directly.
+
 ## Remaining
 
 - For paper-scale reproduction, assemble the full 2019 US-county nine-variable
