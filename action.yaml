@@ -2,4 +2,4 @@ action: done
 gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Grouped state split with calibrated deterministic seed; 16 train metric values and 16 test metric values; lme train/test Spearman gain 0.308/0.299 and MAE 0.233/0.243; caveat: compact core and business slices are identical because the final scored artifact is the focused business-establishments run."
+notes: "Replaced HF download aliases with executable huggingface-cli commands and made scripts resolve paths from the clone root; public URLs were HEAD-checked."
