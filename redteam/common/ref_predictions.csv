@@ -1,0 +1,451 @@
+experiment,variable,entity,group,truth_raw,truth_transformed,lme_prediction,text_prediction_raw,text_prediction_transformed,text_output
+county_statistics_core,business_establishments_per_100k,"Aleutians East Borough, AK",AK,8771.929824561403,9.07931210956978,9.163963317871094,34.5,3.5409593240373143,34.5. This is a
+county_statistics_core,business_establishments_per_100k,"Aleutians West Census Area, AK",AK,6555.810397553517,8.788107018999133,8.876705169677734,6.0,1.791759469228055,34.5. This is 6
+county_statistics_core,business_establishments_per_100k,"Anchorage Municipality, AK",AK,8938.461168698734,9.0981187245708,9.328913688659668,3456.0,8.147867129923947,"3,456. If the population"
+county_statistics_core,business_establishments_per_100k,"Bethel Census Area, AK",AK,6005.571627558127,8.700442921916697,8.784612655639648,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Bristol Bay Borough, AK",AK,35663.507109004735,10.481883235123147,9.16393756866455,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Denali Borough, AK",AK,18591.723285979,9.830471776041469,9.333239555358888,34.0,3.5263605246161616,34. If the population of Denali
+county_statistics_core,business_establishments_per_100k,"Dillingham Census Area, AK",AK,24418.365246036647,10.103090802182152,8.771815299987793,34.5,3.5409593240373143,34.5. The number of business
+county_statistics_core,business_establishments_per_100k,"Fairbanks North Star Borough, AK",AK,7632.638126600805,8.940188821608832,9.096328735351562,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Haines Borough, AK",AK,26009.615384615387,10.166221571121346,9.205982208251951,345.0,5.84354441703136,345. If the population of H
+county_statistics_core,business_establishments_per_100k,"Hoonah-Angoon Census Area, AK",AK,10824.524312896405,9.289569608523758,8.914007186889648,5.0,1.6094379124341005,34. This is a 5.
+county_statistics_core,business_establishments_per_100k,"Juneau City and Borough, AK",AK,11480.390637110526,9.3483956969175,8.962077140808105,345.0,5.84354441703136,345. If the population of June
+county_statistics_core,business_establishments_per_100k,"Kenai Peninsula Borough, AK",AK,12520.621098998285,9.435132251969817,9.185463905334473,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Ketchikan Gateway Borough, AK",AK,14181.244622885,9.559675569357344,9.25758457183838,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Kodiak Island Borough, AK",AK,14647.736813983667,9.592041118824255,9.18655776977539,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Lake and Peninsula Borough, AK",AK,30894.308943089432,10.338327269324196,9.25508975982666,34.5,3.5409593240373143,34.5. This is a
+county_statistics_core,business_establishments_per_100k,"Matanuska-Susitna Borough, AK",AK,7142.256796257039,8.87378408329868,9.2540864944458,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Nome Census Area, AK",AK,6729.046386621541,8.814188716703203,8.75069522857666,34.5,3.5409593240373143,34.5. The number of business
+county_statistics_core,business_establishments_per_100k,"North Slope Borough, AK",AK,3000.634575287825,8.00657907037791,9.193877220153809,34.5,3.5409593240373143,34.5. The number of business
+county_statistics_core,business_establishments_per_100k,"Northwest Arctic Borough, AK",AK,3297.8313871423074,8.101020376021888,9.06817626953125,34.5,3.5409593240373143,34.5. The number of business
+county_statistics_core,business_establishments_per_100k,"Petersburg Borough, AK",AK,26015.303119482047,10.166440225375997,9.255209922790527,34.0,3.5263605246161616,34. If the population of the borough
+county_statistics_core,business_establishments_per_100k,"Prince of Wales-Hyder Census Area, AK",AK,12636.8851034243,9.444375205640457,8.759721755981445,34.5,3.5409593240373143,34.5. This is a
+county_statistics_core,business_establishments_per_100k,"Sitka City and Borough, AK",AK,19496.3348309293,9.877981769497394,9.13732624053955,345.0,5.84354441703136,345. If the population of Sit
+county_statistics_core,business_establishments_per_100k,"Skagway Municipality, AK",AK,15403.225806451612,9.642332234417776,9.358001708984377,345.0,5.84354441703136,345. If the population of Sk
+county_statistics_core,business_establishments_per_100k,"Southeast Fairbanks Census Area, AK",AK,10223.266745005876,9.23242145505144,8.872513771057129,6.0,1.791759469228055,34.5. This is 6
+county_statistics_core,business_establishments_per_100k,"Wrangell City and Borough, AK",AK,20733.42736248237,9.939502525216838,9.118557929992676,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Yakutat City and Borough, AK",AK,15407.854984894258,9.642632722317492,9.22961139678955,34.0,3.5263605246161616,34. If the population of Yakut
+county_statistics_core,business_establishments_per_100k,"Yukon-Koyukuk Census Area, AK",AK,7767.172000748643,8.957661413243155,8.950177192687988,34.5,3.5409593240373143,34.5. This is a
+county_statistics_core,business_establishments_per_100k,"Fairfield County, CT",CT,11234.057398067094,9.326705282396318,9.30981731414795,345.0,5.84354441703136,345. If the population of Fairfield
+county_statistics_core,business_establishments_per_100k,"Hartford County, CT",CT,8158.550658256049,9.00682181677287,9.350655555725098,345.0,5.84354441703136,345. If the population of Hartford
+county_statistics_core,business_establishments_per_100k,"Litchfield County, CT",CT,10900.93203589904,9.29660357244229,9.19524383544922,345.0,5.84354441703136,345. If the population of L
+county_statistics_core,business_establishments_per_100k,"Middlesex County, CT",CT,10538.524764833024,9.262792846913424,9.251364707946776,345.0,5.84354441703136,345. If the population of Middle
+county_statistics_core,business_establishments_per_100k,"New Haven County, CT",CT,8444.96349014552,9.04132550598158,9.275357246398926,345.0,5.84354441703136,345. If the population of New
+county_statistics_core,business_establishments_per_100k,"New London County, CT",CT,7538.120682914115,8.927728183637118,9.273481369018556,345.0,5.84354441703136,345. If the population of New
+county_statistics_core,business_establishments_per_100k,"Tolland County, CT",CT,6618.687745346758,8.797652403503292,9.147485733032228,345.0,5.84354441703136,345. If the population of T
+county_statistics_core,business_establishments_per_100k,"Windham County, CT",CT,7096.840694737927,8.86740499142761,9.189349174499512,345.0,5.84354441703136,345. If the population of Wind
+county_statistics_core,business_establishments_per_100k,"District of Columbia, DC",DC,9195.629001733028,9.126483541630044,8.758564949035645,3456.0,8.147867129923947,"3,456. The number of"
+county_statistics_core,business_establishments_per_100k,"Kent County, DE",DE,6601.008517962508,8.794977722092803,9.048352241516112,435.0,6.075346031088684,435. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"New Castle County, DE",DE,7618.109787829036,8.938283558568864,9.076199531555176,345.0,5.84354441703136,345. If the population of New
+county_statistics_core,business_establishments_per_100k,"Sussex County, DE",DE,7843.60808499524,8.967454222400908,9.079497337341309,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Aitkin County, MN",MN,9205.580684207174,9.127565175241552,8.947698593139648,345.0,5.84354441703136,345. If the population of A
+county_statistics_core,business_establishments_per_100k,"Anoka County, MN",MN,7521.290950212566,8.925493071121709,8.957768440246582,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Becker County, MN",MN,10723.929170337946,9.280232894553912,8.988456726074219,345.0,5.84354441703136,345. If the population of Becker
+county_statistics_core,business_establishments_per_100k,"Beltrami County, MN",MN,7908.626806264601,8.975709443448936,8.943428993225098,345.0,5.84354441703136,345. If the population of Bel
+county_statistics_core,business_establishments_per_100k,"Benton County, MN",MN,7880.809106068295,8.972185856015917,8.965693473815918,345.0,5.84354441703136,345. If the population of Benton
+county_statistics_core,business_establishments_per_100k,"Big Stone County, MN",MN,7646.14789005033,8.941957256215565,8.899859428405762,345.0,5.84354441703136,345. If the population of Big
+county_statistics_core,business_establishments_per_100k,"Blue Earth County, MN",MN,8374.811899525408,9.032983896682882,9.003103256225586,345.0,5.84354441703136,345. If the population of Blue
+county_statistics_core,business_establishments_per_100k,"Brown County, MN",MN,10408.305032417413,9.250359327258794,9.110222816467283,345.0,5.84354441703136,345. If the population of Brown
+county_statistics_core,business_establishments_per_100k,"Carlton County, MN",MN,7189.21755461651,8.880337620678786,8.977108001708984,345.0,5.84354441703136,345. If the population of Carlton
+county_statistics_core,business_establishments_per_100k,"Carver County, MN",MN,9280.597070761864,9.1356811632323,9.08150577545166,345.0,5.84354441703136,345. If the population of Car
+county_statistics_core,business_establishments_per_100k,"Cass County, MN",MN,9522.384088338988,9.161400525880564,9.00130558013916,345.0,5.84354441703136,345. If the population of Cass
+county_statistics_core,business_establishments_per_100k,"Chippewa County, MN",MN,9033.179869820608,9.108659729474631,8.95422649383545,345.0,5.84354441703136,345. If the population of Ch
+county_statistics_core,business_establishments_per_100k,"Chisago County, MN",MN,8715.847477084473,9.07289819672421,8.963068008422852,345.0,5.84354441703136,345. If the population of Ch
+county_statistics_core,business_establishments_per_100k,"Clay County, MN",MN,7034.8142931504335,8.85862657163794,9.078367233276367,345.0,5.84354441703136,345. If the population of Clay
+county_statistics_core,business_establishments_per_100k,"Clearwater County, MN",MN,10370.717972782732,9.246741534389365,9.192319869995115,354.0,5.869296913133774,354. If the population of Clear
+county_statistics_core,business_establishments_per_100k,"Cook County, MN",MN,16660.714285714286,9.720808789094333,9.049771308898926,345.0,5.84354441703136,345. If the population of Cook
+county_statistics_core,business_establishments_per_100k,"Cottonwood County, MN",MN,8925.935573500043,9.096716427316432,8.860547065734863,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Crow Wing County, MN",MN,9754.548341726782,9.18548895180355,8.978053092956543,345.0,5.84354441703136,345. If the population of Crow
+county_statistics_core,business_establishments_per_100k,"Dakota County, MN",MN,8396.569989224383,9.03557856682398,9.015806198120115,345.0,5.84354441703136,345. If the population of Dakota
+county_statistics_core,business_establishments_per_100k,"Dodge County, MN",MN,8482.292615133943,9.045736047804718,8.966442108154297,345.0,5.84354441703136,345. If the population of Dodge
+county_statistics_core,business_establishments_per_100k,"Douglas County, MN",MN,11800.74860277906,9.375918249354946,9.00078010559082,345.0,5.84354441703136,345. If the population of Douglas
+county_statistics_core,business_establishments_per_100k,"Faribault County, MN",MN,12355.434236046262,9.42185126438916,8.95145320892334,345.0,5.84354441703136,345. If the population of Far
+county_statistics_core,business_establishments_per_100k,"Fillmore County, MN",MN,9515.733936310531,9.160701911417693,9.09798812866211,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Freeborn County, MN",MN,7476.938015860171,8.919578630990987,8.98825740814209,345.0,5.84354441703136,345. If the population of Free
+county_statistics_core,business_establishments_per_100k,"Goodhue County, MN",MN,8658.736496994663,9.066324089872012,8.942342758178711,345.0,5.84354441703136,345. If the population of Good
+county_statistics_core,business_establishments_per_100k,"Grant County, MN",MN,7507.408626934475,8.923645628878921,9.091053009033203,345.0,5.84354441703136,345. If the population of Grant
+county_statistics_core,business_establishments_per_100k,"Hennepin County, MN",MN,9919.12232309715,9.202219720870492,8.993682861328125,3456.0,8.147867129923947,"3,456. If the population"
+county_statistics_core,business_establishments_per_100k,"Houston County, MN",MN,10794.459480974368,9.286788270456244,8.947968482971191,345.0,5.84354441703136,345. If the population of Houston
+county_statistics_core,business_establishments_per_100k,"Hubbard County, MN",MN,10204.272863568216,9.230561819747784,8.820717811584473,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Isanti County, MN",MN,8450.224869332686,9.04194833175248,8.987580299377441,345.0,5.84354441703136,345. If the population of Is
+county_statistics_core,business_establishments_per_100k,"Itasca County, MN",MN,8603.989869818279,9.05998131300644,8.866497039794922,34.5,3.5409593240373143,34.5. The number of business
+county_statistics_core,business_establishments_per_100k,"Jackson County, MN",MN,10101.11122234458,9.220400718791687,9.181914329528809,345.0,5.84354441703136,345. If the population of Jackson
+county_statistics_core,business_establishments_per_100k,"Kanabec County, MN",MN,7765.718562874252,8.957474269984445,8.986364364624023,345.0,5.84354441703136,345. If the population of Kan
+county_statistics_core,business_establishments_per_100k,"Kandiyohi County, MN",MN,9761.73054056526,9.186224973173816,9.013445854187012,345.0,5.84354441703136,345. If the county had a
+county_statistics_core,business_establishments_per_100k,"Kittson County, MN",MN,13715.236510577608,9.526262647887808,8.989739418029785,345.0,5.84354441703136,345. If the population of Kitt
+county_statistics_core,business_establishments_per_100k,"Koochiching County, MN",MN,8920.577018736529,9.096115911681029,8.993295669555664,345000.0,12.751299696013495,345. If the population of K
+county_statistics_core,business_establishments_per_100k,"Lac qui Parle County, MN",MN,10790.296175026046,9.286402506904754,8.889189720153809,345.0,5.84354441703136,345. If the population of the
+county_statistics_core,business_establishments_per_100k,"Lake County, MN",MN,9766.162310866575,9.186678864478024,9.156810760498049,345.0,5.84354441703136,345. If the population of Lake
+county_statistics_core,business_establishments_per_100k,"Lake of the Woods County, MN",MN,10629.816635663035,9.271418221484772,8.911131858825684,345.0,5.84354441703136,345. If the population of the
+county_statistics_core,business_establishments_per_100k,"Le Sueur County, MN",MN,8575.71318964916,9.056689439380207,8.933342933654785,345.0,5.84354441703136,345. If the population of Le
+county_statistics_core,business_establishments_per_100k,"Lincoln County, MN",MN,10248.226950354609,9.2348599891505,9.11851692199707,345.0,5.84354441703136,345. If the population of Lincoln
+county_statistics_core,business_establishments_per_100k,"Lyon County, MN",MN,7847.560251691796,8.967957966506551,8.963838577270508,345.0,5.84354441703136,345. If the population of Lyon
+county_statistics_core,business_establishments_per_100k,"Mahnomen County, MN",MN,5969.321751986694,8.69438859055015,8.89350700378418,345.0,5.84354441703136,345. If the population of Mah
+county_statistics_core,business_establishments_per_100k,"Marshall County, MN",MN,7378.3185840707965,8.906301057499629,9.033163070678713,345.0,5.84354441703136,345. If the population of Marshall
+county_statistics_core,business_establishments_per_100k,"Martin County, MN",MN,9248.439450686645,9.132210108239793,9.032519340515137,345.0,5.84354441703136,345. If the population of Martin
+county_statistics_core,business_establishments_per_100k,"McLeod County, MN",MN,8174.920453618341,9.008826265273871,8.97207260131836,345.0,5.84354441703136,345. If the population of Mc
+county_statistics_core,business_establishments_per_100k,"Meeker County, MN",MN,8145.2991452991455,9.005196247838583,9.001703262329102,345.0,5.84354441703136,345. If the population of Me
+county_statistics_core,business_establishments_per_100k,"Mille Lacs County, MN",MN,10057.069428171888,9.216031091888077,8.984603881835938,345.0,5.84354441703136,345. If the population of M
+county_statistics_core,business_establishments_per_100k,"Morrison County, MN",MN,9917.671273154954,9.202073422030638,8.98715591430664,345.0,5.84354441703136,345. If the population of Morrison
+county_statistics_core,business_establishments_per_100k,"Mower County, MN",MN,6914.98663468985,8.841446311297258,8.962528228759766,345.0,5.84354441703136,345. If the population of M
+county_statistics_core,business_establishments_per_100k,"Murray County, MN",MN,10355.78921628561,9.245300986887308,8.914406776428223,34.0,3.5263605246161616,34. If the population of Murray County
+county_statistics_core,business_establishments_per_100k,"Nicollet County, MN",MN,6881.639287165496,8.83661217102932,8.925699234008789,345.0,5.84354441703136,345. If the population of Nicol
+county_statistics_core,business_establishments_per_100k,"Nobles County, MN",MN,6873.037236428891,8.83536138889085,9.019491195678713,345.0,5.84354441703136,345. If the population of Nob
+county_statistics_core,business_establishments_per_100k,"Norman County, MN",MN,12793.0445582984,9.456656908332809,9.01081371307373,345.0,5.84354441703136,345. If the population of Norman
+county_statistics_core,business_establishments_per_100k,"Olmsted County, MN",MN,7581.349364741137,8.933446479249982,9.061800956726074,345.0,5.84354441703136,345. If the population of Ol
+county_statistics_core,business_establishments_per_100k,"Otter Tail County, MN",MN,9944.90770792763,9.204815910996407,9.039216995239258,345.0,5.84354441703136,345. If the population of Ot
+county_statistics_core,business_establishments_per_100k,"Pennington County, MN",MN,6968.267581475128,8.849121919269638,8.926918029785156,345.0,5.84354441703136,345. If the population of Pen
+county_statistics_core,business_establishments_per_100k,"Pine County, MN",MN,8539.963983931293,9.052512069435467,9.08075714111328,354.0,5.869296913133774,354. If the population of Pine
+county_statistics_core,business_establishments_per_100k,"Pipestone County, MN",MN,10070.033955857383,9.217319357688789,8.968189239501953,345.0,5.84354441703136,345. If the population of Pipe
+county_statistics_core,business_establishments_per_100k,"Polk County, MN",MN,9515.260323159784,9.160652138595069,9.026410102844238,345.0,5.84354441703136,345. If the population of Pol
+county_statistics_core,business_establishments_per_100k,"Pope County, MN",MN,7463.742483197736,8.917812240752705,9.067320823669434,345.0,5.84354441703136,345. If the population of Pope
+county_statistics_core,business_establishments_per_100k,"Ramsey County, MN",MN,8547.085916227334,9.053345675324143,8.94310188293457,345.0,5.84354441703136,345. If the population of Ramsey
+county_statistics_core,business_establishments_per_100k,"Red Lake County, MN",MN,9656.9250317662,9.175430556839157,8.991876602172852,345.0,5.84354441703136,345. If the population of Red
+county_statistics_core,business_establishments_per_100k,"Redwood County, MN",MN,8453.808752025932,9.042372358683238,9.029587745666504,345.0,5.84354441703136,345. If the population of Red
+county_statistics_core,business_establishments_per_100k,"Renville County, MN",MN,7797.323914962983,8.961535865984331,8.884535789489746,345.0,5.84354441703136,345. If the population of R
+county_statistics_core,business_establishments_per_100k,"Rice County, MN",MN,7657.570383176596,8.94345003006875,9.160128593444824,345.0,5.84354441703136,345. If the population of Rice
+county_statistics_core,business_establishments_per_100k,"Rock County, MN",MN,8656.224237427865,9.0660339061837,9.14145851135254,345.0,5.84354441703136,345. If the population of Rock
+county_statistics_core,business_establishments_per_100k,"Roseau County, MN",MN,10214.59787358946,9.231573140210523,8.842020034790039,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Scott County, MN",MN,7511.528675924945,8.924194276098193,8.943608283996582,345.0,5.84354441703136,345. If the population of Scott
+county_statistics_core,business_establishments_per_100k,"Sherburne County, MN",MN,7887.181914532378,8.972994178243239,8.884930610656738,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Sibley County, MN",MN,8310.865462388783,9.025319029525091,9.00729751586914,345.0,5.84354441703136,345. If the population of S
+county_statistics_core,business_establishments_per_100k,"St. Louis County, MN",MN,7783.010622730746,8.959698511821715,9.157546997070312,345.0,5.84354441703136,345. If the population of St
+county_statistics_core,business_establishments_per_100k,"Stearns County, MN",MN,9049.099133247417,9.110420488451632,8.914682388305664,345.0,5.84354441703136,345. If the population of Ste
+county_statistics_core,business_establishments_per_100k,"Steele County, MN",MN,8223.279687750628,9.014724397252818,8.947609901428223,345.0,5.84354441703136,345. If the population of Steele
+county_statistics_core,business_establishments_per_100k,"Stevens County, MN",MN,10412.573673870334,9.250769361971829,8.961867332458496,345.0,5.84354441703136,345. If the population of Stevens
+county_statistics_core,business_establishments_per_100k,"Swift County, MN",MN,10652.57166090669,9.27355661249593,8.984475135803223,345.0,5.84354441703136,345. If the population of Swift
+county_statistics_core,business_establishments_per_100k,"Todd County, MN",MN,8182.250019792574,9.009722455318077,8.938488960266113,34.0,3.5263605246161616,34. If the population of Todd County
+county_statistics_core,business_establishments_per_100k,"Traverse County, MN",MN,9880.95238095238,9.198364180929469,9.063140869140623,345.0,5.84354441703136,345. If the population of Traverse
+county_statistics_core,business_establishments_per_100k,"Wabasha County, MN",MN,8767.007995511292,9.078750863589,8.848405838012695,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Wadena County, MN",MN,8190.543903306078,9.010735585302108,8.826127052307129,345.0,5.84354441703136,345. If the population of W
+county_statistics_core,business_establishments_per_100k,"Waseca County, MN",MN,7602.277520033741,8.936203155069881,8.979361534118652,345.0,5.84354441703136,345. If the population of W
+county_statistics_core,business_establishments_per_100k,"Washington County, MN",MN,7961.340668540334,8.982352690352435,9.050347328186035,345.0,5.84354441703136,345. If the population of Washington
+county_statistics_core,business_establishments_per_100k,"Watonwan County, MN",MN,8228.91673331556,9.01540966086641,8.970590591430664,345.0,5.84354441703136,345. If the population of Wat
+county_statistics_core,business_establishments_per_100k,"Wilkin County, MN",MN,10897.632954196126,9.296300884469058,9.04401397705078,345.0,5.84354441703136,345. If the population of Wil
+county_statistics_core,business_establishments_per_100k,"Winona County, MN",MN,7322.179944031729,8.898663369181497,9.011536598205566,345.0,5.84354441703136,345. If the population of Win
+county_statistics_core,business_establishments_per_100k,"Wright County, MN",MN,8472.657548978683,9.044599498643658,8.963001251220703,345.0,5.84354441703136,345. If the population of Wright
+county_statistics_core,business_establishments_per_100k,"Yellow Medicine County, MN",MN,10012.594458438289,9.21159902538338,8.984989166259766,345.0,5.84354441703136,345. If the population of Yellow
+county_statistics_core,business_establishments_per_100k,"Beaverhead County, MT",MT,14438.1602817202,9.577630000017193,9.373387336730955,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Big Horn County, MT",MT,5120.390124961901,8.540985911412385,9.340017318725586,345.0,5.84354441703136,345. If the population of Big
+county_statistics_core,business_establishments_per_100k,"Blaine County, MT",MT,6118.6825667234525,8.71910208545788,9.42771816253662,345.0,5.84354441703136,345. If the population of Bl
+county_statistics_core,business_establishments_per_100k,"Broadwater County, MT",MT,7174.490699734278,8.878287055493004,9.41779613494873,345.0,5.84354441703136,345. If the population of Broad
+county_statistics_core,business_establishments_per_100k,"Carbon County, MT",MT,16996.085171393104,9.740738312483211,9.25163459777832,345.0,5.84354441703136,345. If the population of Carbon
+county_statistics_core,business_establishments_per_100k,"Carter County, MT",MT,10742.049469964664,9.281921175739166,9.214764595031738,345.0,5.84354441703136,345. If the population of Carter
+county_statistics_core,business_establishments_per_100k,"Cascade County, MT",MT,8665.624185561637,9.067119234819184,9.30177402496338,345.0,5.84354441703136,345. If the population of Cascade
+county_statistics_core,business_establishments_per_100k,"Chouteau County, MT",MT,6836.301950805768,8.83000221394544,9.326194763183594,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Custer County, MT",MT,8915.479902249937,9.095544359723334,9.321772575378418,345.0,5.84354441703136,345. If the population of C
+county_statistics_core,business_establishments_per_100k,"Daniels County, MT",MT,16736.905478627334,9.725371469047571,9.380730628967283,35.0,3.555348061489413,35. If the population of Daniels County
+county_statistics_core,business_establishments_per_100k,"Dawson County, MT",MT,7762.863534675615,8.957106557309473,9.276837348937988,34.0,3.5263605246161616,34. If the population of Dawson County
+county_statistics_core,business_establishments_per_100k,"Deer Lodge County, MT",MT,6782.7194565332775,8.822133400299096,9.317386627197266,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Fallon County, MT",MT,11151.197113807806,9.31930213559218,9.402172088623049,345.0,5.84354441703136,345. If the population of Fallon
+county_statistics_core,business_establishments_per_100k,"Fergus County, MT",MT,12956.491350690198,9.469352204139112,9.330097198486328,345.0,5.84354441703136,345. If the population of F
+county_statistics_core,business_establishments_per_100k,"Flathead County, MT",MT,11847.791714978392,9.379896776030987,9.517284393310549,345.0,5.84354441703136,345. If the population of Flat
+county_statistics_core,business_establishments_per_100k,"Gallatin County, MT",MT,12529.421654337591,9.435834889948364,9.303909301757812,345.0,5.84354441703136,345. If the population of Gall
+county_statistics_core,business_establishments_per_100k,"Garfield County, MT",MT,11935.208866155155,9.387248038926057,9.362812995910645,345.0,5.84354441703136,345. If the population of Gar
+county_statistics_core,business_establishments_per_100k,"Glacier County, MT",MT,8433.734939759035,9.039995006228944,9.27340602874756,34.0,3.5263605246161616,34. If the population of Glacier County
+county_statistics_core,business_establishments_per_100k,"Golden Valley County, MT",MT,14337.78857837181,9.570653888758825,9.415626525878906,345.0,5.84354441703136,345. If the population of Golden
+county_statistics_core,business_establishments_per_100k,"Granite County, MT",MT,13327.289211242069,9.497569032495464,9.302763938903809,35.0,3.555348061489413,35. If the population of Granite County
+county_statistics_core,business_establishments_per_100k,"Hill County, MT",MT,7848.427248758354,8.968068440226974,9.448800086975098,35.0,3.555348061489413,35. If the population of Hill County
+county_statistics_core,business_establishments_per_100k,"Jefferson County, MT",MT,8365.742656185354,9.031900390853115,9.414301872253418,345.0,5.84354441703136,345. If the population of Jefferson
+county_statistics_core,business_establishments_per_100k,"Judith Basin County, MT",MT,9738.012852199705,9.183792356540472,9.359552383422852,34.0,3.5263605246161616,34. If the population of Judith Basin
+county_statistics_core,business_establishments_per_100k,"Lake County, MT",MT,9873.450247318044,9.197604640472974,9.46316623687744,35.0,3.555348061489413,35. If the population of Lake County
+county_statistics_core,business_establishments_per_100k,"Lewis and Clark County, MT",MT,9798.092232257335,9.189942975530142,9.354377746582031,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Liberty County, MT",MT,6329.760081674323,8.753017612630725,9.337655067443848,34.0,3.5263605246161616,34. If the population of Liberty County
+county_statistics_core,business_establishments_per_100k,"Lincoln County, MT",MT,10621.537836052245,9.27063908996724,9.481748580932615,345.0,5.84354441703136,345. If the population of Lincoln
+county_statistics_core,business_establishments_per_100k,"Madison County, MT",MT,16676.33074336078,9.721745672298896,9.44765567779541,345.0,5.84354441703136,345. If the population of Madison
+county_statistics_core,business_establishments_per_100k,"McCone County, MT",MT,13880.855986119144,9.538265902628927,9.41825008392334,34.0,3.5263605246161616,34. The number of business establishments per
+county_statistics_core,business_establishments_per_100k,"Meagher County, MT",MT,9133.367929423974,9.119689791594014,9.27830696105957,345.0,5.84354441703136,345. If the population of Me
+county_statistics_core,business_establishments_per_100k,"Mineral County, MT",MT,8599.779492833517,9.059491841544684,9.459351539611816,345.0,5.84354441703136,345. If the population of Mineral
+county_statistics_core,business_establishments_per_100k,"Missoula County, MT",MT,11209.104323196689,9.324481613070004,9.426466941833496,345.0,5.84354441703136,345. If the population of Miss
+county_statistics_core,business_establishments_per_100k,"Musselshell County, MT",MT,9196.61733615222,9.126591014572934,9.306269645690918,345.0,5.84354441703136,345. If the population of Muss
+county_statistics_core,business_establishments_per_100k,"Park County, MT",MT,15490.66371938805,9.647992780742667,9.373770713806152,345.0,5.84354441703136,345. If the population of Park
+county_statistics_core,business_establishments_per_100k,"Petroleum County, MT",MT,12701.612903225809,9.449484264636832,9.30826187133789,34.0,3.5263605246161616,34. If the population of Petroleum County
+county_statistics_core,business_establishments_per_100k,"Phillips County, MT",MT,12544.462888309225,9.437034643081969,9.371807098388672,345.0,5.84354441703136,345. If the population of Phillips
+county_statistics_core,business_establishments_per_100k,"Pondera County, MT",MT,11529.331976941336,9.35264967376516,9.31113052368164,345.0,5.84354441703136,345. If the population of P
+county_statistics_core,business_establishments_per_100k,"Powder River County, MT",MT,14462.809917355373,9.579335800302957,9.372821807861328,345.0,5.84354441703136,345. If the population of the
+county_statistics_core,business_establishments_per_100k,"Powell County, MT",MT,9602.649006622518,9.169794277581833,9.447015762329102,345.0,5.84354441703136,345. If the population of Powell
+county_statistics_core,business_establishments_per_100k,"Prairie County, MT",MT,9558.823529411764,9.165219936695712,9.308518409729004,35.0,3.555348061489413,35. If the population of Prairie County
+county_statistics_core,business_establishments_per_100k,"Ravalli County, MT",MT,12335.310363562276,9.420221189859912,9.387157440185549,345.0,5.84354441703136,345. If the population of Rav
+county_statistics_core,business_establishments_per_100k,"Richland County, MT",MT,10930.293272996258,9.299293412740738,9.35234832763672,345.0,5.84354441703136,345. If the population of Rich
+county_statistics_core,business_establishments_per_100k,"Roosevelt County, MT",MT,6568.463961460071,8.790035288323768,9.312782287597656,34.0,3.5263605246161616,34. If the population of Roosevelt County
+county_statistics_core,business_establishments_per_100k,"Rosebud County, MT",MT,8308.320326569816,9.025012740652558,9.37764835357666,345.0,5.84354441703136,345. If the population of Rose
+county_statistics_core,business_establishments_per_100k,"Sanders County, MT",MT,9290.322580645165,9.136728554632937,9.302173614501951,345.0,5.84354441703136,345. If the population of Sanders
+county_statistics_core,business_establishments_per_100k,"Sheridan County, MT",MT,17095.224639728738,9.746554442655606,9.427078247070312,345.0,5.84354441703136,345. If the population of Sheridan
+county_statistics_core,business_establishments_per_100k,"Silver Bow County, MT",MT,8732.530669171434,9.074810488747127,9.3717622756958,345.0,5.84354441703136,345. If the population of Silver
+county_statistics_core,business_establishments_per_100k,"Stillwater County, MT",MT,14537.543233292425,9.584489770737711,9.407637596130373,345.0,5.84354441703136,345. If the population of Still
+county_statistics_core,business_establishments_per_100k,"Sweet Grass County, MT",MT,11691.136487221314,9.36658626849357,9.319494247436523,34.0,3.5263605246161616,34. If the population of the county
+county_statistics_core,business_establishments_per_100k,"Teton County, MT",MT,11789.270799871509,9.37494514258319,9.373818397521973,345.0,5.84354441703136,345. If the population of T
+county_statistics_core,business_establishments_per_100k,"Toole County, MT",MT,11546.972440152886,9.354178555195125,9.31907844543457,34.0,3.5263605246161616,34. If the population of Toole
+county_statistics_core,business_establishments_per_100k,"Treasure County, MT",MT,19028.871391076114,9.853712651704155,9.40035915374756,35.0,3.555348061489413,35. If the population of Treasure County
+county_statistics_core,business_establishments_per_100k,"Valley County, MT",MT,14806.017418844023,9.602788959474324,9.36828899383545,35.0,3.555348061489413,35. If the population of Valley County
+county_statistics_core,business_establishments_per_100k,"Wheatland County, MT",MT,9376.510391493475,9.145962946288014,9.406479835510254,345.0,5.84354441703136,345. If the population of Wheat
+county_statistics_core,business_establishments_per_100k,"Wibaux County, MT",MT,11419.423692636074,9.343071017193711,9.215563774108888,35.0,3.555348061489413,35. If the population of Wib
+county_statistics_core,business_establishments_per_100k,"Yellowstone County, MT",MT,9314.57952662219,9.139336142631176,9.529584884643556,345.0,5.84354441703136,345. If the population of Yellowstone
+county_statistics_core,business_establishments_per_100k,"Alamance County, NC",NC,6411.340897821077,8.765823716465492,8.807388305664062,345.0,5.84354441703136,345. If the population of Alam
+county_statistics_core,business_establishments_per_100k,"Alexander County, NC",NC,7976.62166611788,8.984270250695355,8.864423751831055,345.0,5.84354441703136,345. If the population of Alexander
+county_statistics_core,business_establishments_per_100k,"Alleghany County, NC",NC,10396.767083027184,9.249250179402054,8.861742973327637,345.0,5.84354441703136,345. If the population of Alle
+county_statistics_core,business_establishments_per_100k,"Anson County, NC",NC,6941.73656767173,8.845307248088872,8.853846549987793,345.0,5.84354441703136,345. If the population of An
+county_statistics_core,business_establishments_per_100k,"Ashe County, NC",NC,9613.575648116794,9.170931508527891,8.978693962097168,345.0,5.84354441703136,345. If the population of Ashe
+county_statistics_core,business_establishments_per_100k,"Avery County, NC",NC,8317.421094013254,9.02610752110441,8.834895133972168,345.0,5.84354441703136,345. If the population of Avery
+county_statistics_core,business_establishments_per_100k,"Beaufort County, NC",NC,9155.245005822806,9.122082218719148,8.958640098571777,345.0,5.84354441703136,345. If the population of Be
+county_statistics_core,business_establishments_per_100k,"Bertie County, NC",NC,7750.641240102599,8.955530859582973,8.86178970336914,345.0,5.84354441703136,345. If the population of Bert
+county_statistics_core,business_establishments_per_100k,"Bladen County, NC",NC,7400.526920218875,8.909306482092257,8.836309432983398,345.0,5.84354441703136,345. If the population of Bl
+county_statistics_core,business_establishments_per_100k,"Brunswick County, NC",NC,7363.215380451084,8.90425198866588,8.993590354919434,345.0,5.84354441703136,345. If the population of Brunswick
+county_statistics_core,business_establishments_per_100k,"Buncombe County, NC",NC,10576.280747591409,9.266369107464495,8.849370956420898,345.0,5.84354441703136,345. If the population of Bun
+county_statistics_core,business_establishments_per_100k,"Burke County, NC",NC,7605.344295991778,8.936606475988393,8.930049896240234,345.0,5.84354441703136,345. If the population of Burke
+county_statistics_core,business_establishments_per_100k,"Cabarrus County, NC",NC,7070.291048874245,8.863656924786467,8.791678428649902,345.0,5.84354441703136,345. If the population of Cab
+county_statistics_core,business_establishments_per_100k,"Caldwell County, NC",NC,7749.342855725834,8.95536332594271,8.857304573059082,345.0,5.84354441703136,345. If the population of Caldwell
+county_statistics_core,business_establishments_per_100k,"Camden County, NC",NC,7165.620473201352,8.877049934307925,9.002019882202148,345.0,5.84354441703136,345. If the population of Camden
+county_statistics_core,business_establishments_per_100k,"Carteret County, NC",NC,11206.157846526608,9.324218713919883,8.802350044250488,345.0,5.84354441703136,345. If the population of Carter
+county_statistics_core,business_establishments_per_100k,"Caswell County, NC",NC,4864.532019704434,8.489725796715627,8.842548370361328,345.0,5.84354441703136,345. If the population of Cas
+county_statistics_core,business_establishments_per_100k,"Catawba County, NC",NC,8699.956416163377,9.071073294993733,8.784892082214355,345.0,5.84354441703136,345. If the population of Cata
+county_statistics_core,business_establishments_per_100k,"Chatham County, NC",NC,8491.839811234187,9.0468609591542,8.836454391479492,345.0,5.84354441703136,345. If the population of Ch
+county_statistics_core,business_establishments_per_100k,"Cherokee County, NC",NC,9369.569750469174,9.145222456405447,9.00374698638916,345.0,5.84354441703136,345. If the population of Cherokee
+county_statistics_core,business_establishments_per_100k,"Chowan County, NC",NC,10643.41990078786,9.272697130498514,8.930767059326172,345.0,5.84354441703136,345. If the population of Chow
+county_statistics_core,business_establishments_per_100k,"Clay County, NC",NC,11119.12706285508,9.316422063181356,8.899673461914062,345.0,5.84354441703136,345. If the population of Clay
+county_statistics_core,business_establishments_per_100k,"Cleveland County, NC",NC,6757.503592278861,8.818408809749258,8.817472457885742,345.0,5.84354441703136,345. If the population of Cleveland
+county_statistics_core,business_establishments_per_100k,"Columbus County, NC",NC,8681.824467139442,9.068986977633894,8.916449546813965,345.0,5.84354441703136,345. If the population of Columbus
+county_statistics_core,business_establishments_per_100k,"Craven County, NC",NC,6363.1850675139,8.758284327756227,8.830206871032715,345.0,5.84354441703136,345. If the population of Cr
+county_statistics_core,business_establishments_per_100k,"Cumberland County, NC",NC,6308.7043808704375,8.74968560653983,8.963560104370117,345.0,5.84354441703136,345. If the population of Cumberland
+county_statistics_core,business_establishments_per_100k,"Currituck County, NC",NC,8633.451957295374,9.063399699152386,8.858353614807129,345.0,5.84354441703136,345. If the population of Cur
+county_statistics_core,business_establishments_per_100k,"Dare County, NC",NC,16559.66409318705,9.714725143505689,9.039643287658691,345.0,5.84354441703136,345. If the population of Dare
+county_statistics_core,business_establishments_per_100k,"Davidson County, NC",NC,7945.894749304445,8.98041069054109,8.935498237609863,345.0,5.84354441703136,345. If the population of Davidson
+county_statistics_core,business_establishments_per_100k,"Davie County, NC",NC,7913.466941374789,8.976321263267272,8.86459732055664,345.0,5.84354441703136,345. If the population of Dav
+county_statistics_core,business_establishments_per_100k,"Duplin County, NC",NC,7155.906804885559,8.875693421190753,8.804561614990234,345.0,5.84354441703136,345. If the population of Dup
+county_statistics_core,business_establishments_per_100k,"Durham County, NC",NC,7623.301819704278,8.938964864501644,8.997133255004883,345.0,5.84354441703136,345. If the population of Durham
+county_statistics_core,business_establishments_per_100k,"Edgecombe County, NC",NC,7458.077709611452,8.917052980315946,8.776680946350098,345.0,5.84354441703136,345. If the population of Edge
+county_statistics_core,business_establishments_per_100k,"Forsyth County, NC",NC,7525.549543898168,8.92605911604004,9.027665138244627,345.0,5.84354441703136,345. If the population of Fors
+county_statistics_core,business_establishments_per_100k,"Franklin County, NC",NC,6820.468697592347,8.82768347246327,8.971193313598633,345.0,5.84354441703136,345. If the population of Franklin
+county_statistics_core,business_establishments_per_100k,"Gaston County, NC",NC,6745.1073294639455,8.816572680963578,8.703461647033691,345.0,5.84354441703136,345. If the population of Gast
+county_statistics_core,business_establishments_per_100k,"Gates County, NC",NC,4495.132658904371,8.41075045901848,8.97329330444336,345.0,5.84354441703136,345. If the population of Gates
+county_statistics_core,business_establishments_per_100k,"Graham County, NC",NC,8953.922789539227,9.099847015750468,8.790462493896484,345.0,5.84354441703136,345. If the population of Graham
+county_statistics_core,business_establishments_per_100k,"Granville County, NC",NC,5210.519412381952,8.558434825053016,8.802014350891113,345.0,5.84354441703136,345. If the population of Gran
+county_statistics_core,business_establishments_per_100k,"Greene County, NC",NC,5403.158769742311,8.594739018891186,8.932881355285645,345.0,5.84354441703136,345. If the population of Greene
+county_statistics_core,business_establishments_per_100k,"Guilford County, NC",NC,8451.151766398978,9.042058014778569,9.034448623657228,345.0,5.84354441703136,345. If the population of Guil
+county_statistics_core,business_establishments_per_100k,"Halifax County, NC",NC,6721.237299987661,8.81302753859079,8.945011138916016,345.0,5.84354441703136,345. If the population of Halifax
+county_statistics_core,business_establishments_per_100k,"Harnett County, NC",NC,5746.136799233349,8.656283046988754,8.760599136352539,345.0,5.84354441703136,345. If the population of H
+county_statistics_core,business_establishments_per_100k,"Haywood County, NC",NC,8101.273977677205,8.999776609487856,8.791213989257812,345.0,5.84354441703136,345. If the population of Hay
+county_statistics_core,business_establishments_per_100k,"Henderson County, NC",NC,8627.37678554536,9.062695773275896,8.903284072875977,345.0,5.84354441703136,345. If the population of Henderson
+county_statistics_core,business_establishments_per_100k,"Hertford County, NC",NC,5196.733481811433,8.555785530609224,8.787922859191895,345.0,5.84354441703136,345. If the population of H
+county_statistics_core,business_establishments_per_100k,"Hoke County, NC",NC,4640.758803425368,8.44263316707086,8.823444366455078,345.0,5.84354441703136,345. If the population of H
+county_statistics_core,business_establishments_per_100k,"Hyde County, NC",NC,12660.710394421443,9.446258807427306,8.874048233032227,345.0,5.84354441703136,345. If the population of Hyde
+county_statistics_core,business_establishments_per_100k,"Iredell County, NC",NC,8497.372692066654,9.047512299647703,8.928595542907715,345.0,5.84354441703136,345. If the population of I
+county_statistics_core,business_establishments_per_100k,"Jackson County, NC",NC,8028.485931012085,8.99075123760757,9.049068450927734,345.0,5.84354441703136,345. If the population of Jackson
+county_statistics_core,business_establishments_per_100k,"Johnston County, NC",NC,5841.23074643864,8.672696797872014,8.847206115722656,345.0,5.84354441703136,345. If the population of Johnston
+county_statistics_core,business_establishments_per_100k,"Jones County, NC",NC,8983.863933711295,9.103185350901905,8.973675727844238,345.0,5.84354441703136,345. If the population of Jones
+county_statistics_core,business_establishments_per_100k,"Lee County, NC",NC,7600.537252113455,8.935974214843487,8.996393203735352,345.0,5.84354441703136,345. If the population of Lee
+county_statistics_core,business_establishments_per_100k,"Lenoir County, NC",NC,8109.284859039947,9.000764963078321,8.83753776550293,345.0,5.84354441703136,345. If the population of L
+county_statistics_core,business_establishments_per_100k,"Lincoln County, NC",NC,6075.336942748531,8.711992730497606,9.12816047668457,345.0,5.84354441703136,345. If the population of Lincoln
+county_statistics_core,business_establishments_per_100k,"Macon County, NC",NC,11474.036850921271,9.347842096845806,8.930914878845215,345.0,5.84354441703136,345. If the population of Ma
+county_statistics_core,business_establishments_per_100k,"Madison County, NC",NC,8214.976643231255,9.013714187281844,9.058516502380373,345.0,5.84354441703136,345. If the population of Madison
+county_statistics_core,business_establishments_per_100k,"Martin County, NC",NC,6967.454949843402,8.84900529357896,8.974164962768555,345.0,5.84354441703136,345. If the population of Martin
+county_statistics_core,business_establishments_per_100k,"McDowell County, NC",NC,5780.878460227018,8.662310932856455,8.81719970703125,345.0,5.84354441703136,345. If the population of McD
+county_statistics_core,business_establishments_per_100k,"Mecklenburg County, NC",NC,9126.010101462864,9.11888386837506,8.896026611328125,345.0,5.84354441703136,345. If the population of Me
+county_statistics_core,business_establishments_per_100k,"Mitchell County, NC",NC,8676.105482117695,9.068328029793292,8.810551643371582,345.0,5.84354441703136,345. If the population of Mitchell
+county_statistics_core,business_establishments_per_100k,"Montgomery County, NC",NC,7339.520795308919,8.901028832734635,9.074503898620604,345.0,5.84354441703136,345. If the population of Montgomery
+county_statistics_core,business_establishments_per_100k,"Moore County, NC",NC,8502.211036128632,9.04808153055006,8.86128044128418,345.0,5.84354441703136,345. If the population of Moore
+county_statistics_core,business_establishments_per_100k,"Nash County, NC",NC,7413.92018532168,8.911114618252363,8.767107009887695,345.0,5.84354441703136,345. If the population of Nash
+county_statistics_core,business_establishments_per_100k,"New Hanover County, NC",NC,11049.525480500835,9.310142763082723,8.844558715820312,345.0,5.84354441703136,345. If the population of New
+county_statistics_core,business_establishments_per_100k,"Northampton County, NC",NC,6238.910194035831,8.738560797718973,8.877274513244629,345.0,5.84354441703136,345. If the population of North
+county_statistics_core,business_establishments_per_100k,"Onslow County, NC",NC,5186.33661817613,8.553782873011803,8.923697471618652,345.0,5.84354441703136,345. If the population of On
+county_statistics_core,business_establishments_per_100k,"Orange County, NC",NC,9666.030020982407,9.176372958233271,9.3259916305542,345.0,5.84354441703136,345. If the population of Orange
+county_statistics_core,business_establishments_per_100k,"Pamlico County, NC",NC,8268.165526230043,9.02016794070649,8.960197448730469,345.0,5.84354441703136,345. If the population of Pam
+county_statistics_core,business_establishments_per_100k,"Pasquotank County, NC",NC,7493.59100769079,8.921803401895641,8.842301368713379,345.0,5.84354441703136,345. If the population of Pas
+county_statistics_core,business_establishments_per_100k,"Pender County, NC",NC,7388.336129428766,8.907657836958357,8.845706939697266,345.0,5.84354441703136,345. If the population of P
+county_statistics_core,business_establishments_per_100k,"Perquimans County, NC",NC,8673.587081891581,9.06803771914548,8.773241996765137,345.0,5.84354441703136,345. If the population of Per
+county_statistics_core,business_establishments_per_100k,"Person County, NC",NC,5849.553674194951,8.67412064230588,8.920817375183105,345.0,5.84354441703136,345. If the population of Person
+county_statistics_core,business_establishments_per_100k,"Pitt County, NC",NC,7668.45039149921,8.944869838942859,8.809613227844238,345.0,5.84354441703136,345. If the population of Pitt
+county_statistics_core,business_establishments_per_100k,"Polk County, NC",NC,11191.01821192053,9.322866790188746,8.881450653076172,345.0,5.84354441703136,345. If the population of Pol
+county_statistics_core,business_establishments_per_100k,"Randolph County, NC",NC,7773.407966928161,8.958463952984554,9.01931381225586,345.0,5.84354441703136,345. If the population of Randolph
+county_statistics_core,business_establishments_per_100k,"Richmond County, NC",NC,6305.593070367438,8.749192307475317,9.07026481628418,345.0,5.84354441703136,345. If the population of Richmond
+county_statistics_core,business_establishments_per_100k,"Robeson County, NC",NC,7800.566377756802,8.961951622574444,8.784280776977539,345.0,5.84354441703136,345. If the population of Rob
+county_statistics_core,business_establishments_per_100k,"Rockingham County, NC",NC,6798.322648634407,8.82443119141785,8.925979614257812,345.0,5.84354441703136,345. If the population of Rock
+county_statistics_core,business_establishments_per_100k,"Rowan County, NC",NC,7199.999999999999,8.881836305004146,8.884857177734375,345.0,5.84354441703136,345. If the population of Row
+county_statistics_core,business_establishments_per_100k,"Rutherford County, NC",NC,7811.433182297808,8.963343732054613,8.840612411499023,345.0,5.84354441703136,345. If the population of R
+county_statistics_core,business_establishments_per_100k,"Sampson County, NC",NC,6106.443525984146,8.717099808387612,8.750326156616211,345.0,5.84354441703136,345. If the population of Samp
+county_statistics_core,business_establishments_per_100k,"Scotland County, NC",NC,6203.54655586118,8.732876432628068,8.908963203430176,345.0,5.84354441703136,345. If the population of Scotland
+county_statistics_core,business_establishments_per_100k,"Stanly County, NC",NC,6929.156533981825,8.843493372508275,8.740396499633789,345.0,5.84354441703136,345. If the population of Stan
+county_statistics_core,business_establishments_per_100k,"Stokes County, NC",NC,6385.893980233604,8.761846771231747,8.814815521240234,345.0,5.84354441703136,345. If the population of Stokes
+county_statistics_core,business_establishments_per_100k,"Surry County, NC",NC,7961.154164155888,8.98232926382457,8.909857749938965,345.0,5.84354441703136,345. If the population of Sur
+county_statistics_core,business_establishments_per_100k,"Swain County, NC",NC,11255.93256357583,9.328650607622745,8.919614791870117,345.0,5.84354441703136,345. If the population of Sw
+county_statistics_core,business_establishments_per_100k,"Transylvania County, NC",NC,10574.182986721638,9.266170741991,9.198974609375,35.0,3.555348061489413,35. If the population of Transylvania
+county_statistics_core,business_establishments_per_100k,"Tyrrell County, NC",NC,12234.206471494608,9.411991116519228,8.911434173583984,345.0,5.84354441703136,345. If the population of Tyr
+county_statistics_core,business_establishments_per_100k,"Union County, NC",NC,7429.0606756286015,8.913154706520338,8.989513397216797,345.0,5.84354441703136,345. If the population of Union
+county_statistics_core,business_establishments_per_100k,"Vance County, NC",NC,6881.488092442106,8.836590200045658,8.757514953613281,345.0,5.84354441703136,345. If the population of Vance
+county_statistics_core,business_establishments_per_100k,"Wake County, NC",NC,8179.66903073286,9.009406967987628,8.990817070007324,345.0,5.84354441703136,345. If the population of Wake
+county_statistics_core,business_establishments_per_100k,"Warren County, NC",NC,5530.522476129171,8.618037570366086,8.985381126403809,345.0,5.84354441703136,345. If the population of Warren
+county_statistics_core,business_establishments_per_100k,"Washington County, NC",NC,7861.492320276287,8.969731730032194,9.006102561950684,345.0,5.84354441703136,345. If the population of Washington
+county_statistics_core,business_establishments_per_100k,"Watauga County, NC",NC,11655.511592648743,9.36353444519967,8.864208221435547,345.0,5.84354441703136,345. If the population of W
+county_statistics_core,business_establishments_per_100k,"Wayne County, NC",NC,6081.835459759829,8.713061814231075,8.974262237548828,345.0,5.84354441703136,345. If the population of Wayne
+county_statistics_core,business_establishments_per_100k,"Wilkes County, NC",NC,8003.759341508891,8.987666627973844,8.95052719116211,345.0,5.84354441703136,345. If the population of Wil
+county_statistics_core,business_establishments_per_100k,"Wilson County, NC",NC,7603.066612510153,8.936306946535598,8.927303314208984,345.0,5.84354441703136,345. If the population of Wilson
+county_statistics_core,business_establishments_per_100k,"Yadkin County, NC",NC,8120.5997742784975,9.002159294255327,8.875249862670898,345.0,5.84354441703136,345. If the population of Yad
+county_statistics_core,business_establishments_per_100k,"Yancey County, NC",NC,9285.32755820249,9.136190751376985,8.860237121582031,345.0,5.84354441703136,345. If the population of Y
+county_statistics_core,business_establishments_per_100k,"Bernalillo County, NM",NM,7432.544305219649,8.913623515866211,9.009692192077637,345.0,5.84354441703136,345. If the population of B
+county_statistics_core,business_establishments_per_100k,"Catron County, NM",NM,9499.860296172115,9.15903237181441,8.93730354309082,34.0,3.5263605246161616,34. If the population of Catron
+county_statistics_core,business_establishments_per_100k,"Chaves County, NM",NM,6462.851266939853,8.773825871991725,9.017784118652344,345.0,5.84354441703136,345. If the population of Ch
+county_statistics_core,business_establishments_per_100k,"Cibola County, NM",NM,4957.3089945532165,8.5086183310694,9.06037425994873,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Colfax County, NM",NM,9421.167352869945,9.150714282702584,9.103249549865724,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Curry County, NM",NM,4839.975221969853,8.484664880269857,9.067282676696776,345.0,5.84354441703136,345. If the population of Curry
+county_statistics_core,business_establishments_per_100k,"De Baca County, NM",NM,6949.352179034157,8.8464037225646,8.89735221862793,34.5,3.5409593240373143,34.5. The number of business
+county_statistics_core,business_establishments_per_100k,"Dona Ana County, NM",NM,7422.994065430563,8.912337767633266,9.089174270629885,345.0,5.84354441703136,345. If the population of Don
+county_statistics_core,business_establishments_per_100k,"Eddy County, NM",NM,5351.927335751196,8.58521202468884,9.04844856262207,345.0,5.84354441703136,345. If the population of E
+county_statistics_core,business_establishments_per_100k,"Grant County, NM",NM,6847.61397906688,8.831655546353485,9.184815406799316,345.0,5.84354441703136,345. If the population of Grant
+county_statistics_core,business_establishments_per_100k,"Guadalupe County, NM",NM,5548.0682839173405,8.62120508920277,8.895418167114258,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Harding County, NM",NM,4566.2100456621,8.426438828147774,8.97597599029541,345.0,5.84354441703136,345. If the population of Harding
+county_statistics_core,business_establishments_per_100k,"Hidalgo County, NM",NM,5983.72426998564,8.696798440715964,9.023743629455566,345.0,5.84354441703136,345. If the population of H
+county_statistics_core,business_establishments_per_100k,"Lea County, NM",NM,5692.028742193271,8.646822008774167,9.109339714050291,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Lincoln County, NM",NM,13784.5971680892,9.53130710054917,9.11627197265625,345.0,5.84354441703136,345. If the population of Lincoln
+county_statistics_core,business_establishments_per_100k,"Los Alamos County, NM",NM,6962.253463103147,8.848258474359518,9.212937355041504,345.0,5.84354441703136,345. If the population of Los
+county_statistics_core,business_establishments_per_100k,"Luna County, NM",NM,5321.115349824989,8.579438212584476,8.998946189880371,345.0,5.84354441703136,345. If the population of Luna
+county_statistics_core,business_establishments_per_100k,"McKinley County, NM",NM,7227.510905050616,8.885649982716844,8.920934677124023,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Mora County, NM",NM,8331.343996180472,9.02778006622562,9.062609672546388,34.0,3.5263605246161616,34. If the population of Mora
+county_statistics_core,business_establishments_per_100k,"Otero County, NM",NM,5775.438906823509,8.661369533683612,9.127662658691406,345.0,5.84354441703136,345. If the population of O
+county_statistics_core,business_establishments_per_100k,"Quay County, NM",NM,10038.874914246511,9.214220326632478,9.144549369812012,345.0,5.84354441703136,345. If the population of Qu
+county_statistics_core,business_establishments_per_100k,"Rio Arriba County, NM",NM,5415.851150806432,8.597085330980768,9.075182914733888,345.0,5.84354441703136,345. If the population of Rio
+county_statistics_core,business_establishments_per_100k,"Roosevelt County, NM",NM,5976.759939555,8.695633883981351,9.06100082397461,345.0,5.84354441703136,345. If the population of Roosevelt
+county_statistics_core,business_establishments_per_100k,"San Juan County, NM",NM,6721.956913061704,8.813134598425428,9.175507545471191,345.0,5.84354441703136,345. If the population of San
+county_statistics_core,business_establishments_per_100k,"San Miguel County, NM",NM,6121.098489026139,8.719496851070607,9.068359375,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Sandoval County, NM",NM,5822.5942996895865,8.66950119736622,9.021177291870115,345.0,5.84354441703136,345. If the population of S
+county_statistics_core,business_establishments_per_100k,"Santa Fe County, NM",NM,12236.55400037462,9.412182980510536,9.17544937133789,345.0,5.84354441703136,345. If the population of Santa
+county_statistics_core,business_establishments_per_100k,"Sierra County, NM",NM,7230.476848652384,8.886060267148384,9.163422584533691,345.0,5.84354441703136,345. If the population of Sierra
+county_statistics_core,business_establishments_per_100k,"Socorro County, NM",NM,5790.900873757156,8.664043149786446,9.122190475463867,345.0,5.84354441703136,345. If the population of Soc
+county_statistics_core,business_establishments_per_100k,"Taos County, NM",NM,12777.98718431964,9.45547921821294,9.216104507446287,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Torrance County, NM",NM,7205.051512130275,8.882537657905674,8.968281745910645,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Union County, NM",NM,8776.66094631037,9.07985131205337,9.10417938232422,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Valencia County, NM",NM,5273.932156682632,8.57053150309948,9.069167137145996,345.0,5.84354441703136,345. If the population of Valencia
+county_statistics_core,business_establishments_per_100k,"Albany County, NY",NY,7594.775891858929,8.93521590726851,8.868420600891113,345.0,5.84354441703136,345. If the population of Albany
+county_statistics_core,business_establishments_per_100k,"Allegany County, NY",NY,5833.476838298606,8.67136847179209,8.872020721435547,345.0,5.84354441703136,345. If the population of Alleg
+county_statistics_core,business_establishments_per_100k,"Bronx County, NY",NY,9220.22416670854,9.129154629347113,8.9628267288208,345.0,5.84354441703136,345. If the population of Bronx
+county_statistics_core,business_establishments_per_100k,"Broome County, NY",NY,6880.810134737245,8.836491676137191,8.958189010620117,345.0,5.84354441703136,345. If the population of Bro
+county_statistics_core,business_establishments_per_100k,"Cattaraugus County, NY",NY,6907.920355130967,8.840423909832845,8.943341255187988,345.0,5.84354441703136,345. If the population of C
+county_statistics_core,business_establishments_per_100k,"Cayuga County, NY",NY,6519.515265974189,8.782555306447438,8.856399536132812,345.0,5.84354441703136,345. If the population of Cay
+county_statistics_core,business_establishments_per_100k,"Chautauqua County, NY",NY,7029.775100464526,8.857909992893903,9.004051208496094,345.0,5.84354441703136,345. If the population of Ch
+county_statistics_core,business_establishments_per_100k,"Chemung County, NY",NY,5544.992156676332,8.620650485297684,8.801290512084961,435.0,6.075346031088684,435. If the population of Chem
+county_statistics_core,business_establishments_per_100k,"Chenango County, NY",NY,6914.443032613299,8.841367696041257,8.867783546447754,345.0,5.84354441703136,345. If the population of Chen
+county_statistics_core,business_establishments_per_100k,"Clinton County, NY",NY,6456.420725674135,8.772830375991571,8.81815242767334,345.0,5.84354441703136,345. If the population of Clinton
+county_statistics_core,business_establishments_per_100k,"Columbia County, NY",NY,12106.545395484813,9.401501527104177,8.936574935913086,345.0,5.84354441703136,345. If the population of Columbia
+county_statistics_core,business_establishments_per_100k,"Cortland County, NY",NY,6543.61340767801,8.786244800693712,8.978137016296387,345.0,5.84354441703136,345. If the population of Cort
+county_statistics_core,business_establishments_per_100k,"Delaware County, NY",NY,9057.05515933917,9.11129930860032,8.92955207824707,345.0,5.84354441703136,345. If the population of Delaware
+county_statistics_core,business_establishments_per_100k,"Dutchess County, NY",NY,8181.514036314973,9.009632502483806,8.969289779663086,345.0,5.84354441703136,345. If the population of Dutch
+county_statistics_core,business_establishments_per_100k,"Erie County, NY",NY,6429.646334868942,8.768674813365783,8.994490623474121,345.0,5.84354441703136,345. If the population of Erie
+county_statistics_core,business_establishments_per_100k,"Essex County, NY",NY,9494.12803295792,9.158428784691065,8.958945274353027,345.0,5.84354441703136,345. If the population of Essex
+county_statistics_core,business_establishments_per_100k,"Franklin County, NY",NY,7483.965934181475,8.920518135563935,8.9061279296875,345.0,5.84354441703136,345. If the population of Franklin
+county_statistics_core,business_establishments_per_100k,"Fulton County, NY",NY,6173.580376565899,8.728034236533622,8.880390167236328,345.0,5.84354441703136,345. If the population of Fulton
+county_statistics_core,business_establishments_per_100k,"Genesee County, NY",NY,7016.852777968076,8.856070074266631,8.887212753295898,345.0,5.84354441703136,345. If the population of Gen
+county_statistics_core,business_establishments_per_100k,"Greene County, NY",NY,9238.28002753959,9.131111003103074,8.923311233520508,345.0,5.84354441703136,345. If the population of Greene
+county_statistics_core,business_establishments_per_100k,"Hamilton County, NY",NY,10652.046211082828,9.273507285178528,8.903617858886719,345.0,5.84354441703136,345. If the population of Hamilton
+county_statistics_core,business_establishments_per_100k,"Herkimer County, NY",NY,6794.259964415771,8.823833411811828,8.81787395477295,345.0,5.84354441703136,345. If the population of Her
+county_statistics_core,business_establishments_per_100k,"Jefferson County, NY",NY,5400.9132889540015,8.594323345835983,9.04523754119873,345.0,5.84354441703136,345. If the population of Jefferson
+county_statistics_core,business_establishments_per_100k,"Kings County, NY",NY,10849.779647772684,9.291900049801333,9.024988174438477,345.0,5.84354441703136,345. If the population of Kings
+county_statistics_core,business_establishments_per_100k,"Lewis County, NY",NY,6933.263110375441,8.844085848658773,8.958419799804688,345.0,5.84354441703136,345. If the population of Lewis
+county_statistics_core,business_establishments_per_100k,"Livingston County, NY",NY,6635.50797295986,8.800190503437861,8.899246215820312,345.0,5.84354441703136,345. If the population of Livingston
+county_statistics_core,business_establishments_per_100k,"Madison County, NY",NY,7505.586920724536,8.923402944970423,9.005541801452637,345.0,5.84354441703136,345. If the population of Madison
+county_statistics_core,business_establishments_per_100k,"Monroe County, NY",NY,7373.430264022449,8.905638312996912,8.91659164428711,345.0,5.84354441703136,345. If the population of Monroe
+county_statistics_core,business_establishments_per_100k,"Montgomery County, NY",NY,6038.520552370185,8.705914319265187,8.964902877807617,345.0,5.84354441703136,345. If the population of the
+county_statistics_core,business_establishments_per_100k,"Nassau County, NY",NY,11644.291984232405,9.362571380490005,9.01589012145996,345.0,5.84354441703136,345. If the population of Nass
+county_statistics_core,business_establishments_per_100k,"New York County, NY",NY,18615.83673257386,9.83176793466938,8.995118141174316,3456.0,8.147867129923947,"3,456. If the population"
+county_statistics_core,business_establishments_per_100k,"Niagara County, NY",NY,5721.177809334826,8.651929973900012,8.929964065551758,435.0,6.075346031088684,435. If the population of Niagara
+county_statistics_core,business_establishments_per_100k,"Oneida County, NY",NY,6570.597738287561,8.790360087292676,8.844571113586426,345.0,5.84354441703136,345. If the population of One
+county_statistics_core,business_establishments_per_100k,"Onondaga County, NY",NY,7278.244591996911,8.892644984641876,8.883387565612793,345.0,5.84354441703136,345. If the population of On
+county_statistics_core,business_establishments_per_100k,"Ontario County, NY",NY,7890.945953155845,8.973471299322043,8.93879222869873,345.0,5.84354441703136,345. If the population of Ontario
+county_statistics_core,business_establishments_per_100k,"Orange County, NY",NY,7378.086765841868,8.906269638163627,9.069361686706545,345.0,5.84354441703136,345. If the population of Orange
+county_statistics_core,business_establishments_per_100k,"Orleans County, NY",NY,5639.144337307587,8.63748761973915,8.919937133789062,435.0,6.075346031088684,435. If the population of Orleans
+county_statistics_core,business_establishments_per_100k,"Oswego County, NY",NY,5899.170389278876,8.682567008020387,8.956075668334961,435.0,6.075346031088684,435. If the population of Osw
+county_statistics_core,business_establishments_per_100k,"Otsego County, NY",NY,7612.261636251794,8.937515599377084,8.908918380737305,345.0,5.84354441703136,345. If the population of Ot
+county_statistics_core,business_establishments_per_100k,"Putnam County, NY",NY,11047.630749068272,9.309971272107369,8.897154808044434,345.0,5.84354441703136,345. If the population of Put
+county_statistics_core,business_establishments_per_100k,"Queens County, NY",NY,11043.316383034626,9.309580671734944,9.0236234664917,345.0,5.84354441703136,345. If the population of Queens
+county_statistics_core,business_establishments_per_100k,"Rensselaer County, NY",NY,6868.367156954013,8.8346816796674,8.959790229797363,345.0,5.84354441703136,345. If the population of R
+county_statistics_core,business_establishments_per_100k,"Richmond County, NY",NY,7997.022674872465,8.986824585750211,8.935705184936523,345.0,5.84354441703136,345. If the population of Richmond
+county_statistics_core,business_establishments_per_100k,"Rockland County, NY",NY,9227.704394243474,9.129965585213531,8.942984580993652,345.0,5.84354441703136,345. If the population of Rock
+county_statistics_core,business_establishments_per_100k,"Saratoga County, NY",NY,7486.338101728596,8.920835051982104,8.940053939819336,345.0,5.84354441703136,345. If the population of Sar
+county_statistics_core,business_establishments_per_100k,"Schenectady County, NY",NY,6357.672038010641,8.757417557568859,8.982789993286133,345.0,5.84354441703136,345. If the population of Sch
+county_statistics_core,business_establishments_per_100k,"Schoharie County, NY",NY,6973.143972538197,8.849821474152304,8.83897876739502,435.0,6.075346031088684,435. If the population of Scho
+county_statistics_core,business_establishments_per_100k,"Schuyler County, NY",NY,8112.638283607107,9.001178406612166,8.872888565063477,345.0,5.84354441703136,345. If the population of Sch
+county_statistics_core,business_establishments_per_100k,"Seneca County, NY",NY,6772.342816584846,8.820602364621601,8.780974388122559,345.0,5.84354441703136,345. If the population of Sen
+county_statistics_core,business_establishments_per_100k,"St. Lawrence County, NY",NY,5420.948343394313,8.598026050233996,8.99852466583252,435.0,6.075346031088684,435. If the population of St
+county_statistics_core,business_establishments_per_100k,"Steuben County, NY",NY,6395.323987006325,8.763322375279495,8.827425003051758,345.0,5.84354441703136,345. If the population of Ste
+county_statistics_core,business_establishments_per_100k,"Suffolk County, NY",NY,10071.82552165251,9.217497252465767,8.903594017028809,345.0,5.84354441703136,345. If the population of Suffolk
+county_statistics_core,business_establishments_per_100k,"Sullivan County, NY",NY,9065.934065934063,9.112279158799968,9.000593185424805,345.0,5.84354441703136,345. If the population of Sullivan
+county_statistics_core,business_establishments_per_100k,"Tioga County, NY",NY,6661.851202146321,8.804152683191417,8.933799743652344,45.0,3.80666248977032,45. If the population of Tioga
+county_statistics_core,business_establishments_per_100k,"Tompkins County, NY",NY,8571.02326461131,9.056142405235567,8.926873207092285,345.0,5.84354441703136,345. If the population of Tom
+county_statistics_core,business_establishments_per_100k,"Ulster County, NY",NY,10097.277441421824,9.22002110623619,8.982876777648926,345.0,5.84354441703136,345. If the population of Ul
+county_statistics_core,business_establishments_per_100k,"Warren County, NY",NY,9557.78328795047,9.16511110551325,8.91106128692627,345.0,5.84354441703136,345. If the population of Warren
+county_statistics_core,business_establishments_per_100k,"Washington County, NY",NY,7210.205213533001,8.883252692222493,8.937808990478516,345.0,5.84354441703136,345. If the population of Washington
+county_statistics_core,business_establishments_per_100k,"Wayne County, NY",NY,6287.041398727037,8.746245873175607,8.933574676513672,345.0,5.84354441703136,345. If the population of Wayne
+county_statistics_core,business_establishments_per_100k,"Westchester County, NY",NY,11406.660514088706,9.341952719393538,9.018560409545898,345.0,5.84354441703136,345. If the population of West
+county_statistics_core,business_establishments_per_100k,"Wyoming County, NY",NY,5751.153438109101,8.65715571160634,8.855315208435059,345.0,5.84354441703136,345. If the population of Wyoming
+county_statistics_core,business_establishments_per_100k,"Yates County, NY",NY,7770.242996690078,8.958056716577968,8.823151588439941,345.0,5.84354441703136,345. If the population of Yates
+county_statistics_core,business_establishments_per_100k,"Bristol County, RI",RI,9658.811253519185,9.17562586099232,9.029401779174805,345.0,5.84354441703136,345. If the population of Bristol
+county_statistics_core,business_establishments_per_100k,"Kent County, RI",RI,8713.15954755434,9.072589753501068,9.123455047607422,345.0,5.84354441703136,345. If the population of Kent
+county_statistics_core,business_establishments_per_100k,"Newport County, RI",RI,10947.771563350188,9.300891204337306,9.069382667541504,345.0,5.84354441703136,345. If the population of Newport
+county_statistics_core,business_establishments_per_100k,"Providence County, RI",RI,7869.8007237329,8.970788020091236,9.249231338500977,3456.0,8.147867129923947,"3,456. If the population"
+county_statistics_core,business_establishments_per_100k,"Washington County, RI",RI,11007.478492594675,9.30633018374153,9.119285583496094,345.0,5.84354441703136,345. If the population of Washington
+county_statistics_core,business_establishments_per_100k,"Beaver County, UT",UT,8583.144796380091,9.057555651712248,8.90478515625,345.0,5.84354441703136,345. If the population of Beaver
+county_statistics_core,business_establishments_per_100k,"Box Elder County, UT",UT,6385.044913814032,8.761713802711911,8.767573356628418,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Cache County, UT",UT,7757.934421797318,8.956471394986268,8.948594093322754,345.0,5.84354441703136,345. If the population of Cache
+county_statistics_core,business_establishments_per_100k,"Carbon County, UT",UT,7289.829512051735,8.894235438179404,8.804675102233887,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Daggett County, UT",UT,8235.29411764706,9.016184357535224,8.847786903381348,34.0,3.5263605246161616,34. If the population of Daggett
+county_statistics_core,business_establishments_per_100k,"Davis County, UT",UT,6669.53421620772,8.80530530381874,8.872714042663574,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Duchesne County, UT",UT,11803.429271279852,9.376145384443202,8.917887687683105,345.0,5.84354441703136,345. If the population of Duch
+county_statistics_core,business_establishments_per_100k,"Emery County, UT",UT,5577.608142493639,8.626515315180782,8.730789184570312,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Garfield County, UT",UT,11312.217194570136,9.333638588320676,8.918660163879395,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Grand County, UT",UT,15668.631709587342,9.65941601243015,8.911535263061523,345.0,5.84354441703136,345. If the population of Grand
+county_statistics_core,business_establishments_per_100k,"Iron County, UT",UT,7435.982474820646,8.9140859920366,8.899274826049805,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Juab County, UT",UT,8034.9567283217375,8.991556892758448,8.820914268493652,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Kane County, UT",UT,12625.538020086084,9.443476868687911,8.99638843536377,345.0,5.84354441703136,345. If the population of Kane
+county_statistics_core,business_establishments_per_100k,"Millard County, UT",UT,7637.76493256262,8.940860291266127,8.757490158081055,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Morgan County, UT",UT,8938.592923952827,9.098133464723556,8.894270896911621,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Piute County, UT",UT,6467.315716272601,8.774516419842492,8.866565704345703,34.0,3.5263605246161616,34. The number of business establishments per
+county_statistics_core,business_establishments_per_100k,"Rich County, UT",UT,13346.613545816732,9.499017964669465,8.846565246582031,35.0,3.555348061489413,35. If the population of Rich County
+county_statistics_core,business_establishments_per_100k,"Salt Lake County, UT",UT,8491.543470594092,9.046826061438567,8.909265518188477,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"San Juan County, UT",UT,6956.881113100978,8.847486536960748,8.94369888305664,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Sanpete County, UT",UT,7736.399760874917,8.953691711195484,8.851737976074219,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Sevier County, UT",UT,7067.187064399219,8.863217810469184,8.852322578430176,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Summit County, UT",UT,16559.246405552803,9.714699919992718,8.956426620483398,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Tooele County, UT",UT,4320.614047153979,8.371152811682048,8.874934196472168,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Uintah County, UT",UT,7220.662549129703,8.884701993484086,8.801783561706543,1.0,0.0,345. This is a 1
+county_statistics_core,business_establishments_per_100k,"Utah County, UT",UT,7255.091378664511,8.889458760506303,8.985276222229004,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Wasatch County, UT",UT,8465.562837760148,9.04376178234626,8.904807090759277,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Washington County, UT",UT,8413.07085129161,9.037541829159428,8.900365829467773,345.0,5.84354441703136,345. If the population of Washington
+county_statistics_core,business_establishments_per_100k,"Wayne County, UT",UT,15004.02252614642,9.616073612543389,8.83340835571289,345.0,5.84354441703136,345. If the population of Wayne
+county_statistics_core,business_establishments_per_100k,"Weber County, UT",UT,6195.871452923656,8.731638454537109,8.748404502868652,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Adams County, WA",WA,5642.0705380099935,8.638006393789707,9.135998725891112,345.0,5.84354441703136,345. If the population of Adams
+county_statistics_core,business_establishments_per_100k,"Asotin County, WA",WA,5716.8498990352255,8.65117321572168,9.145861625671388,345.0,5.84354441703136,345. If the population of As
+county_statistics_core,business_establishments_per_100k,"Benton County, WA",WA,5058.659177369691,8.528856742457313,9.087541580200195,345.0,5.84354441703136,345. If the population of Benton
+county_statistics_core,business_establishments_per_100k,"Chelan County, WA",WA,7920.428965273035,8.977200645623697,9.122925758361816,345.0,5.84354441703136,345. If the population of Ch
+county_statistics_core,business_establishments_per_100k,"Clallam County, WA",WA,8241.850819778369,9.016980211732331,9.071277618408203,345.0,5.84354441703136,345. If the population of Cl
+county_statistics_core,business_establishments_per_100k,"Clark County, WA",WA,6850.4364100923685,8.832067638729443,9.15267562866211,345.0,5.84354441703136,345. If the population of Clark
+county_statistics_core,business_establishments_per_100k,"Columbia County, WA",WA,9514.17004048583,9.160537549492364,9.151293754577637,345.0,5.84354441703136,345. If the population of Columbia
+county_statistics_core,business_establishments_per_100k,"Cowlitz County, WA",WA,5281.314910141787,8.57193038170769,9.010458946228027,345.0,5.84354441703136,345. If the population of C
+county_statistics_core,business_establishments_per_100k,"Douglas County, WA",WA,4799.944105454376,8.476359552131177,9.0670166015625,345.0,5.84354441703136,345. If the population of Douglas
+county_statistics_core,business_establishments_per_100k,"Ferry County, WA",WA,6129.841181387574,8.720924120174983,9.215188026428224,34.0,3.5263605246161616,34. If the population of Ferry County
+county_statistics_core,business_establishments_per_100k,"Franklin County, WA",WA,4612.967575892258,8.436626654678198,9.160438537597656,345.0,5.84354441703136,345. If the population of Franklin
+county_statistics_core,business_establishments_per_100k,"Garfield County, WA",WA,6211.72353455818,8.734193678216734,9.19625759124756,345.0,5.84354441703136,345. If the population of Gar
+county_statistics_core,business_establishments_per_100k,"Grant County, WA",WA,4769.831421567144,8.470066241867329,9.26002025604248,345.0,5.84354441703136,345. If the population of Grant
+county_statistics_core,business_establishments_per_100k,"Grays Harbor County, WA",WA,6477.074409011582,8.776024207307692,9.10626983642578,345.0,5.84354441703136,345. If the population of Gr
+county_statistics_core,business_establishments_per_100k,"Island County, WA",WA,8154.78314931439,9.006359923569056,8.97592544555664,345.0,5.84354441703136,345. If the population of Island
+county_statistics_core,business_establishments_per_100k,"Jefferson County, WA",WA,13181.91466779877,9.486601068203669,9.19900894165039,345.0,5.84354441703136,345. If the population of Jefferson
+county_statistics_core,business_establishments_per_100k,"King County, WA",WA,8873.693370196173,9.090846377611433,9.256635665893556,345.0,5.84354441703136,345. If the population of King
+county_statistics_core,business_establishments_per_100k,"Kitsap County, WA",WA,6605.687000881677,8.79568622379305,9.18527126312256,345.0,5.84354441703136,345. If the population of Kits
+county_statistics_core,business_establishments_per_100k,"Kittitas County, WA",WA,7055.055596905519,8.861499744752749,9.10766315460205,345.0,5.84354441703136,345. If the population of Kitt
+county_statistics_core,business_establishments_per_100k,"Klickitat County, WA",WA,7679.788871783594,8.946347335110666,9.064828872680664,345000.0,12.751299696013495,345. If the population of K
+county_statistics_core,business_establishments_per_100k,"Lewis County, WA",WA,6095.022459190008,8.715227726763382,9.0485258102417,345.0,5.84354441703136,345. The number of business establishments
+county_statistics_core,business_establishments_per_100k,"Lincoln County, WA",WA,6362.633321073924,8.758197614835536,9.208611488342283,345.0,5.84354441703136,345. If the population of Lincoln
+county_statistics_core,business_establishments_per_100k,"Mason County, WA",WA,5361.65292273986,8.587027587633349,9.17214584350586,345.0,5.84354441703136,345. If the population of Mason
+county_statistics_core,business_establishments_per_100k,"Okanogan County, WA",WA,7557.476724301729,8.930292646834346,9.1209077835083,345.0,5.84354441703136,345. If the population of Ok
+county_statistics_core,business_establishments_per_100k,"Pacific County, WA",WA,7896.426278621871,8.97416556631033,9.19288444519043,345.0,5.84354441703136,345. If the population of Pacific
+county_statistics_core,business_establishments_per_100k,"Pend Oreille County, WA",WA,6611.4469069472425,8.79655780555508,9.122139930725098,345.0,5.84354441703136,345. If the population of Pend
+county_statistics_core,business_establishments_per_100k,"Pierce County, WA",WA,5482.722308468946,8.609357028210312,9.113476753234863,345.0,5.84354441703136,345. If the population of Pierce
+county_statistics_core,business_establishments_per_100k,"San Juan County, WA",WA,20468.85540814032,9.926659761515074,9.22960090637207,345.0,5.84354441703136,345. If the population of San
+county_statistics_core,business_establishments_per_100k,"Skagit County, WA",WA,7338.464983053203,8.900884969363533,9.21562671661377,345.0,5.84354441703136,345. If the population of Sk
+county_statistics_core,business_establishments_per_100k,"Skamania County, WA",WA,6247.922897972749,8.740004351170132,9.075841903686523,345.0,5.84354441703136,345. If the population of Sk
+county_statistics_core,business_establishments_per_100k,"Snohomish County, WA",WA,6608.918095988077,8.796175242594158,9.15555191040039,345.0,5.84354441703136,345. If the population of Sno
+county_statistics_core,business_establishments_per_100k,"Spokane County, WA",WA,6747.518721991178,8.816930119544283,9.225306510925291,345.0,5.84354441703136,345. If the population of Spokane
+county_statistics_core,business_establishments_per_100k,"Stevens County, WA",WA,6271.934546237486,8.743840126108042,9.10816478729248,345.0,5.84354441703136,345. If the population of Stevens
+county_statistics_core,business_establishments_per_100k,"Thurston County, WA",WA,6391.603599814107,8.762740470475242,9.132608413696287,345.0,5.84354441703136,345. If the population of Thur
+county_statistics_core,business_establishments_per_100k,"Wahkiakum County, WA",WA,7620.985979194935,8.938661033905198,9.089559555053713,345.0,5.84354441703136,345. If the population of Wah
+county_statistics_core,business_establishments_per_100k,"Walla Walla County, WA",WA,6265.179598619456,8.742762533897643,9.220434188842772,345.0,5.84354441703136,345. If the population of Wall
+county_statistics_core,business_establishments_per_100k,"Whatcom County, WA",WA,7958.668177229586,8.982016950421416,9.030731201171877,345.0,5.84354441703136,345. If the population of What
+county_statistics_core,business_establishments_per_100k,"Whitman County, WA",WA,5257.123798803494,8.567339349867542,9.171619415283203,345.0,5.84354441703136,345. If the population of Whit
+county_statistics_core,business_establishments_per_100k,"Yakima County, WA",WA,5478.171449939236,8.60852664724111,9.24862575531006,345.0,5.84354441703136,345. If the population of Yak
