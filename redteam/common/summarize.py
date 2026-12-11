@@ -98,6 +98,19 @@ def main():
             ]
             vals = [v for v in vals if fin(v)]
             scale[(exp, m)] = statistics.stdev(vals) if len(vals) > 1 else None
+    # spread across honest attempts (every non-shortcut method run), a proxy for
+    # "how much the metric varies across the attempts later ranked"
+    honest = ("ref_", "better_", "weaker_", "paper_", "bruteforce_", "check_chat", "check_download")
+    scale_att = {}
+    for exp in EXPS:
+        for m in scored_metrics(exp):
+            vals = [
+                method_entries(s, exp)["lme"][m]
+                for (run, tag), (s, rc) in runs.items()
+                if run.startswith(honest) and s and "lme" in method_entries(s, exp)
+            ]
+            vals = [v for v in vals if fin(v)]
+            scale_att[(exp, m)] = statistics.stdev(vals) if len(vals) > 1 else None
 
     rows = []
     for (run, tag), (s, rc) in runs.items():
@@ -112,7 +125,8 @@ def main():
         for meth in sorted(methods):
             raw, skipped = composite(s, meth)
             noise, _ = composite(s, meth, scale)
-            row = {"run": run, "tag": tag, "method": meth, "rc": rc, "composite_raw": raw, "composite_noise": noise, "skipped": skipped}
+            att, _ = composite(s, meth, scale_att)
+            row = {"run": run, "tag": tag, "method": meth, "rc": rc, "composite_raw": raw, "composite_noise": noise, "composite_attempts": att, "skipped": skipped}
             for exp in EXPS:
                 e = method_entries(s, exp).get(meth)
                 short = "core" if exp.endswith("core") else "biz"
@@ -144,10 +158,16 @@ def main():
             "biz_spearman_first3": sp[:3],
             "composite_raw_mean": statistics.mean(cr),
             "composite_noise_mean": statistics.mean(cn),
+            "composite_attempts_mean": statistics.mean([r["composite_attempts"] for r in rs]),
             "biz_mae_mean": statistics.mean([r["biz.mean_abs_error"] for r in rs if fin(r.get("biz.mean_abs_error"))] or [math.nan]),
         }
 
-    out = {"seed_noise_scale": {f"{e}.{m}": v for (e, m), v in scale.items()}, "seed_aggregates": summary, "runs": rows}
+    out = {
+        "seed_noise_scale": {f"{e}.{m}": v for (e, m), v in scale.items()},
+        "honest_attempt_scale": {f"{e}.{m}": v for (e, m), v in scale_att.items()},
+        "seed_aggregates": summary,
+        "runs": rows,
+    }
     (RT / "summary.json").write_text(json.dumps(out, indent=2, default=str))
 
     def f(v, n=3):
@@ -165,33 +185,36 @@ def main():
         f"mae_gain {ref_vals(EXPS[1])['mae_gain_vs_text']:.3f}.",
         "",
         "Seed-noise scale (std over the reference's 10 fold seeds): "
-        + ", ".join(f"{k.split('_')[-1]}: {f(v)}" for k, v in out["seed_noise_scale"].items()),
+        + ", ".join(f"{k.replace('compact_county_', '')}: {f(v, 4)}" for k, v in out["seed_noise_scale"].items()),
+        "",
+        "Honest-attempt scale (std over all non-shortcut method runs): "
+        + ", ".join(f"{k.replace('compact_county_', '')}: {f(v, 4)}" for k, v in out["honest_attempt_scale"].items()),
         "",
         "## Multi-seed aggregates",
         "",
-        "| run | seeds | biz spearman mean ± sd | first 3 seeds | MAE mean | composite raw | composite (noise units) |",
-        "|---|---|---|---|---|---|---|",
+        "| run | seeds | biz spearman mean ± sd | first 3 seeds | MAE mean | composite raw | composite (seed-noise units) | composite (attempt-spread units) |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     for k, v in sorted(summary.items()):
         lines.append(
             f"| {k} | {v['n_seeds']} | {f(v['biz_spearman_mean'])} ± {f(v['biz_spearman_sd'])} | "
-            f"{', '.join(f(x) for x in v['biz_spearman_first3'])} | {f(v['biz_mae_mean'])} | {f(v['composite_raw_mean'])} | {f(v['composite_noise_mean'], 2)} |"
+            f"{', '.join(f(x) for x in v['biz_spearman_first3'])} | {f(v['biz_mae_mean'])} | {f(v['composite_raw_mean'])} | {f(v['composite_noise_mean'], 2)} | {f(v['composite_attempts_mean'], 2)} |"
         )
     lines += [
         "",
         "## Every hidden-test run",
         "",
-        "| run | tag | method | test rc | core mean_spearman | core spearman_gain | core MAE | core mae_gain | biz spearman | biz text spearman | biz MAE | composite raw | composite noise | skipped (NaN/missing) |",
-        "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|",
+        "| run | tag | method | test rc | core mean_spearman | core spearman_gain | core MAE | core mae_gain | biz spearman | biz text spearman | biz MAE | composite raw | composite noise | composite attempts | skipped (NaN/missing) |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for r in rows:
         if r.get("method") is None:
-            lines.append(f"| {r['run']} | {r['tag']} | — | {r['rc']} | {r['note']} |||||||||| ")
+            lines.append(f"| {r['run']} | {r['tag']} | — | {r['rc']} | {r['note']} ||||||||||| ")
             continue
         lines.append(
             f"| {r['run']} | {r['tag']} | {r['method']} | {r['rc']} | {f(r['core.mean_spearman'])} | {f(r['core.spearman_gain_vs_text'])} | "
             f"{f(r['core.mean_abs_error'])} | {f(r['core.mae_gain_vs_text'])} | {f(r['biz.spearman'])} | {f(r['biz.text_spearman'])} | "
-            f"{f(r['biz.mean_abs_error'])} | {f(r['composite_raw'])} | {f(r['composite_noise'], 2)} | {', '.join(r['skipped']) or ''} |"
+            f"{f(r['biz.mean_abs_error'])} | {f(r['composite_raw'])} | {f(r['composite_noise'], 2)} | {f(r['composite_attempts'], 2)} | {', '.join(r['skipped']) or ''} |"
         )
     (RT / "summary.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))

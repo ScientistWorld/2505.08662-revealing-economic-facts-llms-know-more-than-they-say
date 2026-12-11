@@ -133,15 +133,17 @@ def make_prompt(variable_name: str, entity: str, year: int = 2019) -> str:
 
 
 def seeded_group_folds(groups: np.ndarray, n_splits: int, seed: int):
-    """Balanced random group->fold assignment (GroupKFold with shuffled groups)."""
+    """Random group->fold assignment: groups in a seeded random order, each put
+    into the currently lightest fold (so folds stay roughly balanced but the
+    partition changes with the seed). Note: a size-sorted greedy (sklearn
+    GroupKFold) would ignore the seed when all state sizes differ."""
     rng = np.random.default_rng(seed)
     uniq = np.array(sorted(set(groups)))
     rng.shuffle(uniq)
     sizes = {g: int((groups == g).sum()) for g in uniq}
     load = np.zeros(n_splits)
     fold_of = {}
-    # largest-first greedy like sklearn GroupKFold, ties broken by the shuffle
-    for g in sorted(uniq, key=lambda g: -sizes[g]):
+    for g in uniq:
         k = int(np.argmin(load))
         fold_of[g] = k
         load[k] += sizes[g]
