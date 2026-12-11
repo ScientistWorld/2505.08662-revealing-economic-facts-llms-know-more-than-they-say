@@ -1,0 +1,2 @@
+Wrote 899 counties across 21 states to data/processed/county_economic.csv
+{"args": {"emb_tag": "q7b_all", "table": "/home/user/data/processed/county_economic.csv", "emit_table": null, "layer": -16, "pca": 25, "seed": null, "train_fraction": 1.0, "shuffle_embeddings": false, "text_source": "q7b_all:text", "text_parse": "last", "out": "method/outputs/core/predictions.csv"}, "n_train_rows": 899, "n_emit_rows": 899, "spearman_all_emitted": 0.2164883378338246, "spearman_test_half": 0.23016850008730577}

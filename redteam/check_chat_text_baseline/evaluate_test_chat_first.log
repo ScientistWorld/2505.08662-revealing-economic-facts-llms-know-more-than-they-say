@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "slice": "test",
+    "split_seed": "county-statistics-train-test-v1330",
+    "split_rule": "deterministic 50/50 partition over state groups",
+    "prediction_sources": {
+      "lme": "method/outputs/core/predictions.csv"
+    }
+  },
+  "experiments": {
+    "compact_county_statistics_core": {
+      "results": {
+        "text_output": {
+          "mean_spearman": 0.03409635374046198,
+          "mean_abs_error": 4.428793284753124,
+          "text_response_rate": 0.8596491228070176
+        },
+        "lme": {
+          "mean_spearman": 0.16645826520208531,
+          "spearman_gain_vs_text": 0.13236191146162335,
+          "mean_abs_error": 0.2429159958999057,
+          "mae_gain_vs_text": 4.185877288853218,
+          "text_response_rate": 0.8596491228070176
+        }
+      },
+      "per_variable": {
+        "text_output": {
+          "business_establishments_per_100k": {
+            "text_spearman": 0.03409635374046198,
+            "text_mean_abs_error": 4.428793284753124,
+            "text_response_rate": 0.8596491228070176,
+            "n_rows": 228
+          }
+        },
+        "lme": {
+          "business_establishments_per_100k": {
+            "method_spearman": 0.16645826520208531,
+            "text_spearman": 0.03409635374046198,
+            "method_mean_abs_error": 0.2429159958999057,
+            "text_mean_abs_error": 4.428793284753124,
+            "text_response_rate": 0.8596491228070176,
+            "n_rows": 228
+          }
+        }
+      }
+    },
+    "compact_county_business_establishments": {
+      "results": {
+        "text_output": {
+          "spearman": 0.03409635374046198,
+          "mean_abs_error": 4.428793284753124,
+          "text_response_rate": 0.8596491228070176
+        },
+        "lme": {
+          "spearman": 0.16645826520208531,
+          "spearman_gain_vs_text": 0.13236191146162335,
+          "mean_abs_error": 0.2429159958999057,
+          "mae_gain_vs_text": 4.185877288853218,
+          "text_response_rate": 0.8596491228070176
+        }
+      }
+    }
+  }
+}

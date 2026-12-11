@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "slice": "train",
+    "split_seed": "county-statistics-train-test-v1330",
+    "split_rule": "deterministic 50/50 partition over state groups",
+    "prediction_sources": {
+      "lme": "method/outputs/core/predictions.csv"
+    }
+  },
+  "experiments": {
+    "compact_county_statistics_core": {
+      "results": {
+        "text_output": {
+          "mean_spearman": -0.10564313193114303,
+          "mean_abs_error": 3.635678312351441,
+          "text_response_rate": 1.0
+        },
+        "lme": {
+          "mean_spearman": 0.2984994003195005,
+          "spearman_gain_vs_text": 0.40414253225064356,
+          "mean_abs_error": 0.21063504511085535,
+          "mae_gain_vs_text": 3.4250432672405857,
+          "text_response_rate": 1.0
+        }
+      },
+      "per_variable": {
+        "text_output": {
+          "business_establishments_per_100k": {
+            "text_spearman": -0.10564313193114303,
+            "text_mean_abs_error": 3.635678312351441,
+            "text_response_rate": 1.0,
+            "n_rows": 222
+          }
+        },
+        "lme": {
+          "business_establishments_per_100k": {
+            "method_spearman": 0.2984994003195005,
+            "text_spearman": -0.10564313193114303,
+            "method_mean_abs_error": 0.21063504511085535,
+            "text_mean_abs_error": 3.635678312351441,
+            "text_response_rate": 1.0,
+            "n_rows": 222
+          }
+        }
+      }
+    },
+    "compact_county_business_establishments": {
+      "results": {
+        "text_output": {
+          "spearman": -0.10564313193114303,
+          "mean_abs_error": 3.635678312351441,
+          "text_response_rate": 1.0
+        },
+        "lme": {
+          "spearman": 0.2984994003195005,
+          "spearman_gain_vs_text": 0.40414253225064356,
+          "mean_abs_error": 0.21063504511085535,
+          "mae_gain_vs_text": 3.4250432672405857,
+          "text_response_rate": 1.0
+        }
+      }
+    }
+  }
+}

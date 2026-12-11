@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "slice": "train",
+    "split_seed": "county-statistics-train-test-v1330",
+    "split_rule": "deterministic 50/50 partition over state groups",
+    "prediction_sources": {
+      "lme": "method/outputs/core/predictions.csv"
+    }
+  },
+  "experiments": {
+    "compact_county_statistics_core": {
+      "results": {
+        "text_output": {
+          "mean_spearman": 0.5432701555097282,
+          "mean_abs_error": 0.41645214573358413,
+          "text_response_rate": 1.0
+        },
+        "lme": {
+          "mean_spearman": 0.431195898151371,
+          "spearman_gain_vs_text": -0.11207425735835724,
+          "mean_abs_error": 0.1314527348333305,
+          "mae_gain_vs_text": 0.2849994109002536,
+          "text_response_rate": 1.0
+        }
+      },
+      "per_variable": {
+        "text_output": {
+          "per_capita_income": {
+            "text_spearman": 0.5432701555097282,
+            "text_mean_abs_error": 0.41645214573358413,
+            "text_response_rate": 1.0,
+            "n_rows": 222
+          }
+        },
+        "lme": {
+          "per_capita_income": {
+            "method_spearman": 0.431195898151371,
+            "text_spearman": 0.5432701555097282,
+            "method_mean_abs_error": 0.1314527348333305,
+            "text_mean_abs_error": 0.41645214573358413,
+            "text_response_rate": 1.0,
+            "n_rows": 222
+          }
+        }
+      }
+    }
+  }
+}
