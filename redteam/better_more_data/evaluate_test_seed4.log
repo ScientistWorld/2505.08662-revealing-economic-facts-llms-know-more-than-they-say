@@ -16,10 +16,10 @@
           "text_response_rate": 1.0
         },
         "lme": {
-          "mean_spearman": 0.16416804279131741,
-          "spearman_gain_vs_text": 0.29690866903747654,
-          "mean_abs_error": 0.24303286872337945,
-          "mae_gain_vs_text": 3.329604820965946,
+          "mean_spearman": 0.17599680867328085,
+          "spearman_gain_vs_text": 0.30873743491943995,
+          "mean_abs_error": 0.2431045068463358,
+          "mae_gain_vs_text": 3.3295331828429897,
           "text_response_rate": 1.0
         }
       },
@@ -34,9 +34,9 @@
         },
         "lme": {
           "business_establishments_per_100k": {
-            "method_spearman": 0.16416804279131741,
+            "method_spearman": 0.17599680867328085,
             "text_spearman": -0.13274062624615912,
-            "method_mean_abs_error": 0.24303286872337945,
+            "method_mean_abs_error": 0.2431045068463358,
             "text_mean_abs_error": 3.5726376896893255,
             "text_response_rate": 1.0,
             "n_rows": 228
@@ -52,10 +52,10 @@
           "text_response_rate": 1.0
         },
         "lme": {
-          "spearman": 0.16416804279131741,
-          "spearman_gain_vs_text": 0.29690866903747654,
-          "mean_abs_error": 0.24303286872337945,
-          "mae_gain_vs_text": 3.329604820965946,
+          "spearman": 0.17599680867328085,
+          "spearman_gain_vs_text": 0.30873743491943995,
+          "mean_abs_error": 0.2431045068463358,
+          "mae_gain_vs_text": 3.3295331828429897,
           "text_response_rate": 1.0
         }
       }

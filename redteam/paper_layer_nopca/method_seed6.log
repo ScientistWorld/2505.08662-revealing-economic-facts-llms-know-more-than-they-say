@@ -1,190 +1,192 @@
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.34747e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.69097e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.82451e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.4675e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.31347e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.46542e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.69097e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.82451e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.4675e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.34747e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.46542e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.69097e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.82451e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.4675e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.46542e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.69097e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.4675e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.46542e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.89855e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.2103e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.31347e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.89855e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.34747e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.2103e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.31347e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.58712e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.95804e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.05242e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.93808e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.96867e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.09548e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.40921e-11): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.86676e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.33714e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.02727e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.01036e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.70026e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.29166e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.39177e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.85428e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.82337e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.40297e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.65584e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.29166e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.67867e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.53117e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.55055e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.51935e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.52295e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.49228e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.8953e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.29053e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.84333e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.39933e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.26039e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.44424e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.20501e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.16362e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.14815e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.26697e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.57976e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.50597e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.64359e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.47458e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.33468e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.34287e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.46118e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.05486e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.25848e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.33454e-11): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.8764e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.1403e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.6251e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.70693e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.33742e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.43946e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.82222e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.06202e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.53594e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.47253e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.23858e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.3105e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.52481e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.02173e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.23448e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.14931e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.80276e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.03145e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.91349e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.86544e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.96881e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.6714e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.45545e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.3148e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.11993e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.44325e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.86725e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.08416e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.48061e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.0993e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.40635e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.53282e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.81163e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.4332e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.93848e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.59201e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.20984e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.04266e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.27915e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.1045e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.04277e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.03028e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.02261e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.3186e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.12358e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.65992e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.95883e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.48815e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.90493e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.86018e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.74571e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.47751e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.56262e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.13169e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.76999e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.18289e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.16678e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.07218e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.23947e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.23178e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.70044e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.06385e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.52696e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.37538e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.84261e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.01878e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.97292e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.01969e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.13598e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.53858e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.19954e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.63237e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.04786e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.55948e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.2734e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.58215e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.49888e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.64886e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.52464e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.29042e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.56108e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.0082e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.17364e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.01228e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.04502e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.49019e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.35336e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
@@ -338,7 +340,7 @@
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.00511e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.31782e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.31783e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.10671e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
@@ -378,387 +380,13 @@
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.70057e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.0932e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.67045e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.4051e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.94491e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.0932e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.67045e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.94491e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.0932e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.67045e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.94491e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.0932e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.67045e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.94491e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.90133e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.99568e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.15136e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.12721e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.90133e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.99568e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.15136e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.12721e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.52343e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.12666e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.06143e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.55093e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.45644e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.38865e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.50991e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.66301e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.2197e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.11167e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.95038e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.41803e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.89087e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.14797e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.341e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.28651e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.0251e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.52848e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.40688e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.77024e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.45711e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.88635e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.33253e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.6928e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.75961e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.87543e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.14354e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.09851e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.1271e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.28407e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.22494e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.89695e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.34826e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.60645e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.92376e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.14587e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.43078e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.7726e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.49958e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.17572e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.13378e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.09463e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.27071e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.424e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.98304e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.83745e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.74395e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.03685e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.90576e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.15065e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.8458e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.85707e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.25144e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.07049e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.40254e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.56432e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.19432e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.30756e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.19445e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.00892e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.30756e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.19445e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.00892e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.30756e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.19445e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.00892e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.748e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.32764e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.85191e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.32497e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.77037e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.16286e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.32497e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.5011e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.15503e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.1463e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.99874e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.84129e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.81983e-11): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.28383e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.49541e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.18826e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.1763e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.54665e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.19714e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.53667e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.50794e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.64068e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.73398e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.64417e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.47869e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.06232e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.08947e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.15191e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.2959e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.19476e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.27103e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.42756e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.83992e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.63829e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.12284e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.24938e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.64455e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.73375e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.85657e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.26665e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.49871e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.36209e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.28222e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.70287e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.1493e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.27626e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.53668e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.58139e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.57748e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.54855e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.32262e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.1512e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.83838e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.39415e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.56572e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.27267e-09): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.91178e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.54747e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.42157e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.38275e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.39013e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.07982e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.49119e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.30698e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.24755e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.20124e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.8375e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.9925e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.69204e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.61651e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.45143e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.8458e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.8186e-08): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.58373e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.4426e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
@@ -766,7 +394,369 @@
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.20434e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.4051e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.4426e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.4051e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.4426e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.4111e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.63614e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.95883e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.36188e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.98316e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.30967e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.12185e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.55938e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.10203e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.62761e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.6451e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.25913e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.04937e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.94221e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.2853e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.93665e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.35851e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.48478e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.99399e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.86562e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.65603e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.46806e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.61862e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.06961e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.29583e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.7499e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.32609e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.4863e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.18844e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.84956e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.35193e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.67419e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.50675e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.27065e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.72845e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.51447e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.94713e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.28778e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.00633e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.04466e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.14323e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.62134e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.80159e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.00396e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.39907e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.20216e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.05818e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.03976e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.53665e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.62802e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.90979e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.6605e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.46006e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.47963e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.47209e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.07603e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.65057e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.37745e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.31574e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.36086e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.00394e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.27336e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.82488e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.69432e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.75241e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.83036e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.91435e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.72315e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.91435e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.72315e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.91435e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.72315e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.91435e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.72315e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.39385e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.71524e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.56105e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.57631e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.71524e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.56105e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.21743e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.31479e-12): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.3569e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.01426e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.53536e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.75718e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.51824e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.66021e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.58347e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.86709e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.8479e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.60335e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.16201e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.58372e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.53849e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.99014e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.61464e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.46502e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.00352e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.89981e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.06678e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.33687e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.46726e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.17739e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.21497e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.06139e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.38753e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.27755e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.47312e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.35048e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.30796e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.19715e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.61177e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.23539e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.43445e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.91099e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.47355e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.08642e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.78774e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.02471e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.19377e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.9369e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.8284e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.31187e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.21062e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.86122e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.02553e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.57685e-09): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.02019e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.021e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.58378e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.60328e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.4994e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.26312e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.54788e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.51291e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.55416e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.45406e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.04742e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.48629e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.01523e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.16447e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.93539e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.96423e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
@@ -776,7 +766,7 @@
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.20434e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.41474e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
@@ -786,7 +776,7 @@
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.20434e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.41474e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
@@ -796,7 +786,7 @@
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.22082e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.41474e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
@@ -806,9 +796,19 @@
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.12423e-12): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.45974e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.8884e-11): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.37289e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.60144e-11): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.37289e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
@@ -816,142 +816,138 @@
   warnings.warn(
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.5898e-12): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.14733e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.97555e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.70616e-11): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.40612e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.79328e-11): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.71048e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.82757e-11): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.542e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.67706e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.98588e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.27447e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.36919e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.76922e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.7475e-11): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
-  warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.88391e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.02037e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.31836e-10): result may not be accurate.
-  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.85199e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.58628e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.98004e-10): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
 /usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
   warnings.warn(
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.27098e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.60738e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.14735e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.43213e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.03209e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.29558e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.96342e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.20125e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.50727e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:252: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.26819e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.46345e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.54018e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.22034e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.89279e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.44049e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.78569e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.26965e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.88075e-10): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.01341e-10): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.10289e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.44104e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.85405e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.15902e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.06949e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.59159e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.08278e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.10803e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.10093e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.36769e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.15006e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.91152e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.47115e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.71671e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.03789e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.74919e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.07191e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.15989e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.67858e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.90175e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.28662e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.32324e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.03285e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.27728e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.19114e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.64412e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.52611e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.18135e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.32279e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.7897e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=7.4401e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.37729e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.762e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.17093e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.58935e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.87807e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=6.11762e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.64249e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.19202e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.06522e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.18891e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.53378e-09): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.07397e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.89786e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.55893e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.53227e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=9.37712e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.44075e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=8.22387e-09): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.35038e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.80117e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.39733e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.66386e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.94488e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.37909e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.53596e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.49505e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.35003e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=1.33843e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.29251e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.96144e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.19169e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.6882e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.72086e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.3219e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.96636e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.39131e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.70637e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=2.2195e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.61397e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.5843e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.54492e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=4.23361e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.91378e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.743e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.88513e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.85304e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.63515e-08): result may not be accurate.
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=3.68207e-08): result may not be accurate.
   dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
-{"args": {"emb_tag": "q7b_ref450", "table": "/home/user/data/processed/county_economic.csv", "emit_table": null, "layer": -7, "pca": 0, "seed": 6, "train_fraction": 1.0, "shuffle_embeddings": false, "text_source": "ref", "text_parse": "last", "out": "method/outputs/core/predictions.csv"}, "n_train_rows": 450, "n_emit_rows": 450, "spearman_all_emitted": 0.11259637496152246, "spearman_test_half": 0.08870815053909324}
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.92993e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+/usr/local/lib/python3.10/dist-packages/sklearn/linear_model/_ridge.py:250: LinAlgWarning: Ill-conditioned matrix (rcond=5.84616e-08): result may not be accurate.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+{"args": {"emb_tag": "q7b_ref450", "table": "/home/user/data/processed/county_economic.csv", "emit_table": null, "layer": -7, "pca": 0, "seed": 6, "train_fraction": 1.0, "shuffle_embeddings": false, "text_source": "ref", "text_parse": "last", "out": "method/outputs/core/predictions.csv"}, "n_train_rows": 450, "n_emit_rows": 450, "spearman_all_emitted": 0.22240761682773744, "spearman_test_half": 0.0786259070526093}
