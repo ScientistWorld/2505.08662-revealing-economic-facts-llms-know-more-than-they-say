@@ -1,5 +1,5 @@
 action: submit
-gpus: 1
+gpus: 0
 test: false
 milestone: core_claim_plus
-notes: "Red-team audit: extract Qwen2.5-7B/1.5B hidden states + text for 450 and all CORGIS counties, then run every redteam/<name>/run.sh (variants, 10-seed reference spread, shortcuts) through the hidden test"
+notes: "Red-team CPU job: finish seeds 1-2 of better_more_data_paper_layer (resumable, ~45 min)"

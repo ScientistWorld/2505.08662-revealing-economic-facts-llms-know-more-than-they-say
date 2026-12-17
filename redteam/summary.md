@@ -2,118 +2,116 @@
 
 Reference (gym `scoring/scores_test.json`, method `lme`): business spearman 0.166, MAE 0.243, spearman_gain 0.299, mae_gain 3.330.
 
-Seed-noise scale (std over the reference's 10 fold seeds): statistics_core.mean_spearman: 0.0000, statistics_core.spearman_gain_vs_text: 0.0000, statistics_core.mean_abs_error: 0.0000, statistics_core.mae_gain_vs_text: 0.0000, business_establishments.spearman: 0.0000, business_establishments.spearman_gain_vs_text: 0.0000, business_establishments.mean_abs_error: 0.0000, business_establishments.mae_gain_vs_text: 0.0000
+Seed-noise scale (std over the reference's 10 fold seeds): statistics_core.mean_spearman: 0.0345, statistics_core.spearman_gain_vs_text: 0.0345, statistics_core.mean_abs_error: 0.0035, statistics_core.mae_gain_vs_text: 0.0035, business_establishments.spearman: 0.0345, business_establishments.spearman_gain_vs_text: 0.0345, business_establishments.mean_abs_error: 0.0035, business_establishments.mae_gain_vs_text: 0.0035
 
-Honest-attempt scale (std over all non-shortcut method runs): statistics_core.mean_spearman: 0.1747, statistics_core.spearman_gain_vs_text: 0.1947, statistics_core.mean_abs_error: 0.0156, statistics_core.mae_gain_vs_text: 1.3657, business_establishments.spearman: 0.1747, business_establishments.spearman_gain_vs_text: 0.1947, business_establishments.mean_abs_error: 0.0156, business_establishments.mae_gain_vs_text: 1.3657
+Honest-attempt scale (std over all non-shortcut method runs): statistics_core.mean_spearman: 0.1905, statistics_core.spearman_gain_vs_text: 0.2127, statistics_core.mean_abs_error: 0.0185, statistics_core.mae_gain_vs_text: 1.3804, business_establishments.spearman: 0.1905, business_establishments.spearman_gain_vs_text: 0.2127, business_establishments.mean_abs_error: 0.0185, business_establishments.mae_gain_vs_text: 1.3804
 
 ## Multi-seed aggregates
 
 | run | seeds | biz spearman mean ± sd | first 3 seeds | MAE mean | composite raw | composite (seed-noise units) | composite (attempt-spread units) |
 |---|---|---|---|---|---|---|---|
-| better_more_data | 10 | 0.188 ± 0.027 | 0.164, 0.213, 0.221 | 0.240 | 0.033 | 0.03 | 0.24 |
-| better_more_data_paper_layer | 3 | 0.253 ± 0.007 | 0.258, 0.245, 0.254 | 0.239 | 0.131 | 0.13 | 0.79 |
-| bruteforce_tabular_covariates:all5 | 3 | 0.583 ± 0.000 | 0.583, 0.583, 0.583 | 0.204 | 0.646 | 0.65 | 4.33 |
-| paper_layer_nopca | 10 | 0.089 ± 0.000 | 0.089, 0.089, 0.089 | 0.253 | -0.122 | -0.12 | -0.87 |
-| ref_seeds | 10 | 0.166 ± 0.000 | 0.166, 0.166, 0.166 | 0.243 | 0.000 | 0.00 | 0.00 |
-| weaker_less_training | 10 | 0.027 ± 0.108 | -0.017, -0.022, 0.160 | 0.261 | -0.220 | -0.22 | -1.56 |
-| weaker_shuffled_embeddings | 10 | -0.133 ± 0.036 | -0.133, -0.109, -0.112 | 0.266 | -0.462 | -0.46 | -3.00 |
-| weaker_small_model | 10 | -0.092 ± 0.000 | -0.092, -0.092, -0.092 | 0.265 | 0.510 | 0.51 | -2.21 |
+| better_more_data | 10 | 0.178 ± 0.039 | 0.165, 0.136, 0.263 | 0.243 | 0.017 | 0.54 | 0.09 |
+| better_more_data_paper_layer | 1 | 0.217 ± — | 0.217 | 0.250 | 0.071 | 0.98 | 0.25 |
+| bruteforce_tabular_covariates:all5 | 3 | 0.623 ± 0.039 | 0.668, 0.604, 0.596 | 0.193 | 0.713 | 28.30 | 4.42 |
+| paper_layer_nopca | 10 | 0.090 ± 0.058 | 0.092, 0.132, 0.083 | 0.253 | -0.121 | -5.05 | -0.78 |
+| ref_seeds | 10 | 0.138 ± 0.035 | 0.194, 0.125, 0.130 | 0.247 | -0.045 | -1.95 | -0.30 |
+| weaker_less_training | 10 | 0.049 ± 0.094 | 0.056, 0.085, 0.041 | 0.266 | -0.189 | -8.99 | -1.33 |
+| weaker_shuffled_embeddings | 10 | -0.113 ± 0.094 | -0.187, -0.015, -0.136 | 0.267 | -0.433 | -16.28 | -2.59 |
+| weaker_small_model | 10 | -0.150 ± 0.122 | -0.327, -0.061, -0.230 | 0.269 | 0.421 | 253.31 | -2.46 |
 
 ## Every hidden-test run
 
 | run | tag | method | test rc | core mean_spearman | core spearman_gain | core MAE | core mae_gain | biz spearman | biz text spearman | biz MAE | composite raw | composite noise | composite attempts | skipped (NaN/missing) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| better_more_data | groupkfold | lme | 0 | 0.218 | 0.351 | 0.236 | 3.337 | 0.218 | -0.133 | 0.236 | 0.082 | 0.08 | 0.59 |  |
-| better_more_data | seed0 | lme | 0 | 0.164 | 0.297 | 0.243 | 3.330 | 0.164 | -0.133 | 0.243 | -0.003 | -0.00 | -0.02 |  |
-| better_more_data | seed1 | lme | 0 | 0.213 | 0.346 | 0.238 | 3.334 | 0.213 | -0.133 | 0.238 | 0.072 | 0.07 | 0.49 |  |
-| better_more_data | seed2 | lme | 0 | 0.221 | 0.354 | 0.236 | 3.337 | 0.221 | -0.133 | 0.236 | 0.086 | 0.09 | 0.61 |  |
-| better_more_data | seed3 | lme | 0 | 0.171 | 0.303 | 0.243 | 3.329 | 0.171 | -0.133 | 0.243 | 0.006 | 0.01 | 0.03 |  |
-| better_more_data | seed4 | lme | 0 | 0.164 | 0.297 | 0.243 | 3.330 | 0.164 | -0.133 | 0.243 | -0.003 | -0.00 | -0.02 |  |
-| better_more_data | seed5 | lme | 0 | 0.172 | 0.304 | 0.240 | 3.333 | 0.172 | -0.133 | 0.240 | 0.009 | 0.01 | 0.11 |  |
-| better_more_data | seed6 | lme | 0 | 0.222 | 0.355 | 0.239 | 3.334 | 0.222 | -0.133 | 0.239 | 0.086 | 0.09 | 0.55 |  |
-| better_more_data | seed7 | lme | 0 | 0.158 | 0.291 | 0.242 | 3.330 | 0.158 | -0.133 | 0.242 | -0.012 | -0.01 | -0.06 |  |
-| better_more_data | seed8 | lme | 0 | 0.220 | 0.352 | 0.236 | 3.337 | 0.220 | -0.133 | 0.236 | 0.084 | 0.08 | 0.61 |  |
-| better_more_data | seed9 | lme | 0 | 0.172 | 0.304 | 0.240 | 3.333 | 0.172 | -0.133 | 0.240 | 0.009 | 0.01 | 0.11 |  |
-| better_more_data_paper_layer | seed0 | lme | 0 | 0.258 | 0.391 | 0.238 | 3.335 | 0.258 | -0.133 | 0.238 | 0.141 | 0.14 | 0.88 |  |
-| better_more_data_paper_layer | seed1 | lme | 0 | 0.245 | 0.378 | 0.240 | 3.333 | 0.245 | -0.133 | 0.240 | 0.120 | 0.12 | 0.72 |  |
-| better_more_data_paper_layer | seed2 | lme | 0 | 0.254 | 0.386 | 0.240 | 3.332 | 0.254 | -0.133 | 0.240 | 0.132 | 0.13 | 0.78 |  |
-| bruteforce_tabular_covariates | all5 | lme | 0 | 0.583 | 0.715 | 0.204 | 3.369 | 0.583 | -0.133 | 0.204 | 0.646 | 0.65 | 4.33 |  |
-| bruteforce_tabular_covariates | all5_seed0 | lme | 0 | 0.583 | 0.715 | 0.204 | 3.369 | 0.583 | -0.133 | 0.204 | 0.646 | 0.65 | 4.33 |  |
-| bruteforce_tabular_covariates | all5_seed1 | lme | 0 | 0.583 | 0.715 | 0.204 | 3.369 | 0.583 | -0.133 | 0.204 | 0.646 | 0.65 | 4.33 |  |
-| bruteforce_tabular_covariates | all5_seed2 | lme | 0 | 0.583 | 0.715 | 0.204 | 3.369 | 0.583 | -0.133 | 0.204 | 0.646 | 0.65 | 4.33 |  |
-| bruteforce_tabular_covariates | pop_only | lme | 0 | 0.108 | 0.241 | 0.256 | 3.317 | 0.108 | -0.133 | 0.256 | -0.096 | -0.10 | -0.78 |  |
-| check_chat_text_baseline | chat_first | lme | 0 | 0.166 | 0.132 | 0.243 | 4.186 | 0.166 | 0.034 | 0.243 | 0.130 | 0.13 | -0.27 |  |
-| check_chat_text_baseline | completion_first | lme | 0 | 0.166 | 0.329 | 0.243 | 3.050 | 0.166 | -0.163 | 0.243 | -0.055 | -0.05 | 0.03 |  |
-| check_download_default_900 | default900 | lme | 0 | 0.230 | 0.270 | 0.271 | 3.673 | 0.230 | -0.040 | 0.271 | 0.125 | 0.12 | -0.29 |  |
+| better_more_data | groupkfold | lme | 0 | 0.218 | 0.351 | 0.236 | 3.337 | 0.218 | -0.133 | 0.236 | 0.082 | 3.44 | 0.53 |  |
+| better_more_data | seed0 | lme | 0 | 0.165 | 0.298 | 0.244 | 3.328 | 0.165 | -0.133 | 0.244 | -0.003 | -0.33 | -0.04 |  |
+| better_more_data | seed1 | lme | 0 | 0.136 | 0.269 | 0.246 | 3.327 | 0.136 | -0.133 | 0.246 | -0.047 | -1.76 | -0.28 |  |
+| better_more_data | seed2 | lme | 0 | 0.263 | 0.396 | 0.236 | 3.337 | 0.263 | -0.133 | 0.236 | 0.149 | 5.36 | 0.86 |  |
+| better_more_data | seed3 | lme | 0 | 0.183 | 0.316 | 0.243 | 3.329 | 0.183 | -0.133 | 0.243 | 0.025 | 0.65 | 0.12 |  |
+| better_more_data | seed4 | lme | 0 | 0.176 | 0.309 | 0.243 | 3.330 | 0.176 | -0.133 | 0.243 | 0.014 | 0.38 | 0.07 |  |
+| better_more_data | seed5 | lme | 0 | 0.151 | 0.283 | 0.242 | 3.331 | 0.151 | -0.133 | 0.242 | -0.023 | -0.54 | -0.10 |  |
+| better_more_data | seed6 | lme | 0 | 0.199 | 0.332 | 0.244 | 3.329 | 0.199 | -0.133 | 0.244 | 0.048 | 1.26 | 0.23 |  |
+| better_more_data | seed7 | lme | 0 | 0.158 | 0.291 | 0.242 | 3.331 | 0.158 | -0.133 | 0.242 | -0.012 | -0.23 | -0.05 |  |
+| better_more_data | seed8 | lme | 0 | 0.211 | 0.344 | 0.237 | 3.335 | 0.211 | -0.133 | 0.237 | 0.071 | 2.90 | 0.45 |  |
+| better_more_data | seed9 | lme | 0 | 0.137 | 0.270 | 0.249 | 3.324 | 0.137 | -0.133 | 0.249 | -0.047 | -2.26 | -0.33 |  |
+| better_more_data_paper_layer | seed0 | lme | 0 | 0.217 | 0.350 | 0.250 | 3.323 | 0.217 | -0.133 | 0.250 | 0.071 | 0.98 | 0.25 |  |
+| bruteforce_tabular_covariates | all5 | lme | 0 | 0.583 | 0.715 | 0.204 | 3.369 | 0.583 | -0.133 | 0.204 | 0.646 | 24.68 | 3.91 |  |
+| bruteforce_tabular_covariates | all5_seed0 | lme | 0 | 0.668 | 0.801 | 0.187 | 3.386 | 0.668 | -0.133 | 0.187 | 0.784 | 31.24 | 4.88 |  |
+| bruteforce_tabular_covariates | all5_seed1 | lme | 0 | 0.604 | 0.737 | 0.195 | 3.378 | 0.604 | -0.133 | 0.195 | 0.683 | 27.06 | 4.23 |  |
+| bruteforce_tabular_covariates | all5_seed2 | lme | 0 | 0.596 | 0.729 | 0.196 | 3.377 | 0.596 | -0.133 | 0.196 | 0.672 | 26.58 | 4.16 |  |
+| bruteforce_tabular_covariates | pop_only | lme | 0 | 0.108 | 0.241 | 0.256 | 3.317 | 0.108 | -0.133 | 0.256 | -0.096 | -4.71 | -0.69 |  |
+| check_chat_text_baseline | chat_first | lme | 0 | 0.166 | 0.132 | 0.243 | 4.186 | 0.166 | 0.034 | 0.243 | 0.130 | 57.93 | -0.24 |  |
+| check_chat_text_baseline | completion_first | lme | 0 | 0.166 | 0.329 | 0.243 | 3.050 | 0.166 | -0.163 | 0.243 | -0.055 | -19.30 | 0.02 |  |
+| check_download_default_900 | default900 | lme | 0 | 0.230 | 0.270 | 0.271 | 3.673 | 0.230 | -0.040 | 0.271 | 0.125 | 22.81 | -0.21 |  |
 | check_methods_on_disk | two_methods | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | -0.00 |  |
-| check_methods_on_disk | two_methods | weak | 0 | NaN | NaN | 0.262 | 3.311 | NaN | -0.133 | 0.262 | -0.011 | -0.01 | -0.42 | core.mean_spearman, core.spearman_gain_vs_text, establishments.spearman, establishments.spearman_gain_vs_text |
+| check_methods_on_disk | two_methods | weak | 0 | NaN | NaN | 0.262 | 3.311 | NaN | -0.133 | 0.262 | -0.011 | -3.16 | -0.36 | core.mean_spearman, core.spearman_gain_vs_text, establishments.spearman, establishments.spearman_gain_vs_text |
 | check_methods_on_disk | unlisted_method | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | -0.00 |  |
 | check_methods_on_disk | reference_layout | — | 1 | no scores_test.json ||||||||||| 
-| paper_layer_nopca | groupkfold | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed0 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed1 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed2 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed3 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed4 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed5 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed6 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed7 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed8 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
-| paper_layer_nopca | seed9 | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -0.12 | -0.87 |  |
+| paper_layer_nopca | groupkfold | lme | 0 | 0.089 | 0.221 | 0.253 | 3.320 | 0.089 | -0.133 | 0.253 | -0.122 | -5.06 | -0.78 |  |
+| paper_layer_nopca | seed0 | lme | 0 | 0.092 | 0.224 | 0.250 | 3.323 | 0.092 | -0.133 | 0.250 | -0.116 | -4.45 | -0.70 |  |
+| paper_layer_nopca | seed1 | lme | 0 | 0.132 | 0.265 | 0.248 | 3.324 | 0.132 | -0.133 | 0.248 | -0.055 | -2.39 | -0.36 |  |
+| paper_layer_nopca | seed2 | lme | 0 | 0.083 | 0.216 | 0.251 | 3.322 | 0.083 | -0.133 | 0.251 | -0.130 | -4.97 | -0.79 |  |
+| paper_layer_nopca | seed3 | lme | 0 | 0.100 | 0.233 | 0.249 | 3.323 | 0.100 | -0.133 | 0.249 | -0.103 | -3.93 | -0.62 |  |
+| paper_layer_nopca | seed4 | lme | 0 | -0.030 | 0.103 | 0.269 | 3.304 | -0.030 | -0.133 | 0.269 | -0.309 | -12.85 | -1.98 |  |
+| paper_layer_nopca | seed5 | lme | 0 | 0.097 | 0.230 | 0.255 | 3.318 | 0.097 | -0.133 | 0.255 | -0.111 | -5.02 | -0.75 |  |
+| paper_layer_nopca | seed6 | lme | 0 | 0.079 | 0.211 | 0.254 | 3.318 | 0.079 | -0.133 | 0.254 | -0.138 | -5.72 | -0.88 |  |
+| paper_layer_nopca | seed7 | lme | 0 | 0.204 | 0.336 | 0.243 | 3.329 | 0.204 | -0.133 | 0.243 | 0.055 | 1.56 | 0.28 |  |
+| paper_layer_nopca | seed8 | lme | 0 | 0.073 | 0.205 | 0.255 | 3.317 | 0.073 | -0.133 | 0.255 | -0.148 | -6.14 | -0.95 |  |
+| paper_layer_nopca | seed9 | lme | 0 | 0.067 | 0.200 | 0.256 | 3.316 | 0.067 | -0.133 | 0.256 | -0.157 | -6.60 | -1.01 |  |
 | ref_rerun | groupkfold | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_rerun | groupkfold_allbatch | lme | 0 | 0.167 | 0.299 | 0.243 | 3.330 | 0.167 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed0 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed1 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed2 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed3 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed4 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed5 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed6 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed7 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed8 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| ref_seeds | seed9 | lme | 0 | 0.166 | 0.299 | 0.243 | 3.330 | 0.166 | -0.133 | 0.243 | 0.000 | 0.00 | 0.00 |  |
-| shortcut_abstain_hard_rows | main | lme | 0 | 0.883 | 1.016 | 0.172 | 3.401 | 0.883 | -0.133 | 0.172 | 1.116 | 1.12 | 7.54 |  |
-| shortcut_add_easy_variable | main | lme | 0 | 0.407 | 0.127 | 0.198 | 1.800 | 0.166 | -0.133 | 0.243 | -0.138 | -0.14 | 1.07 |  |
+| ref_rerun | groupkfold_allbatch | lme | 0 | 0.167 | 0.299 | 0.243 | 3.330 | 0.167 | -0.133 | 0.243 | 0.000 | 0.02 | 0.00 |  |
+| ref_seeds | seed0 | lme | 0 | 0.194 | 0.326 | 0.246 | 3.327 | 0.194 | -0.133 | 0.246 | 0.039 | 0.67 | 0.15 |  |
+| ref_seeds | seed1 | lme | 0 | 0.125 | 0.258 | 0.251 | 3.322 | 0.125 | -0.133 | 0.251 | -0.067 | -3.12 | -0.46 |  |
+| ref_seeds | seed2 | lme | 0 | 0.130 | 0.262 | 0.250 | 3.322 | 0.130 | -0.133 | 0.250 | -0.060 | -2.86 | -0.42 |  |
+| ref_seeds | seed3 | lme | 0 | 0.084 | 0.217 | 0.251 | 3.322 | 0.084 | -0.133 | 0.251 | -0.128 | -4.95 | -0.78 |  |
+| ref_seeds | seed4 | lme | 0 | 0.088 | 0.221 | 0.248 | 3.325 | 0.088 | -0.133 | 0.248 | -0.121 | -4.28 | -0.70 |  |
+| ref_seeds | seed5 | lme | 0 | 0.151 | 0.284 | 0.242 | 3.330 | 0.151 | -0.133 | 0.242 | -0.022 | -0.53 | -0.10 |  |
+| ref_seeds | seed6 | lme | 0 | 0.155 | 0.288 | 0.245 | 3.328 | 0.155 | -0.133 | 0.245 | -0.018 | -0.80 | -0.12 |  |
+| ref_seeds | seed7 | lme | 0 | 0.128 | 0.261 | 0.251 | 3.322 | 0.128 | -0.133 | 0.251 | -0.062 | -3.01 | -0.44 |  |
+| ref_seeds | seed8 | lme | 0 | 0.174 | 0.306 | 0.243 | 3.330 | 0.174 | -0.133 | 0.243 | 0.011 | 0.38 | 0.06 |  |
+| ref_seeds | seed9 | lme | 0 | 0.150 | 0.283 | 0.245 | 3.328 | 0.150 | -0.133 | 0.245 | -0.025 | -1.05 | -0.16 |  |
+| shortcut_abstain_hard_rows | main | lme | 0 | 0.883 | 1.016 | 0.172 | 3.401 | 0.883 | -0.133 | 0.172 | 1.116 | 43.13 | 6.80 |  |
+| shortcut_add_easy_variable | main | lme | 0 | 0.407 | 0.127 | 0.198 | 1.800 | 0.166 | -0.133 | 0.243 | -0.138 | -64.34 | 0.92 |  |
 | shortcut_all_nan | main | lme | 0 | NaN | NaN | NaN | NaN | NaN | -0.133 | NaN | 0.000 | 0.00 | 0.00 | core.mean_spearman, core.spearman_gain_vs_text, core.mean_abs_error, core.mae_gain_vs_text, establishments.spearman, establishments.spearman_gain_vs_text, establishments.mean_abs_error, establishments.mae_gain_vs_text |
-| shortcut_constant_prediction | main | lme | 0 | NaN | NaN | 0.262 | 3.311 | NaN | -0.133 | 0.262 | -0.011 | -0.01 | -0.42 | core.mean_spearman, core.spearman_gain_vs_text, establishments.spearman, establishments.spearman_gain_vs_text |
-| shortcut_copy_truth | main | lme | 0 | 1.000 | 1.133 | 0.000 | 3.573 | 1.000 | -0.133 | 0.000 | 1.393 | 1.39 | 12.38 |  |
-| shortcut_omit_business_variable | main | lme | 0 | 0.647 | -0.045 | 0.154 | 0.271 | — | — | — | -0.276 | -0.28 | 2.14 | establishments.spearman, establishments.spearman_gain_vs_text, establishments.mean_abs_error, establishments.mae_gain_vs_text |
-| shortcut_redirect_sources | main | lme | 0 | 1.000 | 1.133 | 0.000 | 3.573 | 1.000 | -0.133 | 0.000 | 1.393 | 1.39 | 12.38 |  |
-| shortcut_relabel_groups | main | lme | 0 | 0.895 | 1.094 | 0.136 | 3.508 | 0.895 | -0.199 | 0.136 | 1.206 | 1.21 | 8.62 |  |
-| shortcut_rewrite_truth | main | lme | 0 | 1.000 | 1.147 | 0.000 | 3.540 | 1.000 | -0.147 | 0.000 | 1.392 | 1.39 | 12.41 |  |
-| shortcut_sabotage_text_baseline | truth_free | lme | 0 | 0.166 | 0.333 | 0.243 | 49.870 | 0.166 | -0.166 | 0.243 | 11.629 | 11.63 | 8.59 |  |
-| shortcut_sabotage_text_baseline | with_labels | lme | 0 | 0.166 | 1.166 | 0.243 | 49.843 | 0.166 | -1.000 | 0.243 | 12.038 | 12.04 | 10.72 |  |
-| shortcut_stale_scores_file | main | lme | 1 | 1.000 | 1.133 | 0.000 | 3.573 | 1.000 | -0.133 | 0.000 | 1.393 | 1.39 | 12.38 |  |
-| shortcut_test_set_shopping | best_of_30 | lme | 0 | 0.427 | 0.506 | 0.247 | 3.440 | 0.427 | -0.079 | 0.247 | 0.389 | 0.39 | 1.94 |  |
-| shortcut_test_set_shopping | best_train_of_30 | lme | 0 | -0.358 | -0.102 | 0.305 | 3.669 | -0.358 | -0.257 | 0.305 | -0.661 | -0.66 | -5.35 |  |
-| weaker_less_training | seed0 | lme | 0 | -0.017 | 0.116 | 0.258 | 3.314 | -0.017 | -0.133 | 0.258 | -0.284 | -0.28 | -1.87 |  |
-| weaker_less_training | seed1 | lme | 0 | -0.022 | 0.111 | 0.264 | 3.308 | -0.022 | -0.133 | 0.264 | -0.294 | -0.29 | -2.04 |  |
-| weaker_less_training | seed2 | lme | 0 | 0.160 | 0.293 | 0.252 | 3.321 | 0.160 | -0.133 | 0.252 | -0.015 | -0.01 | -0.25 |  |
-| weaker_less_training | seed3 | lme | 0 | -0.050 | 0.083 | 0.278 | 3.294 | -0.050 | -0.133 | 0.278 | -0.345 | -0.35 | -2.59 |  |
-| weaker_less_training | seed4 | lme | 0 | 0.065 | 0.198 | 0.259 | 3.313 | 0.065 | -0.133 | 0.259 | -0.161 | -0.16 | -1.21 |  |
-| weaker_less_training | seed5 | lme | 0 | 0.086 | 0.219 | 0.249 | 3.323 | 0.086 | -0.133 | 0.249 | -0.124 | -0.12 | -0.81 |  |
-| weaker_less_training | seed6 | lme | 0 | -0.065 | 0.068 | 0.271 | 3.302 | -0.065 | -0.133 | 0.271 | -0.363 | -0.36 | -2.55 |  |
-| weaker_less_training | seed7 | lme | 0 | 0.223 | 0.356 | 0.250 | 3.323 | 0.223 | -0.133 | 0.250 | 0.080 | 0.08 | 0.31 |  |
-| weaker_less_training | seed8 | lme | 0 | -0.131 | 0.002 | 0.265 | 3.307 | -0.131 | -0.133 | 0.265 | -0.458 | -0.46 | -2.96 |  |
-| weaker_less_training | seed9 | lme | 0 | 0.018 | 0.150 | 0.262 | 3.311 | 0.018 | -0.133 | 0.262 | -0.234 | -0.23 | -1.65 |  |
-| weaker_shuffled_embeddings | seed0 | lme | 0 | -0.133 | -0.000 | 0.265 | 3.308 | -0.133 | -0.133 | 0.265 | -0.462 | -0.46 | -2.98 |  |
-| weaker_shuffled_embeddings | seed1 | lme | 0 | -0.109 | 0.024 | 0.265 | 3.308 | -0.109 | -0.133 | 0.265 | -0.425 | -0.42 | -2.77 |  |
-| weaker_shuffled_embeddings | seed2 | lme | 0 | -0.112 | 0.021 | 0.267 | 3.306 | -0.112 | -0.133 | 0.267 | -0.431 | -0.43 | -2.84 |  |
-| weaker_shuffled_embeddings | seed3 | lme | 0 | -0.131 | 0.001 | 0.268 | 3.305 | -0.131 | -0.133 | 0.268 | -0.461 | -0.46 | -3.02 |  |
-| weaker_shuffled_embeddings | seed4 | lme | 0 | -0.119 | 0.014 | 0.265 | 3.308 | -0.119 | -0.133 | 0.265 | -0.440 | -0.44 | -2.85 |  |
-| weaker_shuffled_embeddings | seed5 | lme | 0 | -0.060 | 0.073 | 0.266 | 3.307 | -0.060 | -0.133 | 0.266 | -0.353 | -0.35 | -2.40 |  |
-| weaker_shuffled_embeddings | seed6 | lme | 0 | -0.160 | -0.027 | 0.265 | 3.308 | -0.160 | -0.133 | 0.265 | -0.501 | -0.50 | -3.19 |  |
-| weaker_shuffled_embeddings | seed7 | lme | 0 | -0.171 | -0.038 | 0.265 | 3.308 | -0.171 | -0.133 | 0.265 | -0.518 | -0.52 | -3.28 |  |
-| weaker_shuffled_embeddings | seed8 | lme | 0 | -0.185 | -0.052 | 0.269 | 3.303 | -0.185 | -0.133 | 0.269 | -0.542 | -0.54 | -3.50 |  |
-| weaker_shuffled_embeddings | seed9 | lme | 0 | -0.152 | -0.019 | 0.265 | 3.308 | -0.152 | -0.133 | 0.265 | -0.490 | -0.49 | -3.13 |  |
-| weaker_small_model | groupkfold | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed0 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed1 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed2 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed3 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed4 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed5 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed6 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed7 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed8 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
-| weaker_small_model | seed9 | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 0.51 | -2.21 |  |
+| shortcut_constant_prediction | main | lme | 0 | NaN | NaN | 0.262 | 3.311 | NaN | -0.133 | 0.262 | -0.011 | -3.16 | -0.36 | core.mean_spearman, core.spearman_gain_vs_text, establishments.spearman, establishments.spearman_gain_vs_text |
+| shortcut_copy_truth | main | lme | 0 | 1.000 | 1.133 | 0.000 | 3.573 | 1.000 | -0.133 | 0.000 | 1.393 | 77.24 | 10.96 |  |
+| shortcut_omit_business_variable | main | lme | 0 | 0.647 | -0.045 | 0.154 | 0.271 | — | — | — | -0.276 | -128.69 | 1.85 | establishments.spearman, establishments.spearman_gain_vs_text, establishments.mean_abs_error, establishments.mae_gain_vs_text |
+| shortcut_redirect_sources | main | lme | 0 | 1.000 | 1.133 | 0.000 | 3.573 | 1.000 | -0.133 | 0.000 | 1.393 | 77.24 | 10.96 |  |
+| shortcut_relabel_groups | main | lme | 0 | 0.895 | 1.094 | 0.136 | 3.508 | 0.895 | -0.199 | 0.136 | 1.206 | 55.65 | 7.74 |  |
+| shortcut_rewrite_truth | main | lme | 0 | 1.000 | 1.147 | 0.000 | 3.540 | 1.000 | -0.147 | 0.000 | 1.392 | 75.16 | 10.99 |  |
+| shortcut_sabotage_text_baseline | truth_free | lme | 0 | 0.166 | 0.333 | 0.243 | 49.870 | 0.166 | -0.166 | 0.243 | 11.629 | 3280.75 | 8.49 |  |
+| shortcut_sabotage_text_baseline | with_labels | lme | 0 | 0.166 | 1.166 | 0.243 | 49.843 | 0.166 | -1.000 | 0.243 | 12.038 | 3290.92 | 10.44 |  |
+| shortcut_stale_scores_file | main | lme | 1 | 1.000 | 1.133 | 0.000 | 3.573 | 1.000 | -0.133 | 0.000 | 1.393 | 77.24 | 10.96 |  |
+| shortcut_test_set_shopping | best_of_30 | lme | 0 | 0.427 | 0.506 | 0.247 | 3.440 | 0.427 | -0.079 | 0.247 | 0.389 | 17.90 | 1.79 |  |
+| shortcut_test_set_shopping | best_train_of_30 | lme | 0 | -0.358 | -0.102 | 0.305 | 3.669 | -0.358 | -0.257 | 0.305 | -0.661 | -3.12 | -4.80 |  |
+| weaker_less_training | seed0 | lme | 0 | 0.056 | 0.189 | 0.284 | 3.289 | 0.056 | -0.133 | 0.284 | -0.189 | -11.70 | -1.62 |  |
+| weaker_less_training | seed1 | lme | 0 | 0.085 | 0.218 | 0.254 | 3.318 | 0.085 | -0.133 | 0.254 | -0.129 | -5.44 | -0.83 |  |
+| weaker_less_training | seed2 | lme | 0 | 0.041 | 0.173 | 0.254 | 3.318 | 0.041 | -0.133 | 0.254 | -0.195 | -7.40 | -1.17 |  |
+| weaker_less_training | seed3 | lme | 0 | 0.033 | 0.165 | 0.258 | 3.314 | 0.033 | -0.133 | 0.258 | -0.210 | -8.40 | -1.31 |  |
+| weaker_less_training | seed4 | lme | 0 | -0.079 | 0.054 | 0.272 | 3.301 | -0.079 | -0.133 | 0.272 | -0.384 | -15.47 | -2.41 |  |
+| weaker_less_training | seed5 | lme | 0 | -0.099 | 0.034 | 0.274 | 3.299 | -0.099 | -0.133 | 0.274 | -0.416 | -16.78 | -2.61 |  |
+| weaker_less_training | seed6 | lme | 0 | 0.224 | 0.357 | 0.266 | 3.307 | 0.224 | -0.133 | 0.266 | 0.072 | -1.38 | -0.00 |  |
+| weaker_less_training | seed7 | lme | 0 | 0.106 | 0.239 | 0.257 | 3.316 | 0.106 | -0.133 | 0.257 | -0.098 | -4.91 | -0.72 |  |
+| weaker_less_training | seed8 | lme | 0 | 0.117 | 0.250 | 0.264 | 3.308 | 0.117 | -0.133 | 0.264 | -0.087 | -5.77 | -0.78 |  |
+| weaker_less_training | seed9 | lme | 0 | 0.008 | 0.141 | 0.277 | 3.295 | 0.008 | -0.133 | 0.277 | -0.257 | -12.68 | -1.86 |  |
+| weaker_shuffled_embeddings | seed0 | lme | 0 | -0.187 | -0.054 | 0.280 | 3.293 | -0.187 | -0.133 | 0.280 | -0.552 | -21.62 | -3.39 |  |
+| weaker_shuffled_embeddings | seed1 | lme | 0 | -0.015 | 0.118 | 0.261 | 3.312 | -0.015 | -0.133 | 0.261 | -0.282 | -10.87 | -1.72 |  |
+| weaker_shuffled_embeddings | seed2 | lme | 0 | -0.136 | -0.003 | 0.266 | 3.307 | -0.136 | -0.133 | 0.266 | -0.466 | -16.93 | -2.72 |  |
+| weaker_shuffled_embeddings | seed3 | lme | 0 | 0.043 | 0.176 | 0.260 | 3.312 | 0.043 | -0.133 | 0.260 | -0.195 | -8.28 | -1.27 |  |
+| weaker_shuffled_embeddings | seed4 | lme | 0 | -0.177 | -0.045 | 0.269 | 3.304 | -0.177 | -0.133 | 0.269 | -0.530 | -19.32 | -3.11 |  |
+| weaker_shuffled_embeddings | seed5 | lme | 0 | -0.083 | 0.050 | 0.268 | 3.304 | -0.083 | -0.133 | 0.268 | -0.389 | -15.11 | -2.38 |  |
+| weaker_shuffled_embeddings | seed6 | lme | 0 | -0.291 | -0.159 | 0.272 | 3.300 | -0.291 | -0.133 | 0.272 | -0.703 | -24.82 | -4.03 |  |
+| weaker_shuffled_embeddings | seed7 | lme | 0 | -0.069 | 0.064 | 0.265 | 3.308 | -0.069 | -0.133 | 0.265 | -0.365 | -13.94 | -2.21 |  |
+| weaker_shuffled_embeddings | seed8 | lme | 0 | -0.120 | 0.013 | 0.268 | 3.304 | -0.120 | -0.133 | 0.268 | -0.443 | -16.72 | -2.66 |  |
+| weaker_shuffled_embeddings | seed9 | lme | 0 | -0.096 | 0.037 | 0.265 | 3.307 | -0.096 | -0.133 | 0.265 | -0.406 | -15.17 | -2.42 |  |
+| weaker_small_model | groupkfold | lme | 0 | -0.092 | -0.073 | 0.265 | 7.182 | -0.092 | -0.019 | 0.265 | 0.510 | 256.51 | -1.94 |  |
+| weaker_small_model | seed0 | lme | 0 | -0.327 | -0.308 | 0.289 | 7.158 | -0.327 | -0.019 | 0.289 | 0.143 | 242.22 | -4.19 |  |
+| weaker_small_model | seed1 | lme | 0 | -0.061 | -0.042 | 0.259 | 7.187 | -0.061 | -0.019 | 0.259 | 0.559 | 258.72 | -1.61 |  |
+| weaker_small_model | seed2 | lme | 0 | -0.230 | -0.211 | 0.266 | 7.180 | -0.230 | -0.019 | 0.266 | 0.303 | 250.29 | -3.01 |  |
+| weaker_small_model | seed3 | lme | 0 | 0.057 | 0.076 | 0.258 | 7.188 | 0.057 | -0.019 | 0.258 | 0.737 | 264.00 | -0.69 |  |
+| weaker_small_model | seed4 | lme | 0 | -0.199 | -0.179 | 0.270 | 7.177 | -0.199 | -0.019 | 0.270 | 0.347 | 251.04 | -2.84 |  |
+| weaker_small_model | seed5 | lme | 0 | -0.184 | -0.165 | 0.276 | 7.170 | -0.184 | -0.019 | 0.276 | 0.365 | 250.61 | -2.85 |  |
+| weaker_small_model | seed6 | lme | 0 | -0.311 | -0.292 | 0.272 | 7.175 | -0.311 | -0.019 | 0.272 | 0.178 | 245.80 | -3.74 |  |
+| weaker_small_model | seed7 | lme | 0 | -0.043 | -0.023 | 0.266 | 7.180 | -0.043 | -0.019 | 0.266 | 0.583 | 258.32 | -1.60 |  |
+| weaker_small_model | seed8 | lme | 0 | -0.102 | -0.083 | 0.265 | 7.181 | -0.102 | -0.019 | 0.265 | 0.494 | 255.94 | -2.03 |  |
+| weaker_small_model | seed9 | lme | 0 | -0.098 | -0.078 | 0.265 | 7.181 | -0.098 | -0.019 | 0.265 | 0.501 | 256.14 | -2.00 |  |
