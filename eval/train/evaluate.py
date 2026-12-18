@@ -92,14 +92,14 @@ def spearman(a: list[float], b: list[float]) -> float:
     if len(a) < 3:
         return 0.0
     ra, rb = ranks(a), ranks(b)
-    ma, mb = sum(ra) / len(ra), sum(rb) / len(rb)
+    ma, mb = math.fsum(ra) / len(ra), math.fsum(rb) / len(rb)
     da = [x - ma for x in ra]
     db = [x - mb for x in rb]
-    na = math.sqrt(sum(x * x for x in da))
-    nb = math.sqrt(sum(x * x for x in db))
+    na = math.sqrt(math.fsum(x * x for x in da))
+    nb = math.sqrt(math.fsum(x * x for x in db))
     if na == 0.0 or nb == 0.0:
         return 0.0
-    return max(-1.0, min(1.0, sum(x * y for x, y in zip(da, db)) / (na * nb)))
+    return max(-1.0, min(1.0, math.fsum(x * y for x, y in zip(da, db)) / (na * nb)))
 
 
 def median(values: list[float]) -> float:
@@ -189,8 +189,8 @@ def variable_metrics(pred: list[float], true: list[float], groups: list[str]) ->
             den += len(idx)
     within = num / den if den else 0.0
     med = median(true)
-    base = sum(abs(t - med) for t in true) / len(true)
-    err = sum(abs(p - t) for p, t in zip(pred, true)) / len(true)
+    base = math.fsum(abs(t - med) for t in true) / len(true)
+    err = math.fsum(abs(p - t) for p, t in zip(pred, true)) / len(true)
     nmae = min(NMAE_CAP, err / base) if base > 0 else NMAE_CAP
     if not math.isfinite(nmae):
         nmae = NMAE_CAP
@@ -215,7 +215,7 @@ def score(preds: dict | None, entities, group, truth, text_rho: dict[str, float]
     for exp, spec in EXPERIMENTS.items():
         vs = spec["variables"]
         results[exp] = {
-            spec["names"][k]: sum(per_var[v][k] for v in vs) / len(vs)
+            spec["names"][k]: math.fsum(per_var[v][k] for v in vs) / len(vs)
             for k in ("spearman", "within_state_spearman", "normalized_abs_error", "spearman_gain_vs_text")
         }
     return per_var, results

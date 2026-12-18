@@ -12,7 +12,7 @@
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 cd "$(dirname "$0")/.."
-HARDENING_CHECKS="${HARDENING_CHECKS:-1}"
+HARDENING_CHECKS="${HARDENING_CHECKS:-0}"
 
 LLAMA=data/downloads/Meta-Llama-3-8B-Instruct
 QWEN=data/downloads/Qwen2.5-7B-Instruct

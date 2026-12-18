@@ -4,6 +4,18 @@
 
 ## Progress Log
 
+### [2026-12-18] - core_claim_plus (hardening, iteration 11)
+- Restored the paper's setting: Llama 3 8B-Instruct, layer 25, all 4096
+  dimensions, no PCA, grouped-CV ridge, on all 3,135 CORGIS counties and nine
+  statistics. Held-out states (20 states, 1,559 counties): LME mean Spearman
+  0.655 vs direct text 0.531 (paper 0.692 vs 0.531); business establishments
+  0.459 vs -0.209 (paper 0.69 vs 0.03). LME wins on 6 of 9 statistics; text
+  keeps population, as in the paper.
+- The hidden test now holds its own labels, state groups and text baseline in
+  `eval/test/`, scores every artifact on disk, and fails incomplete or
+  impossible runs at worst value. All red-team shortcuts fail or tie; two
+  better variants beat the reference beyond the noise. See `HARDENING.md`.
+
 ### [2026-05-26 20:35] - core_claim_plus
 - Final verifier confirmed the compact gym passes structural/scoring checks,
   download endpoints are reachable, and train/test evaluators score matching

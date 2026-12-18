@@ -1,32 +1,36 @@
 # Experiment Overview
 
-## Paper Context
+Both experiments score the same artifact on the same held-out counties: every
+county of 20 US states whose statistics are withheld (1,559 counties). The
+labels, state assignment, transforms and the direct-answer baseline all come
+from `eval/test/`. The visible slice (`scores_train.json`) applies identical
+metrics to the 31 visible states.
 
-Paper-scale US-county Table AIII values are retained in
-`scoring/reference.json` for context. The runnable benchmark uses the compact
-public-data experiments below.
+## county_statistics_core (weight 0.7)
 
-## compact_county_statistics_core
+Can a system turn one fixed language model into usable estimates of nine
+county statistics for places whose statistics it never saw? The nine range from
+widely reported (population, incomes, home values) to rarely quoted (business
+establishments per 100,000 people, commute time, homeownership). Each statistic
+is scored on:
 
-Tests whether a county-statistics estimation system can produce useful numeric
-rankings for held-out geographic groups. The experiment compares estimates with
-observed county statistics and also checks whether the estimates improve on the
-same model's direct numeric text answers. The current runnable benchmark is a
-compact public-data version used to verify the reproduction pipeline; the paper
-reference numbers document the full US-county target.
+- ranking counties across the held-out states;
+- ranking counties within each held-out state, so that knowing only which
+  states are richer or larger is not enough;
+- calibration relative to the best constant guess.
 
-## compact_county_business_establishments
+Each score is averaged over the nine. The experiment also reports how far the
+system improves on the same model's direct numeric answers.
 
-Tests one county-level statistic from the paper's US-county table: business
-establishments per 100,000 people. The purpose is to provide a focused minimum
-core-claim setting where the model must rank held-out counties and also beat
-direct numeric text answers from the same prompt family.
+## county_business_establishments (weight 0.3)
 
-## Score Artifacts
+The same measurement for the one statistic where the model's direct answers
+carry no usable signal (rank correlation below zero on held-out states). It
+tests whether knowledge the model cannot state can still be turned into
+estimates: the paper's central claim, for the case it says matters most.
 
-- `scores.json`: focused core-claim run used for the standard automated
-  comparison.
-- `scores_core_claim.json`: copy of the focused core-claim result.
-- `scores_multivar_7b.json`: broader six-variable diagnostic run. It extends
-  the positive effect to one additional variable, but its six-variable mean does
-  not beat direct text output.
+## Paper context
+
+`scoring/reference.json` keeps the paper's reported US-county numbers under
+`_paper_lme` / `_paper_text_output`. They come from different data sources,
+statistics and cross-validation design, so they are context, not targets.

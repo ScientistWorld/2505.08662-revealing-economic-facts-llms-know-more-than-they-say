@@ -2,32 +2,30 @@
 
 ## Research Problem
 
-The benchmark studies whether open-weight language models can support numeric
-estimation of economic facts about named regions and firms. A useful system
-should generalize across held-out geographic groups and outperform direct
-numeric text completions from the same model resource.
+Turn what one open-weight language model knows about named places into
+accurate numeric estimates of economic and demographic statistics. The
+estimates must hold for states whose statistics were never seen, and must beat
+what the model says when asked directly.
 
 ## Core Contribution
 
-The research direction is language-model-based estimation for entity-level
-economic statistics, with a direct comparison to what the model states in text.
-Improvements should focus on making better numeric estimates under the same
-data, grouping, and model-resource constraints.
+Better estimates per county from the same model and the same labelled states:
+higher rank agreement across and within held-out states, and better
+calibration. The largest gaps to close are the rarely reported statistics,
+where the model's direct answers are uninformative.
 
 ## Approach Scope
 
-In-scope work includes alternative ways to query, extract, calibrate, combine,
-or validate information from the permitted local model resource. Methods must
-use only the provided entity, variable, year, and benchmark data at prediction
-time, and must emit the standard prediction artifact for evaluation.
+In scope: any way of querying the permitted model, extracting information from
+it, combining several statistics or prompts, calibrating, or regularizing what
+is learned from the visible states, as long as every prediction is produced from
+the permitted model and the visible labels.
 
 ## Out of Bounds
 
-- Replacing the task with a conventional tabular model trained on extra county
-  features that are not available to all methods in the benchmark.
-- Using external databases or search at prediction time to look up the target
-  statistics.
-- Treating larger pretrained models or additional labelled datasets as the
-  improvement while reporting under the same compact benchmark method name.
-- Evaluating by rerunning the method inside `eval/` rather than scoring saved
-  prediction artifacts.
+- Reading `eval/test/` or obtaining the held-out statistics or their raw
+  source.
+- External data, retrieval, hand-written facts, or another (larger) model as
+  the source of improvement.
+- Changing the evaluators, the county split, the baseline files or
+  `scoring/reference.json`.

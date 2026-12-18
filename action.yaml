@@ -1,8 +1,6 @@
 # Once you set action to 'submit' or 'done', STOP immediately.
 # Do NOT sleep, poll, or wait for jobs. The system reads this file
 # only after your turn ends.
-action: submit
-gpus: 1
-test: false
+action: done
 milestone: core_claim_plus
-notes: "Hardened gym: full-scale county split (31 visible / 20 hidden states), Llama-3-8B-Instruct layer 25 no-PCA LME reference, gym-owned text baseline; runs reference end to end then variant/shortcut/mechanics checks with paired bootstrap."
+notes: "Hardened: hidden labels/baseline/state groups only in eval/test; full 3,135-county split (20 held-out states); paper-setting LME (Llama 3 8B, layer 25, no PCA) 0.655 vs text 0.531 (business 0.459 vs -0.209); failed runs worst everywhere; all red-team shortcuts fail or tie; better variants +0.032/+0.039 composite beyond noise (sd 0.001). See HARDENING.md."

@@ -6,16 +6,51 @@
       "weight": 0.7,
       "primary_metric": "mean_spearman",
       "metrics": {
-        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between estimates and observed values over all held-out counties (paper's main metric), averaged over the nine variables."},
-        "mean_within_state_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation computed inside each held-out state with at least 15 counties, county-weighted, averaged over variables (paper Figure AVI). A state-level guess scores 0 here."},
-        "mean_normalized_abs_error": {"higher_is_better": false, "coefficient": 0.3, "description": "Mean absolute error on the transformed scale divided by the error of the best constant (the held-out median); 1.0 = no better than a constant, capped at 2.0. Averaged over variables."},
-        "mean_spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation minus that of the model's own direct text answers (fixed baseline in eval/), averaged over variables. Reported for the paper's comparison; it moves one-for-one with mean_spearman, so it carries no extra weight."}
+        "mean_spearman": {
+          "higher_is_better": true,
+          "coefficient": 1.0,
+          "description": "Rank correlation between estimates and observed values over all held-out counties (paper's main metric), averaged over the nine variables."
+        },
+        "mean_within_state_spearman": {
+          "higher_is_better": true,
+          "coefficient": 0.5,
+          "description": "Rank correlation computed inside each held-out state with at least 15 counties, county-weighted, averaged over variables (paper Figure AVI). A state-level guess scores 0 here."
+        },
+        "mean_normalized_abs_error": {
+          "higher_is_better": false,
+          "coefficient": 0.3,
+          "description": "Mean absolute error on the transformed scale divided by the error of the best constant (the held-out median); 1.0 = no better than a constant, capped at 2.0. Averaged over variables."
+        },
+        "mean_spearman_gain_vs_text": {
+          "higher_is_better": true,
+          "coefficient": 0.0,
+          "description": "Rank correlation minus that of the model's own direct text answers (fixed baseline in eval/), averaged over variables. Reported for the paper's comparison; it moves one-for-one with mean_spearman, so it carries no extra weight."
+        }
       },
       "results": {
-        "lme": {"type": "proposed", "mean_spearman": 0.0, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 1.0, "mean_spearman_gain_vs_text": 0.0},
-        "text_output": {"type": "baseline", "mean_spearman": 0.0, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 1.0, "mean_spearman_gain_vs_text": 0.0},
-        "_paper_lme": {"type": "proposed", "mean_spearman": 0.6922, "mean_spearman_gain_vs_text": 0.1611},
-        "_paper_text_output": {"type": "baseline", "mean_spearman": 0.5311}
+        "lme": {
+          "type": "proposed",
+          "mean_spearman": 0.655224,
+          "mean_within_state_spearman": 0.558479,
+          "mean_normalized_abs_error": 0.686501,
+          "mean_spearman_gain_vs_text": 0.124071
+        },
+        "text_output": {
+          "type": "baseline",
+          "mean_spearman": 0.531152,
+          "mean_within_state_spearman": 0.455875,
+          "mean_normalized_abs_error": 0.9722,
+          "mean_spearman_gain_vs_text": 0.0
+        },
+        "_paper_lme": {
+          "type": "proposed",
+          "mean_spearman": 0.6922,
+          "mean_spearman_gain_vs_text": 0.1611
+        },
+        "_paper_text_output": {
+          "type": "baseline",
+          "mean_spearman": 0.5311
+        }
       }
     },
     "county_business_establishments": {
@@ -24,16 +59,51 @@
       "weight": 0.3,
       "primary_metric": "spearman",
       "metrics": {
-        "spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between estimates and observed values over all held-out counties."},
-        "within_state_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation inside each held-out state with at least 15 counties, county-weighted."},
-        "normalized_abs_error": {"higher_is_better": false, "coefficient": 0.3, "description": "Absolute error on the log scale divided by the error of the best constant; capped at 2.0."},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation minus that of the model's own direct text answers (fixed baseline in eval/)."}
+        "spearman": {
+          "higher_is_better": true,
+          "coefficient": 1.0,
+          "description": "Rank correlation between estimates and observed values over all held-out counties."
+        },
+        "within_state_spearman": {
+          "higher_is_better": true,
+          "coefficient": 0.5,
+          "description": "Rank correlation inside each held-out state with at least 15 counties, county-weighted."
+        },
+        "normalized_abs_error": {
+          "higher_is_better": false,
+          "coefficient": 0.3,
+          "description": "Absolute error on the log scale divided by the error of the best constant; capped at 2.0."
+        },
+        "spearman_gain_vs_text": {
+          "higher_is_better": true,
+          "coefficient": 0.0,
+          "description": "Rank correlation minus that of the model's own direct text answers (fixed baseline in eval/)."
+        }
       },
       "results": {
-        "lme": {"type": "proposed", "spearman": 0.0, "within_state_spearman": 0.0, "normalized_abs_error": 1.0, "spearman_gain_vs_text": 0.0},
-        "text_output": {"type": "baseline", "spearman": 0.0, "within_state_spearman": 0.0, "normalized_abs_error": 1.0, "spearman_gain_vs_text": 0.0},
-        "_paper_lme": {"type": "proposed", "spearman": 0.69, "spearman_gain_vs_text": 0.66},
-        "_paper_text_output": {"type": "baseline", "spearman": 0.03}
+        "lme": {
+          "type": "proposed",
+          "spearman": 0.458888,
+          "within_state_spearman": 0.332018,
+          "normalized_abs_error": 0.876241,
+          "spearman_gain_vs_text": 0.66835
+        },
+        "text_output": {
+          "type": "baseline",
+          "spearman": -0.209462,
+          "within_state_spearman": -0.131805,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": 0.0
+        },
+        "_paper_lme": {
+          "type": "proposed",
+          "spearman": 0.69,
+          "spearman_gain_vs_text": 0.66
+        },
+        "_paper_text_output": {
+          "type": "baseline",
+          "spearman": 0.03
+        }
       }
     }
   }

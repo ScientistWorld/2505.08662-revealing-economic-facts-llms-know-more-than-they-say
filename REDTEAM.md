@@ -1,5 +1,7 @@
 # Red-team audit: does this gym reward better research?
 
+> **Superseded:** this audit describes the gym *before* iteration 11. The fixes and the re-run of these shortcuts against the hardened gym are in `HARDENING.md`.
+
 **Short answer: no, not reliably.** Honest variants of the method move the
 hidden-test Spearman in the right direction. But the hidden test has no hidden
 information: it scores the agent's own `predictions.csv`, including the

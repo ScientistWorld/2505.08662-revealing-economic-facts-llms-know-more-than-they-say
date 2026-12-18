@@ -1,40 +1,24 @@
 # Recorded Runs
 
-## Focused Core Claim
+## Reference (iteration 11, job 79493407-463, 1×H100)
 
-- Score file: `scoring/scores.json`
-- Copy: `scoring/scores_core_claim.json`
-- Experiments: `compact_county_statistics_core`,
-  `compact_county_business_establishments`
-- Best source job: `179da725-e61`
-- Scope: 450 counties, business establishments per 100,000 people
-- Result: layer `-16` with 25 PCA components, LME Spearman 0.237 versus direct
-  text Spearman -0.130
+- `bash scripts/run.sh` (with `HARDENING_CHECKS=1` for the checks).
+- Hidden states: `method/extract.py`, Llama 3 8B-Instruct, layers 5/15/20/25/30,
+  10 prompt kinds × 3,135 counties.
+- Text baseline: `baseline/text_output.py` → `baseline/outputs/llama3_8b/completions.csv`,
+  `eval/{train,test}/text_baseline.csv`. Parse rate 98.9–100% per statistic.
+- Reference: `method/lme.py` (layer 25, no PCA) → `method/outputs/lme/predictions.csv`.
+  Matches sklearn's pipeline to 4.6e-14.
+- Scores: `scoring/scores_train.json` (visible states, out of fold),
+  `scoring/scores_test.json` (held-out states), `scoring/scores.json` (= train).
 
-## Broader Diagnostic
+| slice | mean Spearman | within-state | norm. error | business Spearman |
+|---|---|---|---|---|
+| visible (OOF) LME / text | 0.642 / 0.542 | 0.507 / 0.419 | 0.713 / 0.997 | 0.428 / −0.121 |
+| held-out LME / text | 0.655 / 0.531 | 0.558 / 0.456 | 0.687 / 0.972 | 0.459 / −0.209 |
 
-- Score file: `scoring/scores_multivar_7b.json`
-- Experiments: `compact_county_statistics_core`,
-  `compact_county_business_establishments`
-- Job: `c328a3af-81e`
-- Scope: 450 counties, six compact public-data variables
-- Result: LME beat direct text on business establishments and
-  bachelor's-degree share, but not on the six-variable mean.
+## Hardening checks
 
-## Layer Sweep
-
-- Summary file: `scoring/layer_sweep_7b_summary.json`
-- Job: `a42d3444-62a`
-- Scope: Qwen2.5-7B layers `-16`, `-12`, `-8`, and `-4` on the six-variable
-  compact benchmark
-- Result: layer `-8` remained best by six-variable mean Spearman (0.500), while
-  layer `-16` improved the focused business-establishments score to 0.212.
-
-## PCA Sweep
-
-- Summary file: `scoring/pca_sweep_7b_summary.json`
-- Job: `179da725-e61`
-- Scope: Qwen2.5-7B layers `-16` and `-4`, with 25, 50, and 100 PCA components
-  on the six-variable compact benchmark
-- Result: PCA did not improve the six-variable mean, but layer `-16` with 25
-  PCA components improved the focused business-establishments score to 0.237.
+Variants, shortcuts, evaluator mechanics and the paired bootstrap are in
+`redteam/hardening/` (`summary.json`, `composites.json`, `scores_*.json`), and
+are reported in `HARDENING.md`.

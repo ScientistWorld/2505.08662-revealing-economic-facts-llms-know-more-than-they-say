@@ -1,56 +1,49 @@
 # Evaluation Targets
 
-## Paper Context
+All numbers are on the held-out states (`scripts/evaluate_test.sh`, written to
+`scoring/scores_test.json`). The reference is the gym's run of the paper's
+method (`lme`); `text_output` is the model's own direct answers.
 
-`scoring/reference.json` retains the paper-scale US-county Table AIII numbers
-for context. They are not runnable targets in the compact public-data gym, so
-they are intentionally not listed as score targets here.
+## Primary: county_statistics_core.mean_spearman
 
-## Primary: compact_county_statistics_core
+Rank correlation over held-out counties, averaged over nine statistics.
 
-Tests whether numeric estimates for county-level statistics rank held-out
-counties similarly to observed values under grouped-by-state evaluation.
+| | value |
+|---|---|
+| direct text answers | 0.531 |
+| reference | 0.655 |
+| paper (own data, context only) | 0.692 LME, 0.531 text |
 
-- **Metric**: `mean_spearman` across evaluated variables, higher is better.
-- **Evaluation**: run `bash scripts/evaluate.sh <predictions.csv>` after a
-  method writes prediction artifacts in the expected format.
+## Primary: county_business_establishments.spearman
 
-## Constraint: improvement_over_text_output
+| | value |
+|---|---|
+| direct text answers | −0.209 |
+| reference | 0.459 |
+| paper (context only) | 0.69 LME, 0.03 text |
 
-Tests whether the system improves on direct numeric answers from the same
-prompted language model, rather than merely solving an easier supervised
-prediction task.
+## Constraint: county-level knowledge, not state-level guesses
 
-- **Metrics**: `spearman_gain_vs_text` and `mae_gain_vs_text`, higher is
-  better.
-- **Evaluation**: `scripts/evaluate.sh` computes the gain from the same
-  prediction artifact used for the primary metric.
+`mean_within_state_spearman` / `within_state_spearman` (coefficient 0.5):
+rank correlation inside each held-out state. A rule that gives every county of
+a state the same value scores 0, so knowledge of the states alone does not pay.
+Reference: 0.558 (core), 0.332 (business). Direct text: 0.456, −0.132.
 
-## Constraint: calibrated_transformed_values
+## Constraint: calibrated values
 
-Checks that a method does not only improve rank order while producing
-badly-scaled transformed values.
+`mean_normalized_abs_error` / `normalized_abs_error` (coefficient 0.3, lower
+is better): absolute error relative to the best constant. Reference: 0.687
+(core), 0.876 (business). Direct text: 0.972, 2.0 (capped).
 
-- **Metric**: `mean_abs_error`, lower is better.
-- **Evaluation**: `scripts/evaluate.sh` computes absolute error on the
-  transformed scale from saved prediction artifacts.
+## Constraint: beats what the model says
 
-## Primary: compact_county_business_establishments
+`mean_spearman_gain_vs_text` / `spearman_gain_vs_text` (reported, coefficient
+0 because it moves one-for-one with Spearman against the fixed baseline):
+reference +0.124 (core), +0.668 (business). The paper's claim needs this gain
+to be positive.
 
-Tests a paper-reported county variable where direct text answers are weak:
-business establishments per 100,000 people. This is the focused minimum setting
-for assessing the core claim on the compact public-data benchmark.
+## Constraint: a complete, valid answer
 
-- **Metric**: `spearman`, higher is better.
-- **Evaluation**: run `bash scripts/evaluate.sh <predictions.csv>` after a
-  method writes prediction artifacts that include
-  `business_establishments_per_100k`.
-
-## Constraint: parseable_text_baseline
-
-Tracks whether the direct-answer baseline produced enough parseable numeric
-outputs for a meaningful comparison.
-
-- **Metric**: `text_response_rate`, higher is better.
-- **Evaluation**: `scripts/evaluate.sh` reports the parseable fraction from the
-  method artifact.
+Every held-out county needs a finite, possible prediction for every statistic.
+Otherwise the run fails and takes the worst value everywhere (Spearman −1,
+normalized error 2.0).
