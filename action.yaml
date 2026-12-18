@@ -1,3 +1,8 @@
-action: done
+# Once you set action to 'submit' or 'done', STOP immediately.
+# Do NOT sleep, poll, or wait for jobs. The system reads this file
+# only after your turn ends.
+action: pending
+gpus: 0
+test: false
 milestone: core_claim_plus
-notes: "Red-team audit: honest variants move hidden-test Spearman correctly (more data + paper probe 0.234 vs ref seeds 0.138±0.035; weaker variants lower), but the hidden test scores agent-written truth/group/text columns, so copy/rewrite truth, redirect, group relabel, abstain, text-baseline sabotage and a no-LLM tabular ridge (0.62) all beat the reference; failed (all-NaN) runs tie; see REDTEAM.md"
+notes: ""
