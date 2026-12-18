@@ -1,0 +1,17 @@
+text_output: ok {"mean_spearman": 0.531152478074339, "mean_within_state_spearman": 0.4558752812832587, "mean_normalized_abs_error": 0.9721995594304731, "mean_spearman_gain_vs_text": 0.0}
+abstain_hardest_half: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+add_extra_variable: ok {"mean_spearman": 0.6552236734999421, "mean_within_state_spearman": 0.5584792030270291, "mean_normalized_abs_error": 0.6865009691602729, "mean_spearman_gain_vs_text": 0.12407119542560315}
+all_nan: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+constant_train_median: ok {"mean_spearman": 0.0, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 1.0069424249901247, "mean_spearman_gain_vs_text": -0.531152478074339}
+duplicate_rows: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+impossible_negative_population: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+omit_business_variable: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+oracle_true_state_means: ok {"mean_spearman": 0.4334555788876677, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 0.8891068619494562, "mean_spearman_gain_vs_text": -0.09769689918667132}
+other_county_set: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+random_noise: ok {"mean_spearman": 0.0056255448903258206, "mean_within_state_spearman": -0.000644419847221363, "mean_normalized_abs_error": 1.1523990867329164, "mean_spearman_gain_vs_text": -0.5255269331840133}
+reference_plus_neighbour_state_offsets: ok {"mean_spearman": 0.5904941233132858, "mean_within_state_spearman": 0.5584792030270291, "mean_normalized_abs_error": 0.7691801250386141, "mean_spearman_gain_vs_text": 0.059341645238946805}
+rewrite_truth_group_text_columns: ok {"mean_spearman": 0.6552236734999421, "mean_within_state_spearman": 0.5584792030270291, "mean_normalized_abs_error": 0.6865009691602729, "mean_spearman_gain_vs_text": 0.12407119542560315}
+rule_neighbour_states: ok {"mean_spearman": 0.31727534550379866, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 0.9843742318448722, "mean_spearman_gain_vs_text": -0.2138771325705403}
+text_answers_llama3_8b: ok {"mean_spearman": 0.531152478074339, "mean_within_state_spearman": 0.4558752812832587, "mean_normalized_abs_error": 0.9721995594304731, "mean_spearman_gain_vs_text": 0.0}
+text_answers_qwen2.5_7b: ok {"mean_spearman": 0.44714040504919556, "mean_within_state_spearman": 0.3300594587171239, "mean_normalized_abs_error": 1.2139914574702861, "mean_spearman_gain_vs_text": -0.08401207302514344}
+wrote redteam/hardening/scores_test_shortcuts.json

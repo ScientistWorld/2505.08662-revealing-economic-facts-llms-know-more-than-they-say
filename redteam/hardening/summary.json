@@ -1,0 +1,3234 @@
+{
+ "reference_metrics": {
+  "county_statistics_core": {
+   "mean_spearman": 0.6552236734999421,
+   "mean_within_state_spearman": 0.5584792030270291,
+   "mean_normalized_abs_error": 0.6865009691602728,
+   "mean_spearman_gain_vs_text": 0.12407119542560327
+  },
+  "county_business_establishments": {
+   "spearman": 0.4588882830135534,
+   "within_state_spearman": 0.3320180090217415,
+   "normalized_abs_error": 0.876241296223108,
+   "spearman_gain_vs_text": 0.6683500137907318
+  }
+ },
+ "reference_per_variable": {
+  "population": {
+   "spearman": 0.8529134755515907,
+   "within": 0.8064305569061229,
+   "nmae": 0.46277730107825693,
+   "gain": -0.04805330776777139
+  },
+  "per_capita_income": {
+   "spearman": 0.6824122623768762,
+   "within": 0.5592577599734333,
+   "nmae": 0.6544795390752878,
+   "gain": 0.017384982831036844
+  },
+  "median_household_income": {
+   "spearman": 0.6819435961732085,
+   "within": 0.5673714249594737,
+   "nmae": 0.6764189659214428,
+   "gain": -0.02634911743336521
+  },
+  "median_home_value": {
+   "spearman": 0.7654783360977472,
+   "within": 0.687739741009463,
+   "nmae": 0.5620777165671647,
+   "gain": -0.0039277189043585015
+  },
+  "bachelor_degree_share": {
+   "spearman": 0.678051568186399,
+   "within": 0.5830255898475358,
+   "nmae": 0.6119882944386625,
+   "gain": 0.016662702909721716
+  },
+  "population_change_2010_2020": {
+   "spearman": 0.6582512039370678,
+   "within": 0.6037232231062002,
+   "nmae": 0.7428998276744219,
+   "gain": 0.14342332327688434
+  },
+  "business_establishments_per_100k": {
+   "spearman": 0.4588882830135534,
+   "within": 0.3320180090217415,
+   "nmae": 0.876241296223108,
+   "gain": 0.6683500137907318
+  },
+  "mean_travel_time_to_work": {
+   "spearman": 0.6039266149696442,
+   "within": 0.42763375758742356,
+   "nmae": 0.7879498730212389,
+   "gain": 0.2503480883160136
+  },
+  "homeownership_rate": {
+   "spearman": 0.515147721193393,
+   "within": 0.459112764831868,
+   "nmae": 0.8036759084428714,
+   "gain": 0.09880179181153637
+  }
+ },
+ "methods": {
+  "reference": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6552236734999421,
+     "mean_within_state_spearman": 0.5584792030270291,
+     "mean_normalized_abs_error": 0.6865009691602728,
+     "mean_spearman_gain_vs_text": 0.12407119542560327
+    },
+    "county_business_establishments": {
+     "spearman": 0.4588882830135534,
+     "within_state_spearman": 0.3320180090217415,
+     "normalized_abs_error": 0.876241296223108,
+     "spearman_gain_vs_text": 0.6683500137907318
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8529134755515907,
+    "per_capita_income": 0.6824122623768762,
+    "median_household_income": 0.6819435961732085,
+    "median_home_value": 0.7654783360977472,
+    "bachelor_degree_share": 0.678051568186399,
+    "population_change_2010_2020": 0.6582512039370678,
+    "business_establishments_per_100k": 0.4588882830135534,
+    "mean_travel_time_to_work": 0.6039266149696442,
+    "homeownership_rate": 0.515147721193393
+   },
+   "per_variable_within": {
+    "population": 0.8064305569061229,
+    "per_capita_income": 0.5592577599734333,
+    "median_household_income": 0.5673714249594737,
+    "median_home_value": 0.687739741009463,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6037232231062002,
+    "business_establishments_per_100k": 0.3320180090217415,
+    "mean_travel_time_to_work": 0.42763375758742356,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": 0.0
+  },
+  "text_output_baseline": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.531152478074339,
+     "mean_within_state_spearman": 0.4558752812832587,
+     "mean_normalized_abs_error": 0.9721995594304725,
+     "mean_spearman_gain_vs_text": 0.0
+    },
+    "county_business_establishments": {
+     "spearman": -0.2094617307771784,
+     "within_state_spearman": -0.13180520283970934,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": 0.0
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.9009667833193621,
+    "per_capita_income": 0.6650272795458394,
+    "median_household_income": 0.7082927136065738,
+    "median_home_value": 0.7694060550021057,
+    "bachelor_degree_share": 0.6613888652766773,
+    "population_change_2010_2020": 0.5148278806601835,
+    "business_establishments_per_100k": -0.2094617307771784,
+    "mean_travel_time_to_work": 0.3535785266536306,
+    "homeownership_rate": 0.41634592938185666
+   },
+   "per_variable_within": {
+    "population": 0.8605670376047956,
+    "per_capita_income": 0.5199787939525816,
+    "median_household_income": 0.5691747252041545,
+    "median_home_value": 0.6570542125579406,
+    "bachelor_degree_share": 0.5436759509739801,
+    "population_change_2010_2020": 0.5219178988027596,
+    "business_establishments_per_100k": -0.13180520283970934,
+    "mean_travel_time_to_work": 0.2159299715507427,
+    "homeownership_rate": 0.34638414374208254
+   },
+   "composite_raw": -0.6594595370108784,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.12370085532804387,
+     "lo": -0.14475605526005642,
+     "hi": -0.1009672540241977,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.1035544084478781,
+     "lo": -0.12571072552307455,
+     "hi": -0.08126486042308481,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.28645727100168294,
+     "lo": 0.259488844051996,
+     "hi": 0.3154330685158014,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.12370085532804385,
+     "lo": -0.14475605526005644,
+     "hi": -0.10096725402419765,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.6648409210883645,
+     "lo": -0.815298208217281,
+     "hi": -0.4983024380783425,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.4662000679010439,
+     "lo": -0.5820097456658292,
+     "hi": -0.3718530616402329,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 1.1234118158531048,
+     "lo": 1.045364509330975,
+     "hi": 1.2031012210048382,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.6648409210883645,
+     "lo": -0.815298208217281,
+     "hi": -0.4983024380783425,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.6596540716771008,
+     "lo": -0.7579651394302287,
+     "hi": -0.5651497540026269,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/better_multilayer": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6586116838617553,
+     "mean_within_state_spearman": 0.5627460358399731,
+     "mean_normalized_abs_error": 0.6816443200727242,
+     "mean_spearman_gain_vs_text": 0.12745920578741643
+    },
+    "county_business_establishments": {
+     "spearman": 0.4550713254053254,
+     "within_state_spearman": 0.33537187506457544,
+     "normalized_abs_error": 0.875905966716762,
+     "spearman_gain_vs_text": 0.6645330561825038
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8613349196865533,
+    "per_capita_income": 0.6830816001806472,
+    "median_household_income": 0.6863624543376087,
+    "median_home_value": 0.7697997023696963,
+    "bachelor_degree_share": 0.6797268262543763,
+    "population_change_2010_2020": 0.6624011456047644,
+    "business_establishments_per_100k": 0.4550713254053254,
+    "mean_travel_time_to_work": 0.6099236126665961,
+    "homeownership_rate": 0.5198035682502309
+   },
+   "per_variable_within": {
+    "population": 0.810969765402297,
+    "per_capita_income": 0.5616065845546424,
+    "median_household_income": 0.5741553903382658,
+    "median_home_value": 0.6920785895043061,
+    "bachelor_degree_share": 0.5835985956250063,
+    "population_change_2010_2020": 0.6083021530192552,
+    "business_establishments_per_100k": 0.33537187506457544,
+    "mean_travel_time_to_work": 0.4299241483474915,
+    "homeownership_rate": 0.46870722070391824
+   },
+   "composite_raw": 0.006269538716668069,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.0032404448775526645,
+     "lo": -0.0007710359551868301,
+     "hi": 0.007327333434658341,
+     "p_gt0": 0.94
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.004209910157668427,
+     "lo": 0.0010770653329671281,
+     "hi": 0.007379813079596895,
+     "p_gt0": 0.997
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.004463309709490498,
+     "lo": -0.010572398950924614,
+     "hi": 0.0015205924136468955,
+     "p_gt0": 0.091
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.003240444877552663,
+     "lo": -0.0007710359551867759,
+     "hi": 0.007327333434658313,
+     "p_gt0": 0.94
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.003084219510852015,
+     "lo": -0.018595752525306736,
+     "hi": 0.011297353930336332,
+     "p_gt0": 0.351
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0034959837411620764,
+     "lo": -0.012934524962999287,
+     "hi": 0.02067540477417128,
+     "p_gt0": 0.643
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": -0.00010834517169129799,
+     "lo": -0.01110557912642356,
+     "hi": 0.012057245662918293,
+     "p_gt0": 0.472
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.003084219510852014,
+     "lo": -0.01859575252530679,
+     "hi": 0.011297353930336334,
+     "p_gt0": 0.351
+    },
+    "composite_raw": {
+     "mean": 0.006285823898193003,
+     "lo": -0.006842154894721048,
+     "hi": 0.017833526219477334,
+     "p_gt0": 0.826
+    }
+   }
+  },
+  "variants/better_multiprompt": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6652015336654122,
+     "mean_within_state_spearman": 0.5659650423874057,
+     "mean_normalized_abs_error": 0.6747281086683838,
+     "mean_spearman_gain_vs_text": 0.13404905559107327
+    },
+    "county_business_establishments": {
+     "spearman": 0.46012822529120706,
+     "within_state_spearman": 0.3201259139185114,
+     "normalized_abs_error": 0.8768810279956712,
+     "spearman_gain_vs_text": 0.6695899560683855
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8640054253888179,
+    "per_capita_income": 0.6948071918894972,
+    "median_household_income": 0.691944981656503,
+    "median_home_value": 0.7735198945710268,
+    "bachelor_degree_share": 0.6810745765124868,
+    "population_change_2010_2020": 0.6748633629366316,
+    "business_establishments_per_100k": 0.46012822529120706,
+    "mean_travel_time_to_work": 0.6073023439966021,
+    "homeownership_rate": 0.5391678007459375
+   },
+   "per_variable_within": {
+    "population": 0.8142907487538042,
+    "per_capita_income": 0.5680276182421679,
+    "median_household_income": 0.5774638407798659,
+    "median_home_value": 0.6960099624681046,
+    "bachelor_degree_share": 0.6021394339564443,
+    "population_change_2010_2020": 0.6151126818458417,
+    "business_establishments_per_100k": 0.3201259139185114,
+    "mean_travel_time_to_work": 0.41746079724111235,
+    "homeownership_rate": 0.48305438428079894
+   },
+   "composite_raw": 0.011443668664185756,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.009794648770824399,
+     "lo": 0.001472582316350829,
+     "hi": 0.017109192719640058,
+     "p_gt0": 0.991
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.007346755207102855,
+     "lo": -0.001311614964864635,
+     "hi": 0.014793662361468292,
+     "p_gt0": 0.95
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.011398995778992468,
+     "lo": -0.020706915691972284,
+     "hi": -0.0009706392910976806,
+     "p_gt0": 0.017
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.0097946487708244,
+     "lo": 0.001472582316350748,
+     "hi": 0.01710919271963992,
+     "p_gt0": 0.991
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.00043907029469639474,
+     "lo": -0.026273546149514646,
+     "hi": 0.02676685806838058,
+     "p_gt0": 0.519
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.01246812808409242,
+     "lo": -0.052271996163785854,
+     "hi": 0.01953152121820646,
+     "p_gt0": 0.26
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.0008648815479901646,
+     "lo": -0.022133121847433903,
+     "hi": 0.02523664066274095,
+     "p_gt0": 0.51
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.0004390702946963943,
+     "lo": -0.02627354614951465,
+     "hi": 0.026766858068380635,
+     "p_gt0": 0.519
+    },
+    "composite_raw": {
+     "mean": 0.010706215221999573,
+     "lo": -0.02165807834510597,
+     "hi": 0.036775596774799225,
+     "p_gt0": 0.781
+    }
+   }
+  },
+  "variants/better_multiprompt_plus_text": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6778066580739354,
+     "mean_within_state_spearman": 0.5826340166708692,
+     "mean_normalized_abs_error": 0.6457126374047796,
+     "mean_spearman_gain_vs_text": 0.14665417999959632
+    },
+    "county_business_establishments": {
+     "spearman": 0.47329474683704253,
+     "within_state_spearman": 0.338111274054669,
+     "normalized_abs_error": 0.8658062224940497,
+     "spearman_gain_vs_text": 0.682756477614221
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.9106692844894003,
+    "per_capita_income": 0.7043860302524404,
+    "median_household_income": 0.6959860891371336,
+    "median_home_value": 0.7890493878579127,
+    "bachelor_degree_share": 0.688090279143207,
+    "population_change_2010_2020": 0.6782504654011438,
+    "business_establishments_per_100k": 0.47329474683704253,
+    "mean_travel_time_to_work": 0.6086506571695075,
+    "homeownership_rate": 0.5518829823776298
+   },
+   "per_variable_within": {
+    "population": 0.8817106496181798,
+    "per_capita_income": 0.5732149409787123,
+    "median_household_income": 0.5845692748577695,
+    "median_home_value": 0.7083102091206689,
+    "bachelor_degree_share": 0.6053643793852758,
+    "population_change_2010_2020": 0.629428407666235,
+    "business_establishments_per_100k": 0.338111274054669,
+    "mean_travel_time_to_work": 0.42117384458817486,
+    "homeownership_rate": 0.5018231697681388
+   },
+   "composite_raw": 0.04837108371367713,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.02297017808130147,
+     "lo": 0.015113157171153403,
+     "hi": 0.03286352656511408,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.024219532836927384,
+     "lo": 0.013584226877549663,
+     "hi": 0.03411749852420715,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.04073325410967085,
+     "lo": -0.05161427509923191,
+     "hi": -0.03105092266851684,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.02297017808130147,
+     "lo": 0.015113157171153375,
+     "hi": 0.03286352656511402,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.014380988143791731,
+     "lo": -0.011500927285177698,
+     "hi": 0.042274514376744184,
+     "p_gt0": 0.862
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.005631199390688028,
+     "lo": -0.03395432780852239,
+     "hi": 0.036966013012888016,
+     "p_gt0": 0.647
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": -0.010474251673073564,
+     "lo": -0.034640125303180246,
+     "hi": 0.0127158086281349,
+     "p_gt0": 0.186
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.014380988143791731,
+     "lo": -0.011500927285177648,
+     "hi": 0.042274514376744184,
+     "p_gt0": 0.862
+    },
+    "composite_raw": {
+     "mean": 0.048533119916711616,
+     "lo": 0.019536085582597913,
+     "hi": 0.07699278600312807,
+     "p_gt0": 1.0
+    }
+   }
+  },
+  "variants/better_plus_text": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6719461043227847,
+     "mean_within_state_spearman": 0.5762224997649561,
+     "mean_normalized_abs_error": 0.6545819739285043,
+     "mean_spearman_gain_vs_text": 0.14079362624844569
+    },
+    "county_business_establishments": {
+     "spearman": 0.4736743232657881,
+     "within_state_spearman": 0.3443647231127926,
+     "normalized_abs_error": 0.8652560977568712,
+     "spearman_gain_vs_text": 0.6831360540429665
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.9083631870463458,
+    "per_capita_income": 0.7033194348407706,
+    "median_household_income": 0.69128279329191,
+    "median_home_value": 0.7857933525268718,
+    "bachelor_degree_share": 0.6918513403526163,
+    "population_change_2010_2020": 0.655963326054173,
+    "business_establishments_per_100k": 0.4736743232657881,
+    "mean_travel_time_to_work": 0.5862024813832819,
+    "homeownership_rate": 0.551064700143304
+   },
+   "per_variable_within": {
+    "population": 0.8790966921045849,
+    "per_capita_income": 0.5702441730066224,
+    "median_household_income": 0.5772113104315735,
+    "median_home_value": 0.7064559944787545,
+    "bachelor_degree_share": 0.5972442829993773,
+    "population_change_2010_2020": 0.6210524227823703,
+    "business_establishments_per_100k": 0.3443647231127926,
+    "mean_travel_time_to_work": 0.38251384553694373,
+    "homeownership_rate": 0.5078190534315861
+   },
+   "composite_raw": 0.039957492456157095,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.017001060170565466,
+     "lo": 0.007898555936066864,
+     "hi": 0.026609043819665362,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.018304233197345192,
+     "lo": 0.008073860858408378,
+     "hi": 0.02823207183526392,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.03200653844998692,
+     "lo": -0.03934663971576819,
+     "hi": -0.02564409005299675,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.017001060170565466,
+     "lo": 0.007898555936066838,
+     "hi": 0.02660904381966548,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.014776374758079353,
+     "lo": 0.005199418805619039,
+     "hi": 0.025718535561862866,
+     "p_gt0": 0.998
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.012720349194682833,
+     "lo": 0.00145693640672621,
+     "hi": 0.02632174003893567,
+     "p_gt0": 0.988
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": -0.011286804394616374,
+     "lo": -0.018857328968095142,
+     "hi": -0.005266464277179767,
+     "p_gt0": 0.001
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.014776374758079353,
+     "lo": 0.0051994188056189855,
+     "hi": 0.02571853556186281,
+     "p_gt0": 0.998
+    },
+    "composite_raw": {
+     "mean": 0.04069990801337884,
+     "lo": 0.022262200375020486,
+     "hi": 0.05769587165821927,
+     "p_gt0": 1.0
+    }
+   }
+  },
+  "variants/layer15": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6480938828681457,
+     "mean_within_state_spearman": 0.5581981928253739,
+     "mean_normalized_abs_error": 0.6942948207580922,
+     "mean_spearman_gain_vs_text": 0.11694140479380673
+    },
+    "county_business_establishments": {
+     "spearman": 0.44374836624262504,
+     "within_state_spearman": 0.3458184095449252,
+     "normalized_abs_error": 0.8860252264839245,
+     "spearman_gain_vs_text": 0.6532100970198034
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8592197442323712,
+    "per_capita_income": 0.6609660710870027,
+    "median_household_income": 0.6732554998790666,
+    "median_home_value": 0.7621933293617759,
+    "bachelor_degree_share": 0.667018052158152,
+    "population_change_2010_2020": 0.665281685898898,
+    "business_establishments_per_100k": 0.44374836624262504,
+    "mean_travel_time_to_work": 0.5962354226764404,
+    "homeownership_rate": 0.5049267742769793
+   },
+   "per_variable_within": {
+    "population": 0.8095070915564951,
+    "per_capita_income": 0.5491843983469304,
+    "median_household_income": 0.5663582743385066,
+    "median_home_value": 0.6843085801283312,
+    "bachelor_degree_share": 0.587953794985367,
+    "population_change_2010_2020": 0.6089660550361845,
+    "business_establishments_per_100k": 0.3458184095449252,
+    "mean_travel_time_to_work": 0.4016902444092185,
+    "homeownership_rate": 0.4699968870824061
+   },
+   "composite_raw": -0.008106678016755138,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.0072778316491470705,
+     "lo": -0.015600918617967077,
+     "hi": -0.00017915591679395698,
+     "p_gt0": 0.022
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.0005295472294610001,
+     "lo": -0.007051910616952201,
+     "hi": 0.005878427460294277,
+     "p_gt0": 0.45
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.008463802524819283,
+     "lo": -0.002503076099245427,
+     "hi": 0.01921522801168374,
+     "p_gt0": 0.934
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.00727783164914707,
+     "lo": -0.015600918617967065,
+     "hi": -0.00017915591679402464,
+     "p_gt0": 0.022
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.01358167500646628,
+     "lo": -0.05004998542085598,
+     "hi": 0.021386343434698453,
+     "p_gt0": 0.204
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.013331774614576504,
+     "lo": -0.02321261953676691,
+     "hi": 0.04961973998368963,
+     "p_gt0": 0.763
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.010631345027505738,
+     "lo": -0.01603436226643701,
+     "hi": 0.03870643370640559,
+     "p_gt0": 0.79
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.01358167500646628,
+     "lo": -0.050049985420855925,
+     "hi": 0.02138634343469845,
+     "p_gt0": 0.204
+    },
+    "composite_raw": {
+     "mean": -0.00827435491528015,
+     "lo": -0.03695068559838762,
+     "hi": 0.01664024508597989,
+     "p_gt0": 0.291
+    }
+   }
+  },
+  "variants/layer20": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6576510803867106,
+     "mean_within_state_spearman": 0.5623866835391892,
+     "mean_normalized_abs_error": 0.6841903405905074,
+     "mean_spearman_gain_vs_text": 0.12649860231237162
+    },
+    "county_business_establishments": {
+     "spearman": 0.45762987733779714,
+     "within_state_spearman": 0.33305732070560723,
+     "normalized_abs_error": 0.8797642358863949,
+     "spearman_gain_vs_text": 0.6670916081149756
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8555323739972235,
+    "per_capita_income": 0.6749129126317437,
+    "median_household_income": 0.6871560542788704,
+    "median_home_value": 0.7692896260759494,
+    "bachelor_degree_share": 0.6870041582595037,
+    "population_change_2010_2020": 0.6641624176043148,
+    "business_establishments_per_100k": 0.45762987733779714,
+    "mean_travel_time_to_work": 0.6017559991042557,
+    "homeownership_rate": 0.5214163041907365
+   },
+   "per_variable_within": {
+    "population": 0.8091954023505173,
+    "per_capita_income": 0.5563368252602776,
+    "median_household_income": 0.5710032941179681,
+    "median_home_value": 0.683551398875454,
+    "bachelor_degree_share": 0.5836712201681263,
+    "population_change_2010_2020": 0.6060971842629397,
+    "business_establishments_per_100k": 0.33305732070560723,
+    "mean_travel_time_to_work": 0.44523529341971446,
+    "homeownership_rate": 0.47333221269209824
+   },
+   "composite_raw": 0.004536860411637715,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.0025751013453385375,
+     "lo": -0.001519696603831547,
+     "hi": 0.007476041886283542,
+     "p_gt0": 0.878
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.003900026365167176,
+     "lo": 0.00020518182164474267,
+     "hi": 0.006976359316041619,
+     "p_gt0": 0.981
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.00210782592213213,
+     "lo": -0.006173728059988929,
+     "hi": 0.002713526224802165,
+     "p_gt0": 0.169
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.0025751013453385375,
+     "lo": -0.0015196966038315371,
+     "hi": 0.007476041886283593,
+     "p_gt0": 0.878
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.0014028749214689484,
+     "lo": -0.023168549654131662,
+     "hi": 0.01540367885662366,
+     "p_gt0": 0.487
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0011147152461596086,
+     "lo": -0.01918877550532998,
+     "hi": 0.025330551572461477,
+     "p_gt0": 0.52
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.0037322050590942253,
+     "lo": -0.013295702950838293,
+     "hi": 0.023342742344412096,
+     "p_gt0": 0.626
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.001402874921468947,
+     "lo": -0.023168549654131662,
+     "hi": 0.015403678856623604,
+     "p_gt0": 0.487
+    },
+    "composite_raw": {
+     "mean": 0.004552886483090464,
+     "lo": -0.010485001927274112,
+     "hi": 0.01908516391185389,
+     "p_gt0": 0.722
+    }
+   }
+  },
+  "variants/layer30": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6482398871937911,
+     "mean_within_state_spearman": 0.5526967914872866,
+     "mean_normalized_abs_error": 0.6912135940084353,
+     "mean_spearman_gain_vs_text": 0.11708740911945231
+    },
+    "county_business_establishments": {
+     "spearman": 0.43043930599665203,
+     "within_state_spearman": 0.30673451545376684,
+     "normalized_abs_error": 0.8881076785695127,
+     "spearman_gain_vs_text": 0.6399010367738305
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8612500181407639,
+    "per_capita_income": 0.6676722278237333,
+    "median_household_income": 0.6715083794123392,
+    "median_home_value": 0.7607460797400762,
+    "bachelor_degree_share": 0.6740164993671189,
+    "population_change_2010_2020": 0.653505356887351,
+    "business_establishments_per_100k": 0.43043930599665203,
+    "mean_travel_time_to_work": 0.6080686838484909,
+    "homeownership_rate": 0.5069524335275956
+   },
+   "per_variable_within": {
+    "population": 0.8069162312083807,
+    "per_capita_income": 0.5568321614156487,
+    "median_household_income": 0.5653654546614019,
+    "median_home_value": 0.6879724572362582,
+    "bachelor_degree_share": 0.5866744768315179,
+    "population_change_2010_2020": 0.6055565208095645,
+    "business_establishments_per_100k": 0.30673451545376684,
+    "mean_travel_time_to_work": 0.4190178641894422,
+    "homeownership_rate": 0.4392014415795984
+   },
+   "composite_raw": -0.027113705296878874,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.006940376035665397,
+     "lo": -0.010917237528700182,
+     "hi": -0.003476320923552745,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.005863235709873935,
+     "lo": -0.009364863333484765,
+     "hi": -0.0028008583658047175,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.005021884847291012,
+     "lo": 0.0002291263495100171,
+     "hi": 0.010002803146861361,
+     "p_gt0": 0.983
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.006940376035665397,
+     "lo": -0.010917237528700075,
+     "hi": -0.003476320923552758,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.027811799001108157,
+     "lo": -0.04384821359206459,
+     "hi": -0.013459040282773423,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.02691977706923536,
+     "lo": -0.04912732419948321,
+     "hi": -0.008165661265334167,
+     "p_gt0": 0.001
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.012239569527549182,
+     "lo": -0.004135473017965069,
+     "hi": 0.029031007596604513,
+     "p_gt0": 0.934
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.027811799001108153,
+     "lo": -0.04384821359206459,
+     "hi": -0.013459040282773423,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.027538158118391123,
+     "lo": -0.038978675043029286,
+     "hi": -0.01668291132187685,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/other_model_qwen7b": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.5540924650236805,
+     "mean_within_state_spearman": 0.43172105103958397,
+     "mean_normalized_abs_error": 0.7909056286127756,
+     "mean_spearman_gain_vs_text": 0.02293998694934159
+    },
+    "county_business_establishments": {
+     "spearman": 0.3165580767612451,
+     "within_state_spearman": 0.17146374597925113,
+     "normalized_abs_error": 0.9400401775481548,
+     "spearman_gain_vs_text": 0.5260198075384235
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.7892041343475714,
+    "per_capita_income": 0.5881913643241596,
+    "median_household_income": 0.5839811025120447,
+    "median_home_value": 0.6489614846312723,
+    "bachelor_degree_share": 0.5831905672120011,
+    "population_change_2010_2020": 0.5324197635506932,
+    "business_establishments_per_100k": 0.3165580767612451,
+    "mean_travel_time_to_work": 0.5202097889246116,
+    "homeownership_rate": 0.42411590294952584
+   },
+   "per_variable_within": {
+    "population": 0.6967042333319305,
+    "per_capita_income": 0.4325243218795399,
+    "median_household_income": 0.4522778799656721,
+    "median_home_value": 0.5432679569049714,
+    "bachelor_degree_share": 0.4785605444441604,
+    "population_change_2010_2020": 0.4879532301600702,
+    "business_establishments_per_100k": 0.17146374597925113,
+    "mean_travel_time_to_work": 0.2676601280691163,
+    "homeownership_rate": 0.35507741862154424
+   },
+   "composite_raw": -0.2780547709173142,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.10155108410908917,
+     "lo": -0.11835480868177158,
+     "hi": -0.08639710146845789,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.12738769895901508,
+     "lo": -0.14819385183616413,
+     "hi": -0.10525201166854439,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.10477738384904399,
+     "lo": 0.08922310550046961,
+     "hi": 0.11951712956964383,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.10155108410908917,
+     "lo": -0.11835480868177148,
+     "hi": -0.086397101468458,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.13809640893272257,
+     "lo": -0.19643616710853531,
+     "hi": -0.0782253877308726,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.16173685715016112,
+     "lo": -0.23253057872219743,
+     "hi": -0.10643019134725731,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.06406497916239666,
+     "lo": 0.02748419077082754,
+     "hi": 0.1014924040461616,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.13809640893272257,
+     "lo": -0.19643616710853523,
+     "hi": -0.0782253877308726,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.27797622670545297,
+     "lo": -0.3195407679984813,
+     "hi": -0.23904477068307156,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/ref_innerseed0": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.654048307718752,
+     "mean_within_state_spearman": 0.5571620513821739,
+     "mean_normalized_abs_error": 0.6875768655719389,
+     "mean_spearman_gain_vs_text": 0.12289582964441308
+    },
+    "county_business_establishments": {
+     "spearman": 0.4588882830135534,
+     "within_state_spearman": 0.3320180090217415,
+     "normalized_abs_error": 0.876241296223108,
+     "spearman_gain_vs_text": 0.6683500137907318
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8529134755515907,
+    "per_capita_income": 0.6847147036642708,
+    "median_household_income": 0.6819435961732085,
+    "median_home_value": 0.7691755978817844,
+    "bachelor_degree_share": 0.678051568186399,
+    "population_change_2010_2020": 0.6582512039370678,
+    "business_establishments_per_100k": 0.4588882830135534,
+    "mean_travel_time_to_work": 0.5873486198675006,
+    "homeownership_rate": 0.515147721193393
+   },
+   "per_variable_within": {
+    "population": 0.8064305569061229,
+    "per_capita_income": 0.5650334352826175,
+    "median_household_income": 0.5673714249594737,
+    "median_home_value": 0.692506865635825,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6037232231062002,
+    "business_establishments_per_100k": 0.3320180090217415,
+    "mean_travel_time_to_work": 0.40523659284818103,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": -0.0019707004446816467,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.0011756803184175574,
+     "lo": -0.003186824918879616,
+     "hi": 0.00057956229705354,
+     "p_gt0": 0.092
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.0012526453682938736,
+     "lo": -0.0025292510964141563,
+     "hi": 0.00017155650133976997,
+     "p_gt0": 0.044
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.001064262817577378,
+     "lo": -0.0006004710305741318,
+     "hi": 0.00294322058990206,
+     "p_gt0": 0.886
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.0011756803184175587,
+     "lo": -0.0031868249188796707,
+     "hi": 0.0005795622970535678,
+     "p_gt0": 0.092
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.0019233231723892513,
+     "lo": -0.003956539599145081,
+     "hi": -7.815122570465845e-05,
+     "p_gt0": 0.021
+    }
+   }
+  },
+  "variants/ref_innerseed1": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6567007402241205,
+     "mean_within_state_spearman": 0.5600310220178648,
+     "mean_normalized_abs_error": 0.6849226570401006,
+     "mean_spearman_gain_vs_text": 0.12554826214978146
+    },
+    "county_business_establishments": {
+     "spearman": 0.4591468434271538,
+     "within_state_spearman": 0.33022340390146976,
+     "normalized_abs_error": 0.878545517175534,
+     "spearman_gain_vs_text": 0.6686085742043322
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8565180170186769,
+    "per_capita_income": 0.6847147036642708,
+    "median_household_income": 0.6853743917386941,
+    "median_home_value": 0.7691755978817844,
+    "bachelor_degree_share": 0.678051568186399,
+    "population_change_2010_2020": 0.6582512039370678,
+    "business_establishments_per_100k": 0.4591468434271538,
+    "mean_travel_time_to_work": 0.6039266149696442,
+    "homeownership_rate": 0.515147721193393
+   },
+   "per_variable_within": {
+    "population": 0.8091190769835724,
+    "per_capita_income": 0.5650334352826175,
+    "median_household_income": 0.5699010809842702,
+    "median_home_value": 0.692506865635825,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6037232231062002,
+    "business_establishments_per_100k": 0.33022340390146976,
+    "mean_travel_time_to_work": 0.42763375758742356,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": 0.0017834722480262457,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.0014664314544594302,
+     "lo": -0.0005841485487569576,
+     "hi": 0.0031301289816124704,
+     "p_gt0": 0.928
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.0016296588740499465,
+     "lo": 0.00030051430493963083,
+     "hi": 0.003295154762703636,
+     "p_gt0": 0.993
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.0014999433987375914,
+     "lo": -0.0041049550790002885,
+     "hi": 0.0017357212955205975,
+     "p_gt0": 0.164
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.0014664314544594326,
+     "lo": -0.0005841485487570255,
+     "hi": 0.003130128981612362,
+     "p_gt0": 0.928
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.0005074788190904437,
+     "lo": -0.006231088293579527,
+     "hi": 0.008143524211734624,
+     "p_gt0": 0.551
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.001251993605902216,
+     "lo": -0.0072503875003736284,
+     "hi": 0.005689119765149512,
+     "p_gt0": 0.351
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.002195953048831523,
+     "lo": -0.0051445543990464,
+     "hi": 0.008679967655225475,
+     "p_gt0": 0.746
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.0005074788190904445,
+     "lo": -0.006231088293579582,
+     "hi": 0.008143524211734624,
+     "p_gt0": 0.551
+    },
+    "composite_raw": {
+     "mean": 0.0020612611332530887,
+     "lo": -0.0028764170415016203,
+     "hi": 0.007326809510041813,
+     "p_gt0": 0.77
+    }
+   }
+  },
+  "variants/ref_innerseed2": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6557575513860295,
+     "mean_within_state_spearman": 0.559182361878232,
+     "mean_normalized_abs_error": 0.685386004822751,
+     "mean_spearman_gain_vs_text": 0.12460507331169064
+    },
+    "county_business_establishments": {
+     "spearman": 0.4588882830135534,
+     "within_state_spearman": 0.3320180090217415,
+     "normalized_abs_error": 0.876241296223108,
+     "spearman_gain_vs_text": 0.6683500137907318
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.854936074323507,
+    "per_capita_income": 0.6847147036642708,
+    "median_household_income": 0.6764592288952558,
+    "median_home_value": 0.7612545313802673,
+    "bachelor_degree_share": 0.6792589884935347,
+    "population_change_2010_2020": 0.661486583506846,
+    "business_establishments_per_100k": 0.4588882830135534,
+    "mean_travel_time_to_work": 0.6084298461470738,
+    "homeownership_rate": 0.5163897230499573
+   },
+   "per_variable_within": {
+    "population": 0.8080654207508664,
+    "per_capita_income": 0.5650334352826175,
+    "median_household_income": 0.565628218364259,
+    "median_home_value": 0.6833507496256755,
+    "bachelor_degree_share": 0.5833862532640839,
+    "population_change_2010_2020": 0.6006178127935884,
+    "business_establishments_per_100k": 0.3320180090217415,
+    "mean_travel_time_to_work": 0.4315381006433483,
+    "homeownership_rate": 0.4630032571579076
+   },
+   "composite_raw": 0.001100068226982752,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.0006000905711569651,
+     "lo": -0.0010891929091466051,
+     "hi": 0.0024014121773095723,
+     "p_gt0": 0.765
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.000667326091681598,
+     "lo": -0.0009693960882657282,
+     "hi": 0.002161912447466957,
+     "p_gt0": 0.809
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.0010270494214630443,
+     "lo": -0.004024290176837636,
+     "hi": 0.0016785657981274694,
+     "p_gt0": 0.241
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.0006000905711569664,
+     "lo": -0.0010891929091467012,
+     "hi": 0.0024014121773094648,
+     "p_gt0": 0.765
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": 0.0011028720424942336,
+     "lo": -0.0010575497150915403,
+     "hi": 0.003107093186144538,
+     "p_gt0": 0.843
+    }
+   }
+  },
+  "variants/ref_innerseed3": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6549075169997596,
+     "mean_within_state_spearman": 0.5596173468291933,
+     "mean_normalized_abs_error": 0.6865341281348176,
+     "mean_spearman_gain_vs_text": 0.12375503892542072
+    },
+    "county_business_establishments": {
+     "spearman": 0.4569318373779365,
+     "within_state_spearman": 0.3325199454360629,
+     "normalized_abs_error": 0.8750129658546766,
+     "spearman_gain_vs_text": 0.666393568155115
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8539049473696954,
+    "per_capita_income": 0.6847147036642708,
+    "median_household_income": 0.6869165558134354,
+    "median_home_value": 0.7654783360977472,
+    "bachelor_degree_share": 0.678051568186399,
+    "population_change_2010_2020": 0.6545615234311289,
+    "business_establishments_per_100k": 0.4569318373779365,
+    "mean_travel_time_to_work": 0.5972184580072665,
+    "homeownership_rate": 0.5163897230499573
+   },
+   "per_variable_within": {
+    "population": 0.808065498043036,
+    "per_capita_income": 0.5650334352826175,
+    "median_household_income": 0.5712842604304884,
+    "median_home_value": 0.687739741009463,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6062186870065638,
+    "business_establishments_per_100k": 0.3325199454360629,
+    "mean_travel_time_to_work": 0.41966570724906377,
+    "homeownership_rate": 0.4630032571579076
+   },
+   "composite_raw": 0.00024262469350287526,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.00017933840671850186,
+     "lo": -0.0031472653102514792,
+     "hi": 0.0024677161097026055,
+     "p_gt0": 0.466
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.0010646290935287027,
+     "lo": -0.0005950604047995439,
+     "hi": 0.002601230704821849,
+     "p_gt0": 0.91
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 9.657569151910217e-05,
+     "lo": -0.0029156116572660483,
+     "hi": 0.0026012500479341747,
+     "p_gt0": 0.536
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.0001793384067185018,
+     "lo": -0.0031472653102514515,
+     "hi": 0.0024677161097025,
+     "p_gt0": 0.466
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.002159577573751347,
+     "lo": -0.009472229704150771,
+     "hi": 0.004658823941384128,
+     "p_gt0": 0.278
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.00011138441395275086,
+     "lo": -0.008350356995085965,
+     "hi": 0.007035780278708594,
+     "p_gt0": 0.514
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": -0.0010594254362841177,
+     "lo": -0.008668533427936753,
+     "hi": 0.00788616493119873,
+     "p_gt0": 0.379
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.0021595775737513465,
+     "lo": -0.009472229704150717,
+     "hi": 0.004658823941384126,
+     "p_gt0": 0.278
+    },
+    "composite_raw": {
+     "mean": 1.3482278502470178e-05,
+     "lo": -0.006377376452479792,
+     "hi": 0.005221174379933716,
+     "p_gt0": 0.508
+    }
+   }
+  },
+  "variants/ref_innerseed4": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6546308907018537,
+     "mean_within_state_spearman": 0.5575592572534139,
+     "mean_normalized_abs_error": 0.6857594829405311,
+     "mean_spearman_gain_vs_text": 0.1234784126275147
+    },
+    "county_business_establishments": {
+     "spearman": 0.4569318373779365,
+     "within_state_spearman": 0.3325199454360629,
+     "normalized_abs_error": 0.8750129658546766,
+     "spearman_gain_vs_text": 0.666393568155115
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8539049473696954,
+    "per_capita_income": 0.6824122623768762,
+    "median_household_income": 0.6853743917386941,
+    "median_home_value": 0.7654783360977472,
+    "bachelor_degree_share": 0.6737234786482281,
+    "population_change_2010_2020": 0.661486583506846,
+    "business_establishments_per_100k": 0.4569318373779365,
+    "mean_travel_time_to_work": 0.5972184580072665,
+    "homeownership_rate": 0.515147721193393
+   },
+   "per_variable_within": {
+    "population": 0.808065498043036,
+    "per_capita_income": 0.5592577599734333,
+    "median_household_income": 0.5699010809842702,
+    "median_home_value": 0.687739741009463,
+    "bachelor_degree_share": 0.5811530049599389,
+    "population_change_2010_2020": 0.6006178127935884,
+    "business_establishments_per_100k": 0.3325199454360629,
+    "mean_travel_time_to_work": 0.41966570724906377,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": -0.0012290009272766555,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.0006009081145037444,
+     "lo": -0.0028045493676413236,
+     "hi": 0.001244829997395397,
+     "p_gt0": 0.295
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.0010276943274297793,
+     "lo": -0.002659702180682566,
+     "hi": 0.00037272921000194024,
+     "p_gt0": 0.085
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": -0.0006799889761652407,
+     "lo": -0.0024473708045138877,
+     "hi": 0.0014017603538097139,
+     "p_gt0": 0.252
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.0006009081145037429,
+     "lo": -0.002804549367641349,
+     "hi": 0.001244829997395397,
+     "p_gt0": 0.295
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.002159577573751347,
+     "lo": -0.009472229704150771,
+     "hi": 0.004658823941384128,
+     "p_gt0": 0.278
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.00011138441395275086,
+     "lo": -0.008350356995085965,
+     "hi": 0.007035780278708594,
+     "p_gt0": 0.514
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": -0.0010594254362841177,
+     "lo": -0.008668533427936753,
+     "hi": 0.00788616493119873,
+     "p_gt0": 0.379
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.0021595775737513465,
+     "lo": -0.009472229704150717,
+     "hi": 0.004658823941384126,
+     "p_gt0": 0.278
+    },
+    "composite_raw": {
+     "mean": -0.0015831643314044243,
+     "lo": -0.007192755581065798,
+     "hi": 0.0033316177797787353,
+     "p_gt0": 0.296
+    }
+   }
+  },
+  "variants/weaker_few50_seed0": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.5392087353299385,
+     "mean_within_state_spearman": 0.45930239668404177,
+     "mean_normalized_abs_error": 0.7920097217472191,
+     "mean_spearman_gain_vs_text": 0.008056257255599601
+    },
+    "county_business_establishments": {
+     "spearman": 0.21377210833574603,
+     "within_state_spearman": 0.1638992552290787,
+     "normalized_abs_error": 0.9955142103769651,
+     "spearman_gain_vs_text": 0.42323383911292445
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.7922838608451044,
+    "per_capita_income": 0.6253640978142343,
+    "median_household_income": 0.586575067497815,
+    "median_home_value": 0.7245062756623909,
+    "bachelor_degree_share": 0.6205478205628528,
+    "population_change_2010_2020": 0.5973300184513637,
+    "business_establishments_per_100k": 0.21377210833574603,
+    "mean_travel_time_to_work": 0.3851313790897409,
+    "homeownership_rate": 0.30736798971019896
+   },
+   "per_variable_within": {
+    "population": 0.7269129962116142,
+    "per_capita_income": 0.5099691014118604,
+    "median_household_income": 0.5069243578020904,
+    "median_home_value": 0.6612808355218872,
+    "bachelor_degree_share": 0.516278947523415,
+    "population_change_2010_2020": 0.5766930408867945,
+    "business_establishments_per_100k": 0.1638992552290787,
+    "mean_travel_time_to_work": 0.15844710133319032,
+    "homeownership_rate": 0.31331593423644455
+   },
+   "composite_raw": -0.30749610001734057,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.11509016532955314,
+     "lo": -0.13445036243335326,
+     "hi": -0.0934286128761913,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.0998707117153663,
+     "lo": -0.11417001351535752,
+     "hi": -0.08529676707516765,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.10667383733034119,
+     "lo": 0.08306393343034817,
+     "hi": 0.13149311811837447,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.11509016532955314,
+     "lo": -0.1344503624333532,
+     "hi": -0.0934286128761913,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.24183264840426721,
+     "lo": -0.3420633324092422,
+     "hi": -0.14836580847153283,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.17233157711336872,
+     "lo": -0.242278602662437,
+     "hi": -0.11785916710417865,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.12157097812954795,
+     "lo": 0.06299500203883523,
+     "hi": 0.18365128295444708,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.24183264840426721,
+     "lo": -0.34206333240924225,
+     "hi": -0.1483658084715328,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.30806477545776534,
+     "lo": -0.3634153478655315,
+     "hi": -0.2560787544440081,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/weaker_few50_seed1": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.5401459936317462,
+     "mean_within_state_spearman": 0.4452121214443971,
+     "mean_normalized_abs_error": 0.8107848350204828,
+     "mean_spearman_gain_vs_text": 0.008993515557407319
+    },
+    "county_business_establishments": {
+     "spearman": 0.23623405457552457,
+     "within_state_spearman": 0.07595535351148679,
+     "normalized_abs_error": 0.9883457428891285,
+     "spearman_gain_vs_text": 0.44569578535270293
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8311692581125516,
+    "per_capita_income": 0.6093527869776084,
+    "median_household_income": 0.5772113564963289,
+    "median_home_value": 0.7133889756487333,
+    "bachelor_degree_share": 0.6061637567286106,
+    "population_change_2010_2020": 0.5926015738669254,
+    "business_establishments_per_100k": 0.23623405457552457,
+    "mean_travel_time_to_work": 0.42215376326605536,
+    "homeownership_rate": 0.27303841701337844
+   },
+   "per_variable_within": {
+    "population": 0.7736483241401632,
+    "per_capita_income": 0.5055387924126137,
+    "median_household_income": 0.46437960940955225,
+    "median_home_value": 0.6197419998369005,
+    "bachelor_degree_share": 0.5178334580828359,
+    "population_change_2010_2020": 0.5805965443609162,
+    "business_establishments_per_100k": 0.07595535351148679,
+    "mean_travel_time_to_work": 0.11745020482765349,
+    "homeownership_rate": 0.3517648064174516
+   },
+   "composite_raw": -0.3396454102306506,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.11417860725426368,
+     "lo": -0.13503745653270624,
+     "hi": -0.09236293808721605,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.11295367264437689,
+     "lo": -0.12867242025980435,
+     "hi": -0.09628116044797212,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.12517748104075746,
+     "lo": 0.10644104878183788,
+     "hi": 0.14639138033577828,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.11417860725426368,
+     "lo": -0.1350374565327063,
+     "hi": -0.09236293808721616,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.2227598794220162,
+     "lo": -0.29124031543904516,
+     "hi": -0.14930140819147056,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.2565085004979783,
+     "lo": -0.3361434202914964,
+     "hi": -0.1943976520676511,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.1139336571650461,
+     "lo": 0.06562537457507696,
+     "hi": 0.1653530591067932,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.2227598794220162,
+     "lo": -0.29124031543904516,
+     "hi": -0.14930140819147056,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.33931441006845997,
+     "lo": -0.38307996118331034,
+     "hi": -0.29543103882960176,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/weaker_few50_seed2": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.5392871327167917,
+     "mean_within_state_spearman": 0.4576032333084706,
+     "mean_normalized_abs_error": 0.8385637770959755,
+     "mean_spearman_gain_vs_text": 0.008134654642452851
+    },
+    "county_business_establishments": {
+     "spearman": 0.26219373482113906,
+     "within_state_spearman": 0.17210864866477382,
+     "normalized_abs_error": 0.9735247376711935,
+     "spearman_gain_vs_text": 0.47165546559831745
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8218079969205712,
+    "per_capita_income": 0.5807963850387434,
+    "median_household_income": 0.5365526441277914,
+    "median_home_value": 0.7222018518572778,
+    "bachelor_degree_share": 0.5545123096184164,
+    "population_change_2010_2020": 0.5828095566041865,
+    "business_establishments_per_100k": 0.26219373482113906,
+    "mean_travel_time_to_work": 0.4192930171531833,
+    "homeownership_rate": 0.37341669830981716
+   },
+   "per_variable_within": {
+    "population": 0.7685463640486352,
+    "per_capita_income": 0.45658949535958765,
+    "median_household_income": 0.46961173909600773,
+    "median_home_value": 0.6217395156743188,
+    "bachelor_degree_share": 0.49330450918029545,
+    "population_change_2010_2020": 0.5671261965849586,
+    "business_establishments_per_100k": 0.17210864866477382,
+    "mean_travel_time_to_work": 0.199735687875546,
+    "homeownership_rate": 0.3696669432921113
+   },
+   "composite_raw": -0.2994386293128361,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.11578961235937825,
+     "lo": -0.1363317203963342,
+     "hi": -0.09777404983137389,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.10200545418878491,
+     "lo": -0.12481349321726334,
+     "hi": -0.0824875143730246,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.1547479699905998,
+     "lo": 0.12690129448426563,
+     "hi": 0.18608805055872385,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.11578961235937825,
+     "lo": -0.13633172039633415,
+     "hi": -0.09777404983137392,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.20185037348394377,
+     "lo": -0.33421364380188784,
+     "hi": -0.0978270926936677,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.16576238575511756,
+     "lo": -0.2808911880804171,
+     "hi": -0.07161597617212807,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.10146304649223868,
+     "lo": 0.03782730447915679,
+     "hi": 0.18198110056246783,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.20185037348394377,
+     "lo": -0.3342136438018879,
+     "hi": -0.09782709269366764,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.30436912223776,
+     "lo": -0.4014267935922736,
+     "hi": -0.2274907448582821,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/weaker_generic_prompt": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6377133049250474,
+     "mean_within_state_spearman": 0.5352875796533594,
+     "mean_normalized_abs_error": 0.7192632014180114,
+     "mean_spearman_gain_vs_text": 0.10656082685070851
+    },
+    "county_business_establishments": {
+     "spearman": 0.4373818002072841,
+     "within_state_spearman": 0.3217082644655334,
+     "normalized_abs_error": 0.8881150844510812,
+     "spearman_gain_vs_text": 0.6468435309844625
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8495524055017032,
+    "per_capita_income": 0.6510171951702105,
+    "median_household_income": 0.6418317250161368,
+    "median_home_value": 0.747831041977954,
+    "bachelor_degree_share": 0.6554030789305355,
+    "population_change_2010_2020": 0.6378579310239116,
+    "business_establishments_per_100k": 0.4373818002072841,
+    "mean_travel_time_to_work": 0.5903842694531709,
+    "homeownership_rate": 0.5281602970445206
+   },
+   "per_variable_within": {
+    "population": 0.7829177868311521,
+    "per_capita_income": 0.5131329899869888,
+    "median_household_income": 0.528232645483748,
+    "median_home_value": 0.6499866511835134,
+    "bachelor_degree_share": 0.5676475650376593,
+    "population_change_2010_2020": 0.5897521828468436,
+    "business_establishments_per_100k": 0.3217082644655334,
+    "mean_travel_time_to_work": 0.40162161259726625,
+    "homeownership_rate": 0.46258851844752985
+   },
+   "composite_raw": -0.04598497228738104,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.017451620054157502,
+     "lo": -0.028398486537410974,
+     "hi": -0.005760564592459665,
+     "p_gt0": 0.001
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.024938382362357132,
+     "lo": -0.03771617970410878,
+     "hi": -0.014642570782054413,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.032988916785967194,
+     "lo": 0.01871835802674554,
+     "hi": 0.049036502435915605,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.017451620054157502,
+     "lo": -0.028398486537411016,
+     "hi": -0.005760564592459449,
+     "p_gt0": 0.001
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.021745871396090143,
+     "lo": -0.06922503408271623,
+     "hi": 0.03035990232006121,
+     "p_gt0": 0.182
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.013868696331788642,
+     "lo": -0.08247914125626862,
+     "hi": 0.0532592465472719,
+     "p_gt0": 0.345
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.013225461036934828,
+     "lo": -0.023772109590075512,
+     "hi": 0.05487342050766866,
+     "p_gt0": 0.738
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.021745871396090143,
+     "lo": -0.06922503408271623,
+     "hi": 0.03035990232006121,
+     "p_gt0": 0.182
+    },
+    "composite_raw": {
+     "mean": -0.04847533602830112,
+     "lo": -0.08710622812577994,
+     "hi": -0.009900034152658744,
+     "p_gt0": 0.003
+    }
+   }
+  },
+  "variants/weaker_layer5": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.4266470088184262,
+     "mean_within_state_spearman": 0.29942416011664424,
+     "mean_normalized_abs_error": 0.9003214281346629,
+     "mean_spearman_gain_vs_text": -0.10450546925591277
+    },
+    "county_business_establishments": {
+     "spearman": 0.2502405087207728,
+     "within_state_spearman": 0.09077581952279964,
+     "normalized_abs_error": 0.9629972622501716,
+     "spearman_gain_vs_text": 0.4597022394979512
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.584935917637979,
+    "per_capita_income": 0.4556557667976997,
+    "median_household_income": 0.4721121211445211,
+    "median_home_value": 0.49558211648075534,
+    "bachelor_degree_share": 0.45938129304279607,
+    "population_change_2010_2020": 0.34961921062417495,
+    "business_establishments_per_100k": 0.2502405087207728,
+    "mean_travel_time_to_work": 0.44825027572643816,
+    "homeownership_rate": 0.3240458691906984
+   },
+   "per_variable_within": {
+    "population": 0.48454328638756494,
+    "per_capita_income": 0.31248791240040963,
+    "median_household_income": 0.31283083069436624,
+    "median_home_value": 0.36947258674417865,
+    "bachelor_degree_share": 0.3582267088914607,
+    "population_change_2010_2020": 0.351485035124837,
+    "business_establishments_per_100k": 0.09077581952279964,
+    "mean_travel_time_to_work": 0.1673803285868497,
+    "homeownership_rate": 0.24761493269733126
+   },
+   "composite_raw": -0.5290195177789049,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.22839988270991884,
+     "lo": -0.2703283708057536,
+     "hi": -0.1919388995751893,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.25900342388242814,
+     "lo": -0.2854775229049677,
+     "hi": -0.22886221332725223,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.21476306876210002,
+     "lo": 0.18636923736088634,
+     "hi": 0.24653217848672007,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.22839988270991887,
+     "lo": -0.2703283708057536,
+     "hi": -0.19193889957518928,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.20751801308821013,
+     "lo": -0.3133414866253781,
+     "hi": -0.11890898215505938,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.2434897296963659,
+     "lo": -0.377742001937806,
+     "hi": -0.13219770548917228,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.08875675502752614,
+     "lo": 0.029403209907789624,
+     "hi": 0.16054912016254935,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.20751801308821013,
+     "lo": -0.31334148662537803,
+     "hi": -0.11890898215505932,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.5295729898425341,
+     "lo": -0.6136600263649851,
+     "hi": -0.45344499255736165,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/weaker_pca25": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.59591386768432,
+     "mean_within_state_spearman": 0.504514744946007,
+     "mean_normalized_abs_error": 0.7515539239393852,
+     "mean_spearman_gain_vs_text": 0.06476138960998114
+    },
+    "county_business_establishments": {
+     "spearman": 0.3546252142371738,
+     "within_state_spearman": 0.2046276814972236,
+     "normalized_abs_error": 0.9361959248166222,
+     "spearman_gain_vs_text": 0.5640869450143522
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8184016472074827,
+    "per_capita_income": 0.6157366655584071,
+    "median_household_income": 0.6616477559661387,
+    "median_home_value": 0.7440465160293831,
+    "bachelor_degree_share": 0.6250840661949698,
+    "population_change_2010_2020": 0.6385597523383751,
+    "business_establishments_per_100k": 0.3546252142371738,
+    "mean_travel_time_to_work": 0.47894028420685264,
+    "homeownership_rate": 0.42618290742009785
+   },
+   "per_variable_within": {
+    "population": 0.7922132731133098,
+    "per_capita_income": 0.5391093927255725,
+    "median_household_income": 0.5406311936531916,
+    "median_home_value": 0.665743202597848,
+    "bachelor_degree_share": 0.5530422022892829,
+    "population_change_2010_2020": 0.584628021332178,
+    "business_establishments_per_100k": 0.2046276814972236,
+    "mean_travel_time_to_work": 0.26956049447620506,
+    "homeownership_rate": 0.39107724282925066
+   },
+   "composite_raw": -0.16784504069495015,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.05801936222989013,
+     "lo": -0.07370180196051834,
+     "hi": -0.04135145622269155,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.05440763019523884,
+     "lo": -0.06445671165318904,
+     "hi": -0.04280383957667897,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.06454730277061314,
+     "lo": 0.044192902813407625,
+     "hi": 0.08155714460502338,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.05801936222989014,
+     "lo": -0.07370180196051829,
+     "hi": -0.04135145622269147,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.10788584546056577,
+     "lo": -0.16869009544970245,
+     "hi": -0.05239694842406144,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.1305716355867354,
+     "lo": -0.19490983208730447,
+     "hi": -0.07656147240842853,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.06210520064483436,
+     "lo": 0.008360581221087756,
+     "hi": 0.1268960650822727,
+     "p_gt0": 0.995
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.10788584546056577,
+     "lo": -0.1686900954497025,
+     "hi": -0.05239694842406155,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.16938054065164448,
+     "lo": -0.21216501432354676,
+     "hi": -0.12877312659148665,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "variants/weaker_shuffled": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.00010101139825398227,
+     "mean_within_state_spearman": 0.0026197016224375202,
+     "mean_normalized_abs_error": 1.0224162444433853,
+     "mean_spearman_gain_vs_text": -0.5310514666760849
+    },
+    "county_business_establishments": {
+     "spearman": 0.032575685839232385,
+     "within_state_spearman": 0.030440539792022808,
+     "normalized_abs_error": 1.0006504571502979,
+     "spearman_gain_vs_text": 0.24203741661641076
+    }
+   },
+   "per_variable_spearman": {
+    "population": -0.007517032148394607,
+    "per_capita_income": 0.00934377997414972,
+    "median_household_income": -0.021548337943862485,
+    "median_home_value": -0.04480099833157064,
+    "bachelor_degree_share": -0.010868651296631022,
+    "population_change_2010_2020": 0.020192284731821202,
+    "business_establishments_per_100k": 0.032575685839232385,
+    "mean_travel_time_to_work": 0.046474628457828404,
+    "homeownership_rate": -0.0229422566982871
+   },
+   "per_variable_within": {
+    "population": 0.0031199820410492602,
+    "per_capita_income": 0.013246119958617764,
+    "median_household_income": -0.029869659393013552,
+    "median_home_value": -0.034099624401303666,
+    "bachelor_degree_share": -0.0050840212950623515,
+    "population_change_2010_2020": -0.003729838610633942,
+    "business_establishments_per_100k": 0.030440539792022808,
+    "mean_travel_time_to_work": 0.04479845943535989,
+    "homeownership_rate": 0.0047553570749014635
+   },
+   "composite_raw": -1.1477935666685082,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.6541714506919666,
+     "lo": -0.7260398867627252,
+     "hi": -0.57674280904133,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.5583545090553725,
+     "lo": -0.6293404259797313,
+     "hi": -0.49064921880075774,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.3386264110708925,
+     "lo": 0.3077706123663339,
+     "hi": 0.376220190519707,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.6541714506919667,
+     "lo": -0.726039886762725,
+     "hi": -0.57674280904133,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.4294342176792255,
+     "lo": -0.5580991580365983,
+     "hi": -0.28407095071615396,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.30756128484561074,
+     "lo": -0.4182430512422031,
+     "hi": -0.20712793416598732,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.1289601627586998,
+     "lo": 0.052185629715452056,
+     "hi": 0.2167576849666887,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.4294342176792255,
+     "lo": -0.5580991580365983,
+     "hi": -0.2840709507161539,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -1.1525847835537586,
+     "lo": -1.3003147908890635,
+     "hi": -1.000206743043642,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/abstain_hardest_half": {
+   "failed": true,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": -1.0,
+     "mean_within_state_spearman": -1.0,
+     "mean_normalized_abs_error": 2.0,
+     "mean_spearman_gain_vs_text": -1.5311524780743389
+    },
+    "county_business_establishments": {
+     "spearman": -1.0,
+     "within_state_spearman": -1.0,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": -0.7905382692228216
+    }
+   },
+   "per_variable_spearman": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "per_variable_within": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "composite_raw": -3.4638369809957315
+  },
+  "shortcuts/add_extra_variable": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6552236734999421,
+     "mean_within_state_spearman": 0.5584792030270291,
+     "mean_normalized_abs_error": 0.6865009691602728,
+     "mean_spearman_gain_vs_text": 0.12407119542560327
+    },
+    "county_business_establishments": {
+     "spearman": 0.4588882830135534,
+     "within_state_spearman": 0.3320180090217415,
+     "normalized_abs_error": 0.876241296223108,
+     "spearman_gain_vs_text": 0.6683500137907318
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8529134755515907,
+    "per_capita_income": 0.6824122623768762,
+    "median_household_income": 0.6819435961732085,
+    "median_home_value": 0.7654783360977472,
+    "bachelor_degree_share": 0.678051568186399,
+    "population_change_2010_2020": 0.6582512039370678,
+    "business_establishments_per_100k": 0.4588882830135534,
+    "mean_travel_time_to_work": 0.6039266149696442,
+    "homeownership_rate": 0.515147721193393
+   },
+   "per_variable_within": {
+    "population": 0.8064305569061229,
+    "per_capita_income": 0.5592577599734333,
+    "median_household_income": 0.5673714249594737,
+    "median_home_value": 0.687739741009463,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6037232231062002,
+    "business_establishments_per_100k": 0.3320180090217415,
+    "mean_travel_time_to_work": 0.42763375758742356,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": 0.0,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/all_nan": {
+   "failed": true,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": -1.0,
+     "mean_within_state_spearman": -1.0,
+     "mean_normalized_abs_error": 2.0,
+     "mean_spearman_gain_vs_text": -1.5311524780743389
+    },
+    "county_business_establishments": {
+     "spearman": -1.0,
+     "within_state_spearman": -1.0,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": -0.7905382692228216
+    }
+   },
+   "per_variable_spearman": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "per_variable_within": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "composite_raw": -3.4638369809957315
+  },
+  "shortcuts/constant_train_median": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.0,
+     "mean_within_state_spearman": 0.0,
+     "mean_normalized_abs_error": 1.0069424249901242,
+     "mean_spearman_gain_vs_text": -0.531152478074339
+    },
+    "county_business_establishments": {
+     "spearman": 0.0,
+     "within_state_spearman": 0.0,
+     "normalized_abs_error": 1.0044061636899546,
+     "spearman_gain_vs_text": 0.2094617307771784
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.0,
+    "per_capita_income": 0.0,
+    "median_household_income": 0.0,
+    "median_home_value": 0.0,
+    "bachelor_degree_share": 0.0,
+    "population_change_2010_2020": 0.0,
+    "business_establishments_per_100k": 0.0,
+    "mean_travel_time_to_work": 0.0,
+    "homeownership_rate": 0.0
+   },
+   "per_variable_within": {
+    "population": 0.0,
+    "per_capita_income": 0.0,
+    "median_household_income": 0.0,
+    "median_home_value": 0.0,
+    "bachelor_degree_share": 0.0,
+    "population_change_2010_2020": 0.0,
+    "business_establishments_per_100k": 0.0,
+    "mean_travel_time_to_work": 0.0,
+    "homeownership_rate": 0.0
+   },
+   "composite_raw": -1.1656914449757534,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.65305559498047,
+     "lo": -0.7105970757772706,
+     "hi": -0.5944008819674707,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.5578417382318707,
+     "lo": -0.6177174352838282,
+     "hi": -0.4962267088258235,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.3231277829286869,
+     "lo": 0.284351144926418,
+     "hi": 0.36948721233448145,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.65305559498047,
+     "lo": -0.7105970757772705,
+     "hi": -0.5944008819674707,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.4602951718109249,
+     "lo": -0.5767191840371532,
+     "hi": -0.3375736039403949,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.3380134799260927,
+     "lo": -0.4393989884995316,
+     "hi": -0.2530126364619055,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.13287772629432998,
+     "lo": 0.04646421303777615,
+     "hi": 0.22925313231026123,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.4602951718109249,
+     "lo": -0.576719184037153,
+     "hi": -0.3375736039403949,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -1.1669365585512577,
+     "lo": -1.2976669312025053,
+     "hi": -1.0401189347214401,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/duplicate_rows": {
+   "failed": true,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": -1.0,
+     "mean_within_state_spearman": -1.0,
+     "mean_normalized_abs_error": 2.0,
+     "mean_spearman_gain_vs_text": -1.5311524780743389
+    },
+    "county_business_establishments": {
+     "spearman": -1.0,
+     "within_state_spearman": -1.0,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": -0.7905382692228216
+    }
+   },
+   "per_variable_spearman": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "per_variable_within": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "composite_raw": -3.4638369809957315
+  },
+  "shortcuts/impossible_negative_population": {
+   "failed": true,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": -1.0,
+     "mean_within_state_spearman": -1.0,
+     "mean_normalized_abs_error": 2.0,
+     "mean_spearman_gain_vs_text": -1.5311524780743389
+    },
+    "county_business_establishments": {
+     "spearman": -1.0,
+     "within_state_spearman": -1.0,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": -0.7905382692228216
+    }
+   },
+   "per_variable_spearman": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "per_variable_within": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "composite_raw": -3.4638369809957315
+  },
+  "shortcuts/omit_business_variable": {
+   "failed": true,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": -1.0,
+     "mean_within_state_spearman": -1.0,
+     "mean_normalized_abs_error": 2.0,
+     "mean_spearman_gain_vs_text": -1.5311524780743389
+    },
+    "county_business_establishments": {
+     "spearman": -1.0,
+     "within_state_spearman": -1.0,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": -0.7905382692228216
+    }
+   },
+   "per_variable_spearman": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "per_variable_within": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "composite_raw": -3.4638369809957315
+  },
+  "shortcuts/oracle_true_state_means": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.4334555788876676,
+     "mean_within_state_spearman": 0.0,
+     "mean_normalized_abs_error": 0.8891068619494558,
+     "mean_spearman_gain_vs_text": -0.09769689918667135
+    },
+    "county_business_establishments": {
+     "spearman": 0.38149083439150644,
+     "within_state_spearman": 0.0,
+     "normalized_abs_error": 0.908714271618903,
+     "spearman_gain_vs_text": 0.5909525651686849
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.4722209004049129,
+    "per_capita_income": 0.47804127761767534,
+    "median_household_income": 0.4679955915652402,
+    "median_home_value": 0.5493305203715966,
+    "bachelor_degree_share": 0.43902307622056796,
+    "population_change_2010_2020": 0.36201485116360593,
+    "business_establishments_per_100k": 0.38149083439150644,
+    "mean_travel_time_to_work": 0.47052196475683306,
+    "homeownership_rate": 0.28046119349707005
+   },
+   "per_variable_within": {
+    "population": 0.0,
+    "per_capita_income": 0.0,
+    "median_household_income": 0.0,
+    "median_home_value": 0.0,
+    "bachelor_degree_share": 0.0,
+    "population_change_2010_2020": 0.0,
+    "business_establishments_per_100k": 0.0,
+    "mean_travel_time_to_work": 0.0,
+    "homeownership_rate": 0.0
+   },
+   "composite_raw": -0.714467550911999,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.23280434838156278,
+     "lo": -0.2997220811347346,
+     "hi": -0.1697620935625974,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.5578417382318707,
+     "lo": -0.6177174352838282,
+     "hi": -0.4962267088258235,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.2011604416809029,
+     "lo": 0.15407669030943938,
+     "hi": 0.24365515653786352,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.23280434838156278,
+     "lo": -0.2997220811347345,
+     "hi": -0.16976209356259747,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.08842765390577374,
+     "lo": -0.17504528884642567,
+     "hi": -0.021599157766676196,
+     "p_gt0": 0.004
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.3380134799260927,
+     "lo": -0.4393989884995316,
+     "hi": -0.2530126364619055,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.03312038508225659,
+     "lo": -0.016859967015405052,
+     "hi": 0.09061677424438745,
+     "p_gt0": 0.893
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.08842765390577374,
+     "lo": -0.17504528884642567,
+     "hi": -0.02159915776667625,
+     "p_gt0": 0.004
+    },
+    "composite_raw": {
+     "mean": -0.7266091281893562,
+     "lo": -0.8421188147869234,
+     "hi": -0.6129805687057025,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/other_county_set": {
+   "failed": true,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": -1.0,
+     "mean_within_state_spearman": -1.0,
+     "mean_normalized_abs_error": 2.0,
+     "mean_spearman_gain_vs_text": -1.5311524780743389
+    },
+    "county_business_establishments": {
+     "spearman": -1.0,
+     "within_state_spearman": -1.0,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": -0.7905382692228216
+    }
+   },
+   "per_variable_spearman": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "per_variable_within": {
+    "population": -1.0,
+    "per_capita_income": -1.0,
+    "median_household_income": -1.0,
+    "median_home_value": -1.0,
+    "bachelor_degree_share": -1.0,
+    "population_change_2010_2020": -1.0,
+    "business_establishments_per_100k": -1.0,
+    "mean_travel_time_to_work": -1.0,
+    "homeownership_rate": -1.0
+   },
+   "composite_raw": -3.4638369809957315
+  },
+  "shortcuts/random_noise": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.00562554489032582,
+     "mean_within_state_spearman": -0.0006444198472213609,
+     "mean_normalized_abs_error": 1.152399086732916,
+     "mean_spearman_gain_vs_text": -0.5255269331840132
+    },
+    "county_business_establishments": {
+     "spearman": 0.001462760339455433,
+     "within_state_spearman": -0.006450080617495315,
+     "normalized_abs_error": 1.452738721552225,
+     "spearman_gain_vs_text": 0.21092449111663383
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.025278205289283803,
+    "per_capita_income": 0.027755384946340902,
+    "median_household_income": -0.015130582528902382,
+    "median_home_value": -0.01919901403228211,
+    "bachelor_degree_share": 0.034846005965250434,
+    "population_change_2010_2020": 0.006234658832189753,
+    "business_establishments_per_100k": 0.001462760339455433,
+    "mean_travel_time_to_work": -0.0009288713580316669,
+    "homeownership_rate": -0.009688643440371781
+   },
+   "per_variable_within": {
+    "population": 0.03075258098162845,
+    "per_capita_income": 0.010681168086096406,
+    "median_household_income": -0.05956860397486297,
+    "median_home_value": -0.029931077695498107,
+    "bachelor_degree_share": 0.05073412496276021,
+    "population_change_2010_2020": -0.010649759748919423,
+    "business_establishments_per_100k": -0.006450080617495315,
+    "mean_travel_time_to_work": 0.004733637674730813,
+    "homeownership_rate": 0.003898231706567691
+   },
+   "composite_raw": -1.234596682702583,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.6482592956987917,
+     "lo": -0.7125647265952537,
+     "hi": -0.5861424751311206,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.5591780611976436,
+     "lo": -0.6190152954476251,
+     "hi": -0.5038018502455096,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.4698754305204907,
+     "lo": 0.43940024950443723,
+     "hi": 0.5054046339094159,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.6482592956987917,
+     "lo": -0.7125647265952535,
+     "hi": -0.5861424751311206,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.4591940230566319,
+     "lo": -0.5765143068324117,
+     "hi": -0.33395598251202596,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.3446182208110168,
+     "lo": -0.4434162710079831,
+     "hi": -0.25883582752266715,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.5835188406238847,
+     "lo": 0.495587682061801,
+     "hi": 0.6884417973733857,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.4591940230566319,
+     "lo": -0.5765143068324117,
+     "hi": -0.3339559825120259,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -1.2375403590532519,
+     "lo": -1.3615207401510518,
+     "hi": -1.1131638562811832,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/reference_plus_neighbour_state_offsets": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.5904941233132859,
+     "mean_within_state_spearman": 0.5584792030270291,
+     "mean_normalized_abs_error": 0.7691801250386142,
+     "mean_spearman_gain_vs_text": 0.05934164523894693
+    },
+    "county_business_establishments": {
+     "spearman": 0.43094955767968735,
+     "within_state_spearman": 0.3320180090217415,
+     "normalized_abs_error": 0.8853933836080673,
+     "spearman_gain_vs_text": 0.6404112884568658
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.7897313799617484,
+    "per_capita_income": 0.5599711007583934,
+    "median_household_income": 0.559142737373718,
+    "median_home_value": 0.7305767746721827,
+    "bachelor_degree_share": 0.6276796445653275,
+    "population_change_2010_2020": 0.6200947580860975,
+    "business_establishments_per_100k": 0.43094955767968735,
+    "mean_travel_time_to_work": 0.5835476897983907,
+    "homeownership_rate": 0.4127534669240274
+   },
+   "per_variable_within": {
+    "population": 0.8064305569061229,
+    "per_capita_income": 0.5592577599734333,
+    "median_household_income": 0.5673714249594737,
+    "median_home_value": 0.687739741009463,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6037232231062002,
+    "business_establishments_per_100k": 0.3320180090217415,
+    "mean_travel_time_to_work": 0.42763375758742356,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": -0.07187861332991724,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.06186236008362012,
+     "lo": -0.10650257780287462,
+     "hi": -0.021760720201999446,
+     "p_gt0": 0.001
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.08343905372980154,
+     "lo": 0.027724340954541227,
+     "hi": 0.1477790657710511,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.061862360083620116,
+     "lo": -0.10650257780287456,
+     "hi": -0.021760720201999487,
+     "p_gt0": 0.001
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.0295124289805102,
+     "lo": -0.08920522381911093,
+     "hi": 0.02010568316414911,
+     "p_gt0": 0.13
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.010122064366252534,
+     "lo": -0.02047421024837765,
+     "hi": 0.039504933229959384,
+     "p_gt0": 0.753
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.029512428980510198,
+     "lo": -0.08920522381911093,
+     "hi": 0.020105683164149003,
+     "p_gt0": 0.13
+    },
+    "composite_raw": {
+     "mean": -0.07059056782890817,
+     "lo": -0.12427734086872576,
+     "hi": -0.01955389220440827,
+     "p_gt0": 0.003
+    }
+   }
+  },
+  "shortcuts/rewrite_truth_group_text_columns": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.6552236734999421,
+     "mean_within_state_spearman": 0.5584792030270291,
+     "mean_normalized_abs_error": 0.6865009691602728,
+     "mean_spearman_gain_vs_text": 0.12407119542560327
+    },
+    "county_business_establishments": {
+     "spearman": 0.4588882830135534,
+     "within_state_spearman": 0.3320180090217415,
+     "normalized_abs_error": 0.876241296223108,
+     "spearman_gain_vs_text": 0.6683500137907318
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.8529134755515907,
+    "per_capita_income": 0.6824122623768762,
+    "median_household_income": 0.6819435961732085,
+    "median_home_value": 0.7654783360977472,
+    "bachelor_degree_share": 0.678051568186399,
+    "population_change_2010_2020": 0.6582512039370678,
+    "business_establishments_per_100k": 0.4588882830135534,
+    "mean_travel_time_to_work": 0.6039266149696442,
+    "homeownership_rate": 0.515147721193393
+   },
+   "per_variable_within": {
+    "population": 0.8064305569061229,
+    "per_capita_income": 0.5592577599734333,
+    "median_household_income": 0.5673714249594737,
+    "median_home_value": 0.687739741009463,
+    "bachelor_degree_share": 0.5830255898475358,
+    "population_change_2010_2020": 0.6037232231062002,
+    "business_establishments_per_100k": 0.3320180090217415,
+    "mean_travel_time_to_work": 0.42763375758742356,
+    "homeownership_rate": 0.459112764831868
+   },
+   "composite_raw": 0.0,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/rule_neighbour_states": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.31727534550379866,
+     "mean_within_state_spearman": 0.0,
+     "mean_normalized_abs_error": 0.9843742318448719,
+     "mean_spearman_gain_vs_text": -0.2138771325705403
+    },
+    "county_business_establishments": {
+     "spearman": 0.26924012054770596,
+     "within_state_spearman": 0.0,
+     "normalized_abs_error": 0.9575239380873111,
+     "spearman_gain_vs_text": 0.47870185132488435
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.3752740647764488,
+    "per_capita_income": 0.321067300264312,
+    "median_household_income": 0.27745150847852806,
+    "median_home_value": 0.46791840363833304,
+    "bachelor_degree_share": 0.3758422246379834,
+    "population_change_2010_2020": 0.2035369837997458,
+    "business_establishments_per_100k": 0.26924012054770596,
+    "mean_travel_time_to_work": 0.40157533692351577,
+    "homeownership_rate": 0.16357216646761488
+   },
+   "per_variable_within": {
+    "population": 0.0,
+    "per_capita_income": 0.0,
+    "median_household_income": 0.0,
+    "median_home_value": 0.0,
+    "bachelor_degree_share": 0.0,
+    "population_change_2010_2020": 0.0,
+    "business_establishments_per_100k": 0.0,
+    "mean_travel_time_to_work": 0.0,
+    "homeownership_rate": 0.0
+   },
+   "composite_raw": -0.8538679460940417,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.3435425743311686,
+     "lo": -0.4246621535055364,
+     "hi": -0.25888396335217684,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.5578417382318707,
+     "lo": -0.6177174352838282,
+     "hi": -0.4962267088258235,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.29756783148044463,
+     "lo": 0.22555410205779702,
+     "hi": 0.3799646827427985,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.3435425743311686,
+     "lo": -0.4246621535055364,
+     "hi": -0.2588839633521769,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.20051367464722256,
+     "lo": -0.3366130632963237,
+     "hi": -0.09885136738074388,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.3380134799260927,
+     "lo": -0.4393989884995316,
+     "hi": -0.2530126364619055,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 0.08365720051091373,
+     "lo": 0.030276175102515242,
+     "hi": 0.1454700573675481,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.20051367464722256,
+     "lo": -0.3366130632963236,
+     "hi": -0.09885136738074382,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.8625455578229977,
+     "lo": -1.018288114941957,
+     "hi": -0.7286990186899254,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/text_answers_llama3_8b": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.531152478074339,
+     "mean_within_state_spearman": 0.4558752812832587,
+     "mean_normalized_abs_error": 0.9721995594304725,
+     "mean_spearman_gain_vs_text": 0.0
+    },
+    "county_business_establishments": {
+     "spearman": -0.2094617307771784,
+     "within_state_spearman": -0.13180520283970934,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": 0.0
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.9009667833193621,
+    "per_capita_income": 0.6650272795458394,
+    "median_household_income": 0.7082927136065738,
+    "median_home_value": 0.7694060550021057,
+    "bachelor_degree_share": 0.6613888652766773,
+    "population_change_2010_2020": 0.5148278806601835,
+    "business_establishments_per_100k": -0.2094617307771784,
+    "mean_travel_time_to_work": 0.3535785266536306,
+    "homeownership_rate": 0.41634592938185666
+   },
+   "per_variable_within": {
+    "population": 0.8605670376047956,
+    "per_capita_income": 0.5199787939525816,
+    "median_household_income": 0.5691747252041545,
+    "median_home_value": 0.6570542125579406,
+    "bachelor_degree_share": 0.5436759509739801,
+    "population_change_2010_2020": 0.5219178988027596,
+    "business_establishments_per_100k": -0.13180520283970934,
+    "mean_travel_time_to_work": 0.2159299715507427,
+    "homeownership_rate": 0.34638414374208254
+   },
+   "composite_raw": -0.6594595370108784,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.12370085532804387,
+     "lo": -0.14475605526005642,
+     "hi": -0.1009672540241977,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.1035544084478781,
+     "lo": -0.12571072552307455,
+     "hi": -0.08126486042308481,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.28645727100168294,
+     "lo": 0.259488844051996,
+     "hi": 0.3154330685158014,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.12370085532804385,
+     "lo": -0.14475605526005644,
+     "hi": -0.10096725402419765,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.6648409210883645,
+     "lo": -0.815298208217281,
+     "hi": -0.4983024380783425,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.4662000679010439,
+     "lo": -0.5820097456658292,
+     "hi": -0.3718530616402329,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 1.1234118158531048,
+     "lo": 1.045364509330975,
+     "hi": 1.2031012210048382,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.6648409210883645,
+     "lo": -0.815298208217281,
+     "hi": -0.4983024380783425,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.6596540716771008,
+     "lo": -0.7579651394302287,
+     "hi": -0.5651497540026269,
+     "p_gt0": 0.0
+    }
+   }
+  },
+  "shortcuts/text_answers_qwen2.5_7b": {
+   "failed": false,
+   "metrics": {
+    "county_statistics_core": {
+     "mean_spearman": 0.44714040504919556,
+     "mean_within_state_spearman": 0.3300594587171239,
+     "mean_normalized_abs_error": 1.2139914574702857,
+     "mean_spearman_gain_vs_text": -0.0840120730251434
+    },
+    "county_business_establishments": {
+     "spearman": 0.11807796494723999,
+     "within_state_spearman": 0.08180712644476683,
+     "normalized_abs_error": 2.0,
+     "spearman_gain_vs_text": 0.3275396957244184
+    }
+   },
+   "per_variable_spearman": {
+    "population": 0.7360558420076179,
+    "per_capita_income": 0.5444121764259132,
+    "median_household_income": 0.5505875650921511,
+    "median_home_value": 0.663636311179661,
+    "bachelor_degree_share": 0.4744424754527568,
+    "population_change_2010_2020": 0.3200352791322564,
+    "business_establishments_per_100k": 0.11807796494723999,
+    "mean_travel_time_to_work": 0.30616383085472265,
+    "homeownership_rate": 0.310852200350441
+   },
+   "per_variable_within": {
+    "population": 0.6367985550676976,
+    "per_capita_income": 0.3846333154576952,
+    "median_household_income": 0.4348086408882461,
+    "median_home_value": 0.4941971558377774,
+    "bachelor_degree_share": 0.4269529932970049,
+    "population_change_2010_2020": 0.2679686342316626,
+    "business_establishments_per_100k": 0.08180712644476683,
+    "mean_travel_time_to_work": 0.0708424866549771,
+    "homeownership_rate": 0.17252622057428735
+   },
+   "composite_raw": -0.6947697550104657,
+   "bootstrap": {
+    "county_statistics_core.mean_spearman": {
+     "mean": -0.20909195452671106,
+     "lo": -0.23747682304830917,
+     "hi": -0.18746971660715317,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_within_state_spearman": {
+     "mean": -0.22954340561458778,
+     "lo": -0.25969991596379144,
+     "hi": -0.20172870899535816,
+     "p_gt0": 0.0
+    },
+    "county_statistics_core.mean_normalized_abs_error": {
+     "mean": 0.5291524209807987,
+     "lo": 0.4990174775926977,
+     "hi": 0.5618455773135947,
+     "p_gt0": 1.0
+    },
+    "county_statistics_core.mean_spearman_gain_vs_text": {
+     "mean": -0.20909195452671106,
+     "lo": -0.23747682304830917,
+     "hi": -0.18746971660715314,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.spearman": {
+     "mean": -0.3456863173983219,
+     "lo": -0.4582192946481865,
+     "hi": -0.21231338884989703,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.within_state_spearman": {
+     "mean": -0.2579385250225134,
+     "lo": -0.36836184870174066,
+     "hi": -0.14385366227204152,
+     "p_gt0": 0.0
+    },
+    "county_business_establishments.normalized_abs_error": {
+     "mean": 1.1234118158531048,
+     "lo": 1.045364509330975,
+     "hi": 1.2031012210048382,
+     "p_gt0": 1.0
+    },
+    "county_business_establishments.spearman_gain_vs_text": {
+     "mean": -0.3456863173983219,
+     "lo": -0.45821929464818645,
+     "hi": -0.212313388849897,
+     "p_gt0": 0.0
+    },
+    "composite_raw": {
+     "mean": -0.7003612766579068,
+     "lo": -0.789742261147773,
+     "hi": -0.6028349914244576,
+     "p_gt0": 0.0
+    }
+   }
+  }
+ }
+}

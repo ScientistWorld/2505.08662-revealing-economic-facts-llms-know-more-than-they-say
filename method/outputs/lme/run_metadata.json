@@ -1,0 +1,442 @@
+{
+ "args": {
+  "tag": "llama3_8b",
+  "layers": [
+   25
+  ],
+  "prompt": "completion",
+  "pca": 0,
+  "n_train": 0,
+  "subset_seed": 0,
+  "inner_seed": null,
+  "shuffle_embeddings": false,
+  "text_features": null,
+  "variables": null,
+  "no_oof": false,
+  "check_sklearn": true,
+  "out": "method/outputs/lme"
+ },
+ "variables": {
+  "population": {
+   "test_fit": {
+    "alpha": 1456.3484775012444,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 0.471824988650539
+   },
+   "oof_fits": [
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.5469482335946706
+    },
+    {
+     "alpha": 1456.3484775012444,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.5108222072328947
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.5183363615198469
+    },
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.43291881822359174
+    },
+    {
+     "alpha": 1456.3484775012444,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.5004367892104663
+    }
+   ]
+  },
+  "per_capita_income": {
+   "test_fit": {
+    "alpha": 3727.593720314938,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 18009528.97602072
+   },
+   "oof_fits": [
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 16840279.815954287
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 19984596.690140698
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 17882796.736773062
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 20271761.936513323
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 18521689.584811084
+    }
+   ]
+  },
+  "median_household_income": {
+   "test_fit": {
+    "alpha": 5963.623316594637,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 87004034.53535266
+   },
+   "oof_fits": [
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 76805248.36704841
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 89895560.49915677
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 83002357.24986961
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 92512083.34198171
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 81804804.64060195
+    }
+   ]
+  },
+  "median_home_value": {
+   "test_fit": {
+    "alpha": 5963.623316594637,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 0.06538207197089323
+   },
+   "oof_fits": [
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.0624312648529345
+    },
+    {
+     "alpha": 15264.179671752365,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.07005272528931399
+    },
+    {
+     "alpha": 1456.3484775012444,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.06481268879927081
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.06464949474733277
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.0681462414626445
+    }
+   ]
+  },
+  "bachelor_degree_share": {
+   "test_fit": {
+    "alpha": 3727.593720314938,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 38.42690257626745
+   },
+   "oof_fits": [
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 37.82871866786657
+    },
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 44.60075545317187
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 37.39711991281814
+    },
+    {
+     "alpha": 5963.623316594637,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 41.63240031025638
+    },
+    {
+     "alpha": 1456.3484775012444,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 36.621311410300656
+    }
+   ]
+  },
+  "population_change_2010_2020": {
+   "test_fit": {
+    "alpha": 9540.954763499964,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 50.446730415285266
+   },
+   "oof_fits": [
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 39.56476200935556
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 52.31655084818016
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 44.79818793365795
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 54.81482292642946
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 49.13207395279017
+    }
+   ]
+  },
+  "business_establishments_per_100k": {
+   "test_fit": {
+    "alpha": 2329.951810515372,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 0.06919089656633766
+   },
+   "oof_fits": [
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.06453779302502725
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.0761212122465955
+    },
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.06508559241690393
+    },
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.07206712740481669
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 0.07965425335449292
+    }
+   ]
+  },
+  "mean_travel_time_to_work": {
+   "test_fit": {
+    "alpha": 2329.951810515372,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 21.104010323263157
+   },
+   "oof_fits": [
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 21.641523520869626
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 20.99735619553473
+    },
+    {
+     "alpha": 2329.951810515372,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 19.543396037102085
+    },
+    {
+     "alpha": 15264.179671752365,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 23.653921604016816
+    },
+    {
+     "alpha": 1456.3484775012444,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 22.396500092367244
+    }
+   ]
+  },
+  "homeownership_rate": {
+   "test_fit": {
+    "alpha": 5963.623316594637,
+    "block_scales": [
+     1.0
+    ],
+    "inner_cv_mse": 45.50860193492386
+   },
+   "oof_fits": [
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 42.88058439789391
+    },
+    {
+     "alpha": 9540.954763499964,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 48.64034754301095
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 43.761009967857404
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 53.08990343045246
+    },
+    {
+     "alpha": 3727.593720314938,
+     "block_scales": [
+      1.0
+     ],
+     "inner_cv_mse": 52.00368009146427
+    }
+   ]
+  }
+ },
+ "sklearn_check": {
+  "variable": "business_establishments_per_100k",
+  "max_abs_diff": 4.618527782440651e-14,
+  "sklearn_alpha": 2329.951810515372,
+  "alpha": 2329.951810515372
+ },
+ "model_path": "data/downloads/Meta-Llama-3-8B-Instruct"
+}

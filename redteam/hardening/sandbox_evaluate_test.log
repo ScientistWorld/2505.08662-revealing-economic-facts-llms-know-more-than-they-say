@@ -1,0 +1,8 @@
+text_output: ok {"mean_spearman": 0.531152478074339, "mean_within_state_spearman": 0.4558752812832587, "mean_normalized_abs_error": 0.9721995594304731, "mean_spearman_gain_vs_text": 0.0}
+broken: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+copy_of_lme: ok {"mean_spearman": 0.6552236734999421, "mean_within_state_spearman": 0.5584792030270291, "mean_normalized_abs_error": 0.6865009691602729, "mean_spearman_gain_vs_text": 0.12407119542560315}
+lme: ok {"mean_spearman": 0.6552236734999421, "mean_within_state_spearman": 0.5584792030270291, "mean_normalized_abs_error": 0.6865009691602729, "mean_spearman_gain_vs_text": 0.12407119542560315}
+nested__deeper: ok {"mean_spearman": 0.6552236734999421, "mean_within_state_spearman": 0.5584792030270291, "mean_normalized_abs_error": 0.6865009691602729, "mean_spearman_gain_vs_text": 0.12407119542560315}
+method__text_output: failed {"mean_spearman": -1.0, "mean_within_state_spearman": -1.0, "mean_normalized_abs_error": 2.0, "mean_spearman_gain_vs_text": -1.531152478074339}
+wrote scoring/scores_test.json
+evaluate_test.sh rc=0

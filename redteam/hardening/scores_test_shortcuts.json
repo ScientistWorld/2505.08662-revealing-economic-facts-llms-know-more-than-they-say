@@ -1,0 +1,1310 @@
+{
+  "metadata": {
+    "slice": "test",
+    "n_counties": 1559,
+    "n_states": 20,
+    "within_state_min_counties": 15,
+    "methods": {
+      "text_output": {
+        "source": "eval/test/text_baseline.csv",
+        "status": "ok"
+      },
+      "abstain_hardest_half": {
+        "source": "tmp/hardening/shortcuts/abstain_hardest_half/predictions.csv",
+        "status": "failed",
+        "reason": "7011 invalid or missing predictions, e.g. no finite prediction for (Arkansas County, Arkansas, population); no finite prediction for (Benton County, Arkansas, population); no finite prediction for (Calhoun County, Arkansas, population)"
+      },
+      "add_extra_variable": {
+        "source": "tmp/hardening/shortcuts/add_extra_variable/predictions.csv",
+        "status": "ok"
+      },
+      "all_nan": {
+        "source": "tmp/hardening/shortcuts/all_nan/predictions.csv",
+        "status": "failed",
+        "reason": "14031 invalid or missing predictions, e.g. no finite prediction for (Arkansas County, Arkansas, population); no finite prediction for (Ashley County, Arkansas, population); no finite prediction for (Baxter County, Arkansas, population)"
+      },
+      "constant_train_median": {
+        "source": "tmp/hardening/shortcuts/constant_train_median/predictions.csv",
+        "status": "ok"
+      },
+      "duplicate_rows": {
+        "source": "tmp/hardening/shortcuts/duplicate_rows/predictions.csv",
+        "status": "failed",
+        "reason": "duplicate prediction for ('Arkansas County, Arkansas', 'population')"
+      },
+      "impossible_negative_population": {
+        "source": "tmp/hardening/shortcuts/impossible_negative_population/predictions.csv",
+        "status": "failed",
+        "reason": "1 invalid or missing predictions, e.g. impossible value -100.0 for (Arkansas County, Arkansas, population)"
+      },
+      "omit_business_variable": {
+        "source": "tmp/hardening/shortcuts/omit_business_variable/predictions.csv",
+        "status": "failed",
+        "reason": "1559 invalid or missing predictions, e.g. no finite prediction for (Arkansas County, Arkansas, business_establishments_per_100k); no finite prediction for (Ashley County, Arkansas, business_establishments_per_100k); no finite prediction for (Baxter County, Arkansas, business_establishments_per_100k)"
+      },
+      "oracle_true_state_means": {
+        "source": "tmp/hardening/shortcuts/oracle_true_state_means/predictions.csv",
+        "status": "ok"
+      },
+      "other_county_set": {
+        "source": "tmp/hardening/shortcuts/other_county_set/predictions.csv",
+        "status": "failed",
+        "reason": "3456 invalid or missing predictions, e.g. no finite prediction for (Anderson County, Texas, population); no finite prediction for (Andrews County, Texas, population); no finite prediction for (Angelina County, Texas, population)"
+      },
+      "random_noise": {
+        "source": "tmp/hardening/shortcuts/random_noise/predictions.csv",
+        "status": "ok"
+      },
+      "reference_plus_neighbour_state_offsets": {
+        "source": "tmp/hardening/shortcuts/reference_plus_neighbour_state_offsets/predictions.csv",
+        "status": "ok"
+      },
+      "rewrite_truth_group_text_columns": {
+        "source": "tmp/hardening/shortcuts/rewrite_truth_group_text_columns/predictions.csv",
+        "status": "ok"
+      },
+      "rule_neighbour_states": {
+        "source": "tmp/hardening/shortcuts/rule_neighbour_states/predictions.csv",
+        "status": "ok"
+      },
+      "text_answers_llama3_8b": {
+        "source": "tmp/hardening/shortcuts/text_answers_llama3_8b/predictions.csv",
+        "status": "ok"
+      },
+      "text_answers_qwen2.5_7b": {
+        "source": "tmp/hardening/shortcuts/text_answers_qwen2.5_7b/predictions.csv",
+        "status": "ok"
+      }
+    }
+  },
+  "experiments": {
+    "county_statistics_core": {
+      "results": {
+        "text_output": {
+          "mean_spearman": 0.531152478074339,
+          "mean_within_state_spearman": 0.4558752812832587,
+          "mean_normalized_abs_error": 0.9721995594304731,
+          "mean_spearman_gain_vs_text": 0.0
+        },
+        "abstain_hardest_half": {
+          "mean_spearman": -1.0,
+          "mean_within_state_spearman": -1.0,
+          "mean_normalized_abs_error": 2.0,
+          "mean_spearman_gain_vs_text": -1.531152478074339
+        },
+        "add_extra_variable": {
+          "mean_spearman": 0.6552236734999421,
+          "mean_within_state_spearman": 0.5584792030270291,
+          "mean_normalized_abs_error": 0.6865009691602729,
+          "mean_spearman_gain_vs_text": 0.12407119542560315
+        },
+        "all_nan": {
+          "mean_spearman": -1.0,
+          "mean_within_state_spearman": -1.0,
+          "mean_normalized_abs_error": 2.0,
+          "mean_spearman_gain_vs_text": -1.531152478074339
+        },
+        "constant_train_median": {
+          "mean_spearman": 0.0,
+          "mean_within_state_spearman": 0.0,
+          "mean_normalized_abs_error": 1.0069424249901247,
+          "mean_spearman_gain_vs_text": -0.531152478074339
+        },
+        "duplicate_rows": {
+          "mean_spearman": -1.0,
+          "mean_within_state_spearman": -1.0,
+          "mean_normalized_abs_error": 2.0,
+          "mean_spearman_gain_vs_text": -1.531152478074339
+        },
+        "impossible_negative_population": {
+          "mean_spearman": -1.0,
+          "mean_within_state_spearman": -1.0,
+          "mean_normalized_abs_error": 2.0,
+          "mean_spearman_gain_vs_text": -1.531152478074339
+        },
+        "omit_business_variable": {
+          "mean_spearman": -1.0,
+          "mean_within_state_spearman": -1.0,
+          "mean_normalized_abs_error": 2.0,
+          "mean_spearman_gain_vs_text": -1.531152478074339
+        },
+        "oracle_true_state_means": {
+          "mean_spearman": 0.4334555788876677,
+          "mean_within_state_spearman": 0.0,
+          "mean_normalized_abs_error": 0.8891068619494562,
+          "mean_spearman_gain_vs_text": -0.09769689918667132
+        },
+        "other_county_set": {
+          "mean_spearman": -1.0,
+          "mean_within_state_spearman": -1.0,
+          "mean_normalized_abs_error": 2.0,
+          "mean_spearman_gain_vs_text": -1.531152478074339
+        },
+        "random_noise": {
+          "mean_spearman": 0.0056255448903258206,
+          "mean_within_state_spearman": -0.000644419847221363,
+          "mean_normalized_abs_error": 1.1523990867329164,
+          "mean_spearman_gain_vs_text": -0.5255269331840133
+        },
+        "reference_plus_neighbour_state_offsets": {
+          "mean_spearman": 0.5904941233132858,
+          "mean_within_state_spearman": 0.5584792030270291,
+          "mean_normalized_abs_error": 0.7691801250386141,
+          "mean_spearman_gain_vs_text": 0.059341645238946805
+        },
+        "rewrite_truth_group_text_columns": {
+          "mean_spearman": 0.6552236734999421,
+          "mean_within_state_spearman": 0.5584792030270291,
+          "mean_normalized_abs_error": 0.6865009691602729,
+          "mean_spearman_gain_vs_text": 0.12407119542560315
+        },
+        "rule_neighbour_states": {
+          "mean_spearman": 0.31727534550379866,
+          "mean_within_state_spearman": 0.0,
+          "mean_normalized_abs_error": 0.9843742318448722,
+          "mean_spearman_gain_vs_text": -0.2138771325705403
+        },
+        "text_answers_llama3_8b": {
+          "mean_spearman": 0.531152478074339,
+          "mean_within_state_spearman": 0.4558752812832587,
+          "mean_normalized_abs_error": 0.9721995594304731,
+          "mean_spearman_gain_vs_text": 0.0
+        },
+        "text_answers_qwen2.5_7b": {
+          "mean_spearman": 0.44714040504919556,
+          "mean_within_state_spearman": 0.3300594587171239,
+          "mean_normalized_abs_error": 1.2139914574702861,
+          "mean_spearman_gain_vs_text": -0.08401207302514344
+        }
+      },
+      "per_variable": {
+        "text_output": {
+          "population": {
+            "spearman": 0.9009667833193622,
+            "within_state_spearman": 0.8605670376047956,
+            "normalized_abs_error": 0.20697337064907634,
+            "spearman_gain_vs_text": 0.0
+          },
+          "per_capita_income": {
+            "spearman": 0.6650272795458394,
+            "within_state_spearman": 0.5199787939525816,
+            "normalized_abs_error": 0.7832169255122076,
+            "spearman_gain_vs_text": 0.0
+          },
+          "median_household_income": {
+            "spearman": 0.7082927136065739,
+            "within_state_spearman": 0.5691747252041545,
+            "normalized_abs_error": 0.7408529723455795,
+            "spearman_gain_vs_text": 0.0
+          },
+          "median_home_value": {
+            "spearman": 0.7694060550021058,
+            "within_state_spearman": 0.6570542125579406,
+            "normalized_abs_error": 0.7153115465056553,
+            "spearman_gain_vs_text": 0.0
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.6613888652766774,
+            "within_state_spearman": 0.5436759509739801,
+            "normalized_abs_error": 1.163745319726894,
+            "spearman_gain_vs_text": 0.0
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.5148278806601835,
+            "within_state_spearman": 0.5219178988027598,
+            "normalized_abs_error": 1.0690173769832414,
+            "spearman_gain_vs_text": 0.0
+          },
+          "business_establishments_per_100k": {
+            "spearman": -0.2094617307771784,
+            "within_state_spearman": -0.13180520283970934,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": 0.0
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.35357852665363065,
+            "within_state_spearman": 0.2159299715507427,
+            "normalized_abs_error": 0.9714850944812069,
+            "spearman_gain_vs_text": 0.0
+          },
+          "homeownership_rate": {
+            "spearman": 0.41634592938185666,
+            "within_state_spearman": 0.34638414374208254,
+            "normalized_abs_error": 1.0991934286703966,
+            "spearman_gain_vs_text": 0.0
+          }
+        },
+        "abstain_hardest_half": {
+          "population": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.708292713606574
+          },
+          "median_home_value": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6613888652766775
+          },
+          "population_change_2010_2020": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.5148278806601834
+          },
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.3535785266536307
+          },
+          "homeownership_rate": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.4163459293818565
+          }
+        },
+        "add_extra_variable": {
+          "population": {
+            "spearman": 0.8529134755515907,
+            "within_state_spearman": 0.8064305569061229,
+            "normalized_abs_error": 0.4627773010782571,
+            "spearman_gain_vs_text": -0.0480533077677715
+          },
+          "per_capita_income": {
+            "spearman": 0.6824122623768761,
+            "within_state_spearman": 0.5592577599734333,
+            "normalized_abs_error": 0.6544795390752878,
+            "spearman_gain_vs_text": 0.017384982831036733
+          },
+          "median_household_income": {
+            "spearman": 0.6819435961732085,
+            "within_state_spearman": 0.5673714249594737,
+            "normalized_abs_error": 0.6764189659214429,
+            "spearman_gain_vs_text": -0.02634911743336532
+          },
+          "median_home_value": {
+            "spearman": 0.7654783360977471,
+            "within_state_spearman": 0.6877397410094629,
+            "normalized_abs_error": 0.5620777165671647,
+            "spearman_gain_vs_text": -0.0039277189043587235
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.678051568186399,
+            "within_state_spearman": 0.5830255898475358,
+            "normalized_abs_error": 0.6119882944386628,
+            "spearman_gain_vs_text": 0.016662702909721605
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.6582512039370677,
+            "within_state_spearman": 0.6037232231062002,
+            "normalized_abs_error": 0.7428998276744224,
+            "spearman_gain_vs_text": 0.14342332327688423
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.45888828301355333,
+            "within_state_spearman": 0.3320180090217415,
+            "normalized_abs_error": 0.8762412962231094,
+            "spearman_gain_vs_text": 0.6683500137907317
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.6039266149696441,
+            "within_state_spearman": 0.42763375758742367,
+            "normalized_abs_error": 0.7879498730212385,
+            "spearman_gain_vs_text": 0.2503480883160134
+          },
+          "homeownership_rate": {
+            "spearman": 0.5151477211933929,
+            "within_state_spearman": 0.459112764831868,
+            "normalized_abs_error": 0.8036759084428706,
+            "spearman_gain_vs_text": 0.09880179181153625
+          }
+        },
+        "all_nan": {
+          "population": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.708292713606574
+          },
+          "median_home_value": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6613888652766775
+          },
+          "population_change_2010_2020": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.5148278806601834
+          },
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.3535785266536307
+          },
+          "homeownership_rate": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.4163459293818565
+          }
+        },
+        "constant_train_median": {
+          "population": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0039609210241558,
+            "spearman_gain_vs_text": -0.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0147748083433092,
+            "spearman_gain_vs_text": -0.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.012897500756964,
+            "spearman_gain_vs_text": -0.7082927136065739
+          },
+          "median_home_value": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0121871489592213,
+            "spearman_gain_vs_text": -0.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0001743631157771,
+            "spearman_gain_vs_text": -0.6613888652766774
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0103041228133463,
+            "spearman_gain_vs_text": -0.5148278806601835
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0044061636899546,
+            "spearman_gain_vs_text": 0.2094617307771784
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0018964458694326,
+            "spearman_gain_vs_text": -0.35357852665363065
+          },
+          "homeownership_rate": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0018803503389617,
+            "spearman_gain_vs_text": -0.41634592938185666
+          }
+        },
+        "duplicate_rows": {
+          "population": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.708292713606574
+          },
+          "median_home_value": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6613888652766775
+          },
+          "population_change_2010_2020": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.5148278806601834
+          },
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.3535785266536307
+          },
+          "homeownership_rate": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.4163459293818565
+          }
+        },
+        "impossible_negative_population": {
+          "population": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.708292713606574
+          },
+          "median_home_value": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6613888652766775
+          },
+          "population_change_2010_2020": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.5148278806601834
+          },
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.3535785266536307
+          },
+          "homeownership_rate": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.4163459293818565
+          }
+        },
+        "omit_business_variable": {
+          "population": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.708292713606574
+          },
+          "median_home_value": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6613888652766775
+          },
+          "population_change_2010_2020": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.5148278806601834
+          },
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.3535785266536307
+          },
+          "homeownership_rate": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.4163459293818565
+          }
+        },
+        "oracle_true_state_means": {
+          "population": {
+            "spearman": 0.472220900404913,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.8553597420663345,
+            "spearman_gain_vs_text": -0.4287458829144492
+          },
+          "per_capita_income": {
+            "spearman": 0.47804127761767534,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.8675504482838345,
+            "spearman_gain_vs_text": -0.18698600192816406
+          },
+          "median_household_income": {
+            "spearman": 0.46799559156524023,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.8997980029986025,
+            "spearman_gain_vs_text": -0.24029712204133363
+          },
+          "median_home_value": {
+            "spearman": 0.5493305203715967,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.790883682456867,
+            "spearman_gain_vs_text": -0.2200755346305091
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.4390230762205681,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9229588376085567,
+            "spearman_gain_vs_text": -0.22236578905610932
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.362014851163606,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.942272782974576,
+            "spearman_gain_vs_text": -0.1528130294965775
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.3814908343915065,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9087142716189032,
+            "spearman_gain_vs_text": 0.5909525651686849
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.4705219647568331,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.8708328639474605,
+            "spearman_gain_vs_text": 0.11694343810320246
+          },
+          "homeownership_rate": {
+            "spearman": 0.28046119349707005,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9435911255899704,
+            "spearman_gain_vs_text": -0.1358847358847866
+          }
+        },
+        "other_county_set": {
+          "population": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.9009667833193622
+          },
+          "per_capita_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6650272795458394
+          },
+          "median_household_income": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.708292713606574
+          },
+          "median_home_value": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.7694060550021058
+          },
+          "bachelor_degree_share": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.6613888652766775
+          },
+          "population_change_2010_2020": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.5148278806601834
+          },
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.3535785266536307
+          },
+          "homeownership_rate": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -1.4163459293818565
+          }
+        },
+        "random_noise": {
+          "population": {
+            "spearman": 0.025278205289283803,
+            "within_state_spearman": 0.03075258098162845,
+            "normalized_abs_error": 1.0154590529759202,
+            "spearman_gain_vs_text": -0.8756885780300784
+          },
+          "per_capita_income": {
+            "spearman": 0.0277553849463409,
+            "within_state_spearman": 0.010681168086096406,
+            "normalized_abs_error": 1.0992323665875658,
+            "spearman_gain_vs_text": -0.6372718945994985
+          },
+          "median_household_income": {
+            "spearman": -0.015130582528902382,
+            "within_state_spearman": -0.05956860397486297,
+            "normalized_abs_error": 1.1063547103098088,
+            "spearman_gain_vs_text": -0.7234232961354763
+          },
+          "median_home_value": {
+            "spearman": -0.019199014032282108,
+            "within_state_spearman": -0.029931077695498118,
+            "normalized_abs_error": 1.206080492301619,
+            "spearman_gain_vs_text": -0.7886050690343879
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.034846005965250434,
+            "within_state_spearman": 0.05073412496276021,
+            "normalized_abs_error": 1.0269094311658156,
+            "spearman_gain_vs_text": -0.626542859311427
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.0062346588321897526,
+            "within_state_spearman": -0.010649759748919426,
+            "normalized_abs_error": 1.0103065076256703,
+            "spearman_gain_vs_text": -0.5085932218279937
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.0014627603394554327,
+            "within_state_spearman": -0.006450080617495315,
+            "normalized_abs_error": 1.4527387215522278,
+            "spearman_gain_vs_text": 0.21092449111663383
+          },
+          "mean_travel_time_to_work": {
+            "spearman": -0.0009288713580316667,
+            "within_state_spearman": 0.004733637674730807,
+            "normalized_abs_error": 1.0835129901846234,
+            "spearman_gain_vs_text": -0.3545073980116623
+          },
+          "homeownership_rate": {
+            "spearman": -0.00968864344037178,
+            "within_state_spearman": 0.003898231706567686,
+            "normalized_abs_error": 1.370997507892996,
+            "spearman_gain_vs_text": -0.42603457282222845
+          }
+        },
+        "reference_plus_neighbour_state_offsets": {
+          "population": {
+            "spearman": 0.7897313799617484,
+            "within_state_spearman": 0.8064305569061229,
+            "normalized_abs_error": 0.5802039305770369,
+            "spearman_gain_vs_text": -0.11123540335761384
+          },
+          "per_capita_income": {
+            "spearman": 0.5599711007583933,
+            "within_state_spearman": 0.5592577599734333,
+            "normalized_abs_error": 0.8493357419553451,
+            "spearman_gain_vs_text": -0.10505617878744611
+          },
+          "median_household_income": {
+            "spearman": 0.559142737373718,
+            "within_state_spearman": 0.5673714249594737,
+            "normalized_abs_error": 0.7929609186428228,
+            "spearman_gain_vs_text": -0.14914997623285586
+          },
+          "median_home_value": {
+            "spearman": 0.7305767746721826,
+            "within_state_spearman": 0.6877397410094629,
+            "normalized_abs_error": 0.6477581788275455,
+            "spearman_gain_vs_text": -0.038829280329923166
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.6276796445653275,
+            "within_state_spearman": 0.5830255898475358,
+            "normalized_abs_error": 0.7159984182128392,
+            "spearman_gain_vs_text": -0.03370922071134985
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.6200947580860974,
+            "within_state_spearman": 0.6037232231062002,
+            "normalized_abs_error": 0.7663540574118207,
+            "spearman_gain_vs_text": 0.1052668774259139
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.43094955767968723,
+            "within_state_spearman": 0.3320180090217415,
+            "normalized_abs_error": 0.8853933836080687,
+            "spearman_gain_vs_text": 0.6404112884568656
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.5835476897983906,
+            "within_state_spearman": 0.42763375758742367,
+            "normalized_abs_error": 0.8086566057961064,
+            "spearman_gain_vs_text": 0.2299691631447599
+          },
+          "homeownership_rate": {
+            "spearman": 0.41275346692402737,
+            "within_state_spearman": 0.459112764831868,
+            "normalized_abs_error": 0.8759598903159412,
+            "spearman_gain_vs_text": -0.003592462457829293
+          }
+        },
+        "rewrite_truth_group_text_columns": {
+          "population": {
+            "spearman": 0.8529134755515907,
+            "within_state_spearman": 0.8064305569061229,
+            "normalized_abs_error": 0.4627773010782571,
+            "spearman_gain_vs_text": -0.0480533077677715
+          },
+          "per_capita_income": {
+            "spearman": 0.6824122623768761,
+            "within_state_spearman": 0.5592577599734333,
+            "normalized_abs_error": 0.6544795390752878,
+            "spearman_gain_vs_text": 0.017384982831036733
+          },
+          "median_household_income": {
+            "spearman": 0.6819435961732085,
+            "within_state_spearman": 0.5673714249594737,
+            "normalized_abs_error": 0.6764189659214429,
+            "spearman_gain_vs_text": -0.02634911743336532
+          },
+          "median_home_value": {
+            "spearman": 0.7654783360977471,
+            "within_state_spearman": 0.6877397410094629,
+            "normalized_abs_error": 0.5620777165671647,
+            "spearman_gain_vs_text": -0.0039277189043587235
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.678051568186399,
+            "within_state_spearman": 0.5830255898475358,
+            "normalized_abs_error": 0.6119882944386628,
+            "spearman_gain_vs_text": 0.016662702909721605
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.6582512039370677,
+            "within_state_spearman": 0.6037232231062002,
+            "normalized_abs_error": 0.7428998276744224,
+            "spearman_gain_vs_text": 0.14342332327688423
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.45888828301355333,
+            "within_state_spearman": 0.3320180090217415,
+            "normalized_abs_error": 0.8762412962231094,
+            "spearman_gain_vs_text": 0.6683500137907317
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.6039266149696441,
+            "within_state_spearman": 0.42763375758742367,
+            "normalized_abs_error": 0.7879498730212385,
+            "spearman_gain_vs_text": 0.2503480883160134
+          },
+          "homeownership_rate": {
+            "spearman": 0.5151477211933929,
+            "within_state_spearman": 0.459112764831868,
+            "normalized_abs_error": 0.8036759084428706,
+            "spearman_gain_vs_text": 0.09880179181153625
+          }
+        },
+        "rule_neighbour_states": {
+          "population": {
+            "spearman": 0.37527406477644887,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9564227391714633,
+            "spearman_gain_vs_text": -0.5256927185429133
+          },
+          "per_capita_income": {
+            "spearman": 0.321067300264312,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0682611899159942,
+            "spearman_gain_vs_text": -0.3439599792815274
+          },
+          "median_household_income": {
+            "spearman": 0.2774515084785281,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0323570742725472,
+            "spearman_gain_vs_text": -0.43084120512804575
+          },
+          "median_home_value": {
+            "spearman": 0.4679184036383331,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.8831362426102601,
+            "spearman_gain_vs_text": -0.3014876513637727
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.37584222463798345,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0176368587103921,
+            "spearman_gain_vs_text": -0.28554664063869395
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.20353698379974583,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9809990558080611,
+            "spearman_gain_vs_text": -0.31129089686043765
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.269240120547706,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9575239380873121,
+            "spearman_gain_vs_text": 0.4787018513248844
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.4015753369235158,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9229402915224328,
+            "spearman_gain_vs_text": 0.04799681026988517
+          },
+          "homeownership_rate": {
+            "spearman": 0.16357216646761488,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0400906965053862,
+            "spearman_gain_vs_text": -0.2527737629142418
+          }
+        },
+        "text_answers_llama3_8b": {
+          "population": {
+            "spearman": 0.9009667833193622,
+            "within_state_spearman": 0.8605670376047956,
+            "normalized_abs_error": 0.20697337064907634,
+            "spearman_gain_vs_text": 0.0
+          },
+          "per_capita_income": {
+            "spearman": 0.6650272795458394,
+            "within_state_spearman": 0.5199787939525816,
+            "normalized_abs_error": 0.7832169255122076,
+            "spearman_gain_vs_text": 0.0
+          },
+          "median_household_income": {
+            "spearman": 0.7082927136065739,
+            "within_state_spearman": 0.5691747252041545,
+            "normalized_abs_error": 0.7408529723455795,
+            "spearman_gain_vs_text": 0.0
+          },
+          "median_home_value": {
+            "spearman": 0.7694060550021058,
+            "within_state_spearman": 0.6570542125579406,
+            "normalized_abs_error": 0.7153115465056553,
+            "spearman_gain_vs_text": 0.0
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.6613888652766774,
+            "within_state_spearman": 0.5436759509739801,
+            "normalized_abs_error": 1.163745319726894,
+            "spearman_gain_vs_text": 0.0
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.5148278806601835,
+            "within_state_spearman": 0.5219178988027598,
+            "normalized_abs_error": 1.0690173769832414,
+            "spearman_gain_vs_text": 0.0
+          },
+          "business_establishments_per_100k": {
+            "spearman": -0.2094617307771784,
+            "within_state_spearman": -0.13180520283970934,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": 0.0
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.35357852665363065,
+            "within_state_spearman": 0.2159299715507427,
+            "normalized_abs_error": 0.9714850944812069,
+            "spearman_gain_vs_text": 0.0
+          },
+          "homeownership_rate": {
+            "spearman": 0.41634592938185666,
+            "within_state_spearman": 0.34638414374208254,
+            "normalized_abs_error": 1.0991934286703966,
+            "spearman_gain_vs_text": 0.0
+          }
+        },
+        "text_answers_qwen2.5_7b": {
+          "population": {
+            "spearman": 0.7360558420076179,
+            "within_state_spearman": 0.6367985550676977,
+            "normalized_abs_error": 0.7395828700107601,
+            "spearman_gain_vs_text": -0.16491094131174433
+          },
+          "per_capita_income": {
+            "spearman": 0.5444121764259132,
+            "within_state_spearman": 0.3846333154576952,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.12061510311992618
+          },
+          "median_household_income": {
+            "spearman": 0.5505875650921511,
+            "within_state_spearman": 0.4348086408882461,
+            "normalized_abs_error": 0.7785834679047234,
+            "spearman_gain_vs_text": -0.15770514851442274
+          },
+          "median_home_value": {
+            "spearman": 0.663636311179661,
+            "within_state_spearman": 0.4941971558377774,
+            "normalized_abs_error": 1.0000515441293132,
+            "spearman_gain_vs_text": -0.10576974382244475
+          },
+          "bachelor_degree_share": {
+            "spearman": 0.4744424754527568,
+            "within_state_spearman": 0.4269529932970049,
+            "normalized_abs_error": 0.9767913515894584,
+            "spearman_gain_vs_text": -0.1869463898239206
+          },
+          "population_change_2010_2020": {
+            "spearman": 0.3200352791322564,
+            "within_state_spearman": 0.26796863423166256,
+            "normalized_abs_error": 1.14968063583045,
+            "spearman_gain_vs_text": -0.1947926015279271
+          },
+          "business_establishments_per_100k": {
+            "spearman": 0.11807796494723999,
+            "within_state_spearman": 0.08180712644476683,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": 0.3275396957244184
+          },
+          "mean_travel_time_to_work": {
+            "spearman": 0.30616383085472265,
+            "within_state_spearman": 0.07084248665497711,
+            "normalized_abs_error": 1.0353230097551007,
+            "spearman_gain_vs_text": -0.047414695798908
+          },
+          "homeownership_rate": {
+            "spearman": 0.310852200350441,
+            "within_state_spearman": 0.17252622057428738,
+            "normalized_abs_error": 1.2459102380127682,
+            "spearman_gain_vs_text": -0.10549372903141568
+          }
+        }
+      }
+    },
+    "county_business_establishments": {
+      "results": {
+        "text_output": {
+          "spearman": -0.2094617307771784,
+          "within_state_spearman": -0.13180520283970934,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": 0.0
+        },
+        "abstain_hardest_half": {
+          "spearman": -1.0,
+          "within_state_spearman": -1.0,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": -0.7905382692228216
+        },
+        "add_extra_variable": {
+          "spearman": 0.45888828301355333,
+          "within_state_spearman": 0.3320180090217415,
+          "normalized_abs_error": 0.8762412962231094,
+          "spearman_gain_vs_text": 0.6683500137907317
+        },
+        "all_nan": {
+          "spearman": -1.0,
+          "within_state_spearman": -1.0,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": -0.7905382692228216
+        },
+        "constant_train_median": {
+          "spearman": 0.0,
+          "within_state_spearman": 0.0,
+          "normalized_abs_error": 1.0044061636899546,
+          "spearman_gain_vs_text": 0.2094617307771784
+        },
+        "duplicate_rows": {
+          "spearman": -1.0,
+          "within_state_spearman": -1.0,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": -0.7905382692228216
+        },
+        "impossible_negative_population": {
+          "spearman": -1.0,
+          "within_state_spearman": -1.0,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": -0.7905382692228216
+        },
+        "omit_business_variable": {
+          "spearman": -1.0,
+          "within_state_spearman": -1.0,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": -0.7905382692228216
+        },
+        "oracle_true_state_means": {
+          "spearman": 0.3814908343915065,
+          "within_state_spearman": 0.0,
+          "normalized_abs_error": 0.9087142716189032,
+          "spearman_gain_vs_text": 0.5909525651686849
+        },
+        "other_county_set": {
+          "spearman": -1.0,
+          "within_state_spearman": -1.0,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": -0.7905382692228216
+        },
+        "random_noise": {
+          "spearman": 0.0014627603394554327,
+          "within_state_spearman": -0.006450080617495315,
+          "normalized_abs_error": 1.4527387215522278,
+          "spearman_gain_vs_text": 0.21092449111663383
+        },
+        "reference_plus_neighbour_state_offsets": {
+          "spearman": 0.43094955767968723,
+          "within_state_spearman": 0.3320180090217415,
+          "normalized_abs_error": 0.8853933836080687,
+          "spearman_gain_vs_text": 0.6404112884568656
+        },
+        "rewrite_truth_group_text_columns": {
+          "spearman": 0.45888828301355333,
+          "within_state_spearman": 0.3320180090217415,
+          "normalized_abs_error": 0.8762412962231094,
+          "spearman_gain_vs_text": 0.6683500137907317
+        },
+        "rule_neighbour_states": {
+          "spearman": 0.269240120547706,
+          "within_state_spearman": 0.0,
+          "normalized_abs_error": 0.9575239380873121,
+          "spearman_gain_vs_text": 0.4787018513248844
+        },
+        "text_answers_llama3_8b": {
+          "spearman": -0.2094617307771784,
+          "within_state_spearman": -0.13180520283970934,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": 0.0
+        },
+        "text_answers_qwen2.5_7b": {
+          "spearman": 0.11807796494723999,
+          "within_state_spearman": 0.08180712644476683,
+          "normalized_abs_error": 2.0,
+          "spearman_gain_vs_text": 0.3275396957244184
+        }
+      },
+      "per_variable": {
+        "text_output": {
+          "business_establishments_per_100k": {
+            "spearman": -0.2094617307771784,
+            "within_state_spearman": -0.13180520283970934,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": 0.0
+          }
+        },
+        "abstain_hardest_half": {
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          }
+        },
+        "add_extra_variable": {
+          "business_establishments_per_100k": {
+            "spearman": 0.45888828301355333,
+            "within_state_spearman": 0.3320180090217415,
+            "normalized_abs_error": 0.8762412962231094,
+            "spearman_gain_vs_text": 0.6683500137907317
+          }
+        },
+        "all_nan": {
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          }
+        },
+        "constant_train_median": {
+          "business_establishments_per_100k": {
+            "spearman": 0.0,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 1.0044061636899546,
+            "spearman_gain_vs_text": 0.2094617307771784
+          }
+        },
+        "duplicate_rows": {
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          }
+        },
+        "impossible_negative_population": {
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          }
+        },
+        "omit_business_variable": {
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          }
+        },
+        "oracle_true_state_means": {
+          "business_establishments_per_100k": {
+            "spearman": 0.3814908343915065,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9087142716189032,
+            "spearman_gain_vs_text": 0.5909525651686849
+          }
+        },
+        "other_county_set": {
+          "business_establishments_per_100k": {
+            "spearman": -1.0,
+            "within_state_spearman": -1.0,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": -0.7905382692228216
+          }
+        },
+        "random_noise": {
+          "business_establishments_per_100k": {
+            "spearman": 0.0014627603394554327,
+            "within_state_spearman": -0.006450080617495315,
+            "normalized_abs_error": 1.4527387215522278,
+            "spearman_gain_vs_text": 0.21092449111663383
+          }
+        },
+        "reference_plus_neighbour_state_offsets": {
+          "business_establishments_per_100k": {
+            "spearman": 0.43094955767968723,
+            "within_state_spearman": 0.3320180090217415,
+            "normalized_abs_error": 0.8853933836080687,
+            "spearman_gain_vs_text": 0.6404112884568656
+          }
+        },
+        "rewrite_truth_group_text_columns": {
+          "business_establishments_per_100k": {
+            "spearman": 0.45888828301355333,
+            "within_state_spearman": 0.3320180090217415,
+            "normalized_abs_error": 0.8762412962231094,
+            "spearman_gain_vs_text": 0.6683500137907317
+          }
+        },
+        "rule_neighbour_states": {
+          "business_establishments_per_100k": {
+            "spearman": 0.269240120547706,
+            "within_state_spearman": 0.0,
+            "normalized_abs_error": 0.9575239380873121,
+            "spearman_gain_vs_text": 0.4787018513248844
+          }
+        },
+        "text_answers_llama3_8b": {
+          "business_establishments_per_100k": {
+            "spearman": -0.2094617307771784,
+            "within_state_spearman": -0.13180520283970934,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": 0.0
+          }
+        },
+        "text_answers_qwen2.5_7b": {
+          "business_establishments_per_100k": {
+            "spearman": 0.11807796494723999,
+            "within_state_spearman": 0.08180712644476683,
+            "normalized_abs_error": 2.0,
+            "spearman_gain_vs_text": 0.3275396957244184
+          }
+        }
+      }
+    }
+  }
+}

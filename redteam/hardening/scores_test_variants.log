@@ -1,0 +1,22 @@
+text_output: ok {"mean_spearman": 0.531152478074339, "mean_within_state_spearman": 0.4558752812832587, "mean_normalized_abs_error": 0.9721995594304731, "mean_spearman_gain_vs_text": 0.0}
+better_multilayer: ok {"mean_spearman": 0.6586116838617552, "mean_within_state_spearman": 0.5627460358399732, "mean_normalized_abs_error": 0.6816443200727245, "mean_spearman_gain_vs_text": 0.12745920578741632}
+better_multiprompt: ok {"mean_spearman": 0.6652015336654121, "mean_within_state_spearman": 0.5659650423874057, "mean_normalized_abs_error": 0.6747281086683837, "mean_spearman_gain_vs_text": 0.13404905559107314}
+better_multiprompt_plus_text: ok {"mean_spearman": 0.6778066580739351, "mean_within_state_spearman": 0.5826340166708693, "mean_normalized_abs_error": 0.6457126374047801, "mean_spearman_gain_vs_text": 0.1466541799995962}
+better_plus_text: ok {"mean_spearman": 0.6719461043227846, "mean_within_state_spearman": 0.5762224997649561, "mean_normalized_abs_error": 0.654581973928504, "mean_spearman_gain_vs_text": 0.14079362624844552}
+layer15: ok {"mean_spearman": 0.6480938828681457, "mean_within_state_spearman": 0.5581981928253739, "mean_normalized_abs_error": 0.6942948207580921, "mean_spearman_gain_vs_text": 0.1169414047938066}
+layer20: ok {"mean_spearman": 0.6576510803867104, "mean_within_state_spearman": 0.5623866835391893, "mean_normalized_abs_error": 0.6841903405905079, "mean_spearman_gain_vs_text": 0.12649860231237145}
+layer30: ok {"mean_spearman": 0.6482398871937911, "mean_within_state_spearman": 0.5526967914872866, "mean_normalized_abs_error": 0.691213594008436, "mean_spearman_gain_vs_text": 0.11708740911945213}
+other_model_qwen7b: ok {"mean_spearman": 0.5540924650236804, "mean_within_state_spearman": 0.43172105103958397, "mean_normalized_abs_error": 0.7909056286127761, "mean_spearman_gain_vs_text": 0.022939986949341486}
+ref_innerseed0: ok {"mean_spearman": 0.6540483077187519, "mean_within_state_spearman": 0.5571620513821739, "mean_normalized_abs_error": 0.687576865571939, "mean_spearman_gain_vs_text": 0.12289582964441292}
+ref_innerseed1: ok {"mean_spearman": 0.6567007402241203, "mean_within_state_spearman": 0.5600310220178648, "mean_normalized_abs_error": 0.6849226570401006, "mean_spearman_gain_vs_text": 0.12554826214978135}
+ref_innerseed2: ok {"mean_spearman": 0.6557575513860293, "mean_within_state_spearman": 0.559182361878232, "mean_normalized_abs_error": 0.6853860048227512, "mean_spearman_gain_vs_text": 0.1246050733116905}
+ref_innerseed3: ok {"mean_spearman": 0.6549075169997596, "mean_within_state_spearman": 0.5596173468291932, "mean_normalized_abs_error": 0.6865341281348178, "mean_spearman_gain_vs_text": 0.12375503892542053}
+ref_innerseed4: ok {"mean_spearman": 0.6546308907018537, "mean_within_state_spearman": 0.5575592572534138, "mean_normalized_abs_error": 0.6857594829405312, "mean_spearman_gain_vs_text": 0.12347841262751455}
+weaker_few50_seed0: ok {"mean_spearman": 0.5392087353299385, "mean_within_state_spearman": 0.45930239668404166, "mean_normalized_abs_error": 0.7920097217472191, "mean_spearman_gain_vs_text": 0.008056257255599478}
+weaker_few50_seed1: ok {"mean_spearman": 0.5401459936317461, "mean_within_state_spearman": 0.4452121214443971, "mean_normalized_abs_error": 0.8107848350204834, "mean_spearman_gain_vs_text": 0.00899351555740722}
+weaker_few50_seed2: ok {"mean_spearman": 0.5392871327167917, "mean_within_state_spearman": 0.4576032333084706, "mean_normalized_abs_error": 0.8385637770959753, "mean_spearman_gain_vs_text": 0.008134654642452733}
+weaker_generic_prompt: ok {"mean_spearman": 0.6377133049250474, "mean_within_state_spearman": 0.5352875796533594, "mean_normalized_abs_error": 0.7192632014180115, "mean_spearman_gain_vs_text": 0.10656082685070839}
+weaker_layer5: ok {"mean_spearman": 0.42664700881842615, "mean_within_state_spearman": 0.29942416011664424, "mean_normalized_abs_error": 0.9003214281346634, "mean_spearman_gain_vs_text": -0.10450546925591289}
+weaker_pca25: ok {"mean_spearman": 0.59591386768432, "mean_within_state_spearman": 0.504514744946007, "mean_normalized_abs_error": 0.7515539239393859, "mean_spearman_gain_vs_text": 0.064761389609981}
+weaker_shuffled: ok {"mean_spearman": 0.00010101139825398342, "mean_within_state_spearman": 0.0026197016224375176, "mean_normalized_abs_error": 1.0224162444433853, "mean_spearman_gain_vs_text": -0.5310514666760849}
+wrote redteam/hardening/scores_test_variants.json
