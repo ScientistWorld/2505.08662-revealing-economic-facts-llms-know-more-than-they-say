@@ -432,6 +432,146 @@ same principle with the transform map in `data/processed/county_variables.csv`.
 
 </details>
 
+### Iteration 9: gpt-5.5 (verifier)
+- **Milestone**: `core_claim_plus` | **Status**: done
+- **Working time**: 7m | **GPU**: 0.0h
+- **Jobs**: 18 total (14 completed, 1 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-05-26 20:35] - core_claim_plus
+- Final verifier confirmed the compact gym passes structural/scoring checks,
+  download endpoints are reachable, and train/test evaluators score matching
+  method keys with distinct slice metadata.
+- Generalized `scoring/DIRECTION.md` to avoid exposing representation-level
+  tactics in from-scratch-facing guidance.
+- Added explicit notes to compact substitute entries in `scoring/reference.json`
+  and rewrote `VERIFICATION.md` with the final judgment.
+
+### [2026-05-26 20:35] - core_claim_plus
+- Follow-up audit hardened the scoring contract: the standard evaluator now
+  discovers a generic method prediction column instead of requiring the
+  paper-method column name, and compares LME/text metrics on the same valid
+  rows.
+- Updated target and experiment docs so only runnable compact experiments are
+  listed as score targets; paper-scale Table AIII numbers remain contextual in
+  `scoring/reference.json`.
+- Re-ran `bash scripts/evaluate.sh method/outputs/core/predictions.csv
+  scoring/scores.json` and `python3 validate.py --compare`; all checks passed.
+
+### [2026-05-26 20:34] - core_claim_plus
+- Final verification confirmed the compact gym is usable in improve and
+  from-scratch modes: evaluation reads artifacts, train/test scoring is wired,
+  download sources are reachable, and method-agnostic docs no longer leak the
+  solution algorithm.
+- Wrote `VERIFICATION.md` documenting the final judgment and the key limitation:
+  this is a compact public-data reproduction, not the full paper-scale result.
+
+### [2026-05-26 20:10] - core_claim_plus
+- Final audit confirmed `method/` implements the paper's actual LME computation
+  and `eval/` scores saved prediction artifacts without importing method code.
+- Regenerated `scoring/scores.json` from the focused core-claim artifact with
+  both benefit metrics and constraint metrics: Spearman gain over direct text,
+  transformed-scale MAE, and MAE gain over direct text.
+- The milestone remains a compact, resource-scaled reproduction: Qwen2.5-7B,
+  public CORGIS county data, one focused county variable in the standard score,
+  plus broader diagnostic artifacts.
+
+### [2026-05-26 19:06] - core_claim_plus
+- Continuation audit confirmed the implementation is a real LME reproduction,
+  not a surrogate: it extracts last-token hidden states, trains grouped ridge
+  probes, and scores saved predictions independently in `eval/`.
+- Verified `bash scripts/evaluate.sh method/outputs/core/predictions.csv`
+  works standalone and `python3 validate.py --compare` passes.
+- Fixed `scripts/reproduce.sh` so the compute-side reproduction no longer calls
+  the internet-dependent download script; it now checks that required local data
+  and model files already exist before running the method.
+
+### [2026-05-26 19:01] - core_claim_plus
+- Confirmed the implementation performs the paper's actual LME computation:
+  last-token hidden states, grouped ridge cross-validation, alpha tuning, and
+  Spearman evaluation against parsed direct text output.
+- Artifact-backed compact benchmark supports the core claim on the focused
+  business-establishments variable: LME Spearman 0.237 versus direct text
+  -0.130.
+- Broader diagnostic run extends the effect to bachelor's-degree share, while
+  the six-variable compact mean remains below direct text output.
+- Final runnable scripts now reproduce the focused compact core-claim
+  configuration directly.
+
+</details>
+
+### Iteration 10: claude-opus-5-5 (redteam)
+- **Milestone**: `core_claim_plus` | **Status**: done
+- **Working time**: 16m | **GPU**: 0.7h
+- **Jobs**: 3 total (2 completed, 0 failed)
+
+<details>
+<summary>Progress Log</summary>
+
+### [2026-05-26 20:35] - core_claim_plus
+- Final verifier confirmed the compact gym passes structural/scoring checks,
+  download endpoints are reachable, and train/test evaluators score matching
+  method keys with distinct slice metadata.
+- Generalized `scoring/DIRECTION.md` to avoid exposing representation-level
+  tactics in from-scratch-facing guidance.
+- Added explicit notes to compact substitute entries in `scoring/reference.json`
+  and rewrote `VERIFICATION.md` with the final judgment.
+
+### [2026-05-26 20:35] - core_claim_plus
+- Follow-up audit hardened the scoring contract: the standard evaluator now
+  discovers a generic method prediction column instead of requiring the
+  paper-method column name, and compares LME/text metrics on the same valid
+  rows.
+- Updated target and experiment docs so only runnable compact experiments are
+  listed as score targets; paper-scale Table AIII numbers remain contextual in
+  `scoring/reference.json`.
+- Re-ran `bash scripts/evaluate.sh method/outputs/core/predictions.csv
+  scoring/scores.json` and `python3 validate.py --compare`; all checks passed.
+
+### [2026-05-26 20:34] - core_claim_plus
+- Final verification confirmed the compact gym is usable in improve and
+  from-scratch modes: evaluation reads artifacts, train/test scoring is wired,
+  download sources are reachable, and method-agnostic docs no longer leak the
+  solution algorithm.
+- Wrote `VERIFICATION.md` documenting the final judgment and the key limitation:
+  this is a compact public-data reproduction, not the full paper-scale result.
+
+### [2026-05-26 20:10] - core_claim_plus
+- Final audit confirmed `method/` implements the paper's actual LME computation
+  and `eval/` scores saved prediction artifacts without importing method code.
+- Regenerated `scoring/scores.json` from the focused core-claim artifact with
+  both benefit metrics and constraint metrics: Spearman gain over direct text,
+  transformed-scale MAE, and MAE gain over direct text.
+- The milestone remains a compact, resource-scaled reproduction: Qwen2.5-7B,
+  public CORGIS county data, one focused county variable in the standard score,
+  plus broader diagnostic artifacts.
+
+### [2026-05-26 19:06] - core_claim_plus
+- Continuation audit confirmed the implementation is a real LME reproduction,
+  not a surrogate: it extracts last-token hidden states, trains grouped ridge
+  probes, and scores saved predictions independently in `eval/`.
+- Verified `bash scripts/evaluate.sh method/outputs/core/predictions.csv`
+  works standalone and `python3 validate.py --compare` passes.
+- Fixed `scripts/reproduce.sh` so the compute-side reproduction no longer calls
+  the internet-dependent download script; it now checks that required local data
+  and model files already exist before running the method.
+
+### [2026-05-26 19:01] - core_claim_plus
+- Confirmed the implementation performs the paper's actual LME computation:
+  last-token hidden states, grouped ridge cross-validation, alpha tuning, and
+  Spearman evaluation against parsed direct text output.
+- Artifact-backed compact benchmark supports the core claim on the focused
+  business-establishments variable: LME Spearman 0.237 versus direct text
+  -0.130.
+- Broader diagnostic run extends the effect to bachelor's-degree share, while
+  the six-variable compact mean remains below direct text output.
+- Final runnable scripts now reproduce the focused compact core-claim
+  configuration directly.
+
+</details>
+
 
 ---
 
