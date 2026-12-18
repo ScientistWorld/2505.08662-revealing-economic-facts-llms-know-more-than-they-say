@@ -1,293 +1,287 @@
 #!/usr/bin/env python3
-"""Train-slice evaluator for county-statistics prediction artifacts.
+"""Visible-slice evaluator: the states whose labels are published in data/.
 
-This file is intentionally self-contained and does not import from method/ or
-eval/test/. It reads pre-generated prediction CSV files and computes the same
-scientific quantities as the compact county benchmark on a visible half of the
-state groups.
+Same artifact contract and metrics as the hidden test, applied to the counties
+of the visible-label states. A method should predict these counties
+out-of-fold (each county from a model that did not see its state), otherwise
+this slice overstates what the method does on held-out states.
+
+Artifact contract: CSV method/outputs/<name>/predictions.csv with columns
+    entity, variable, prediction
+one row per (county, variable), prediction in the variable's natural units
+(see data/processed/county_variables.csv). Extra rows and columns are ignored.
+
+A method fails if any county lacks a finite prediction for any variable, if a
+key appears twice, or if a log-scale variable gets a value <= 0. A failed
+method receives the worst value of every metric in every experiment.
+
+Standard library only; runs with no arguments.
 """
 
 from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import math
 from pathlib import Path
 
-SLICE_NAME = "train"
-SPLIT_SEED = "county-statistics-train-test-v1330"
-BUSINESS_VARIABLE = "business_establishments_per_100k"
+SLICE = "train"
+HERE = Path(__file__).resolve().parent
+WS = HERE.parents[1]
+LABELS = WS / "data/processed/county_train.csv"
+TEXT_BASELINE = HERE / "text_baseline.csv"
+TEXT_METHOD = "text_output"
+
+TRANSFORMS = {
+    "population": "log",
+    "per_capita_income": "none",
+    "median_household_income": "none",
+    "median_home_value": "log",
+    "bachelor_degree_share": "none",
+    "population_change_2010_2020": "none",
+    "business_establishments_per_100k": "log",
+    "mean_travel_time_to_work": "none",
+    "homeownership_rate": "none",
+}
+BUSINESS = "business_establishments_per_100k"
+EXPERIMENTS = {
+    "county_statistics_core": {
+        "variables": list(TRANSFORMS),
+        "names": {
+            "spearman": "mean_spearman",
+            "within_state_spearman": "mean_within_state_spearman",
+            "normalized_abs_error": "mean_normalized_abs_error",
+            "spearman_gain_vs_text": "mean_spearman_gain_vs_text",
+        },
+    },
+    "county_business_establishments": {
+        "variables": [BUSINESS],
+        "names": {
+            "spearman": "spearman",
+            "within_state_spearman": "within_state_spearman",
+            "normalized_abs_error": "normalized_abs_error",
+            "spearman_gain_vs_text": "spearman_gain_vs_text",
+        },
+    },
+}
+MIN_STATE_COUNTIES = 15  # within-state rank correlation only for states with at least this many counties
+NMAE_CAP = 2.0  # worst normalised absolute error (twice the error of the best constant)
+WORST_RHO = -1.0
 
 
-def stable_key(value: str) -> str:
-    return hashlib.sha256(f"{SPLIT_SEED}:{value}".encode("utf-8")).hexdigest()
+# ----------------------------------------------------------------------------- statistics
 
 
-def selected_groups(rows: list[dict[str, str]]) -> set[str]:
-    groups = sorted({row["group"] for row in rows}, key=stable_key)
-    midpoint = len(groups) // 2
-    return set(groups[:midpoint])
-
-
-def finite(value: float) -> bool:
-    return math.isfinite(value)
-
-
-def parse_float(value: str | None) -> float:
-    if value is None or value == "":
-        return math.nan
-    try:
-        return float(value)
-    except ValueError:
-        return math.nan
-
-
-def rankdata(values: list[float]) -> list[float]:
+def ranks(values: list[float]) -> list[float]:
     order = sorted(range(len(values)), key=lambda i: values[i])
-    ranks = [0.0] * len(values)
+    r = [0.0] * len(values)
     i = 0
     while i < len(order):
         j = i + 1
         while j < len(order) and values[order[j]] == values[order[i]]:
             j += 1
-        avg_rank = (i + 1 + j) / 2.0
         for k in range(i, j):
-            ranks[order[k]] = avg_rank
+            r[order[k]] = (i + 1 + j) / 2.0
         i = j
-    return ranks
-
-
-def pearson(a: list[float], b: list[float]) -> float:
-    n = len(a)
-    if n < 3:
-        return math.nan
-    mean_a = sum(a) / n
-    mean_b = sum(b) / n
-    da = [x - mean_a for x in a]
-    db = [x - mean_b for x in b]
-    denom_a = math.sqrt(sum(x * x for x in da))
-    denom_b = math.sqrt(sum(x * x for x in db))
-    if denom_a == 0.0 or denom_b == 0.0:
-        return math.nan
-    return sum(x * y for x, y in zip(da, db)) / (denom_a * denom_b)
+    return r
 
 
 def spearman(a: list[float], b: list[float]) -> float:
-    pairs = [(x, y) for x, y in zip(a, b) if finite(x) and finite(y)]
-    if len(pairs) < 3:
-        return math.nan
-    ax, bx = zip(*pairs)
-    return pearson(rankdata(list(ax)), rankdata(list(bx)))
+    """Rank correlation; 0 when either side has no spread (no ranking information)."""
+    if len(a) < 3:
+        return 0.0
+    ra, rb = ranks(a), ranks(b)
+    ma, mb = sum(ra) / len(ra), sum(rb) / len(rb)
+    da = [x - ma for x in ra]
+    db = [x - mb for x in rb]
+    na = math.sqrt(sum(x * x for x in da))
+    nb = math.sqrt(sum(x * x for x in db))
+    if na == 0.0 or nb == 0.0:
+        return 0.0
+    return max(-1.0, min(1.0, sum(x * y for x, y in zip(da, db)) / (na * nb)))
 
 
-def mean_absolute_error(a: list[float], b: list[float]) -> float:
-    errors = [abs(x - y) for x, y in zip(a, b) if finite(x) and finite(y)]
-    if not errors:
-        return math.nan
-    return sum(errors) / len(errors)
+def median(values: list[float]) -> float:
+    s = sorted(values)
+    n = len(s)
+    return s[n // 2] if n % 2 else 0.5 * (s[n // 2 - 1] + s[n // 2])
 
 
-def mean(values: list[float]) -> float:
-    finite_values = [value for value in values if finite(value)]
-    if not finite_values:
-        return math.nan
-    return sum(finite_values) / len(finite_values)
+def transform(value: float, kind: str) -> float:
+    return math.log(value) if kind == "log" else value
 
 
-def read_rows(path: Path) -> list[dict[str, str]]:
+# ----------------------------------------------------------------------------- data
+
+
+def read_rows(path: Path) -> list[dict]:
     with path.open(newline="") as f:
         return list(csv.DictReader(f))
 
 
-def discover_prediction_files(root: Path) -> list[Path]:
-    if root.is_file():
-        return [root]
-    if root.is_dir():
-        return sorted(root.glob("**/predictions.csv"))
+def load_truth() -> tuple[list[str], dict[str, str], dict[str, dict[str, float]]]:
+    rows = read_rows(LABELS)
+    entities = [r["entity"] for r in rows]
+    group = {r["entity"]: r["group"] for r in rows}
+    truth = {v: {r["entity"]: transform(float(r[v]), t) for r in rows} for v, t in TRANSFORMS.items()}
+    return entities, group, truth
+
+
+def to_float(value: str | None) -> float:
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return math.nan
+
+
+def load_predictions(path: Path, wanted: set[tuple[str, str]], column: str = "prediction") -> dict:
+    out: dict[tuple[str, str], float] = {}
+    with path.open(newline="") as f:
+        reader = csv.DictReader(f)
+        missing_cols = {"entity", "variable", column} - set(reader.fieldnames or [])
+        if missing_cols:
+            raise ValueError(f"missing columns {sorted(missing_cols)}")
+        for row in reader:
+            key = (row["entity"], row["variable"])
+            if key not in wanted:
+                continue
+            if key in out:
+                raise ValueError(f"duplicate prediction for {key}")
+            out[key] = to_float(row[column])
+    return out
+
+
+def validate(preds: dict, entities: list[str]) -> list[float] | str:
+    problems = []
+    for v, kind in TRANSFORMS.items():
+        for e in entities:
+            x = preds.get((e, v), math.nan)
+            if not math.isfinite(x):
+                problems.append(f"no finite prediction for ({e}, {v})")
+            elif kind == "log" and x <= 0:
+                problems.append(f"impossible value {x} for ({e}, {v})")
+            if len(problems) >= 3:
+                break
+    if problems:
+        n_bad = sum(
+            1
+            for v, kind in TRANSFORMS.items()
+            for e in entities
+            if not math.isfinite(preds.get((e, v), math.nan)) or (kind == "log" and preds.get((e, v), 1) <= 0)
+        )
+        return f"{n_bad} invalid or missing predictions, e.g. " + "; ".join(problems[:3])
     return []
 
 
-def method_name_for_path(path: Path, prediction_column: str | None = None) -> str:
-    if prediction_column and prediction_column.endswith("_prediction"):
-        return prediction_column.removesuffix("_prediction")
-    try:
-        rel_parent = path.parent.relative_to(Path("method/outputs"))
-        name = "__".join(rel_parent.parts)
-    except ValueError:
-        name = path.parent.name
-    return name or path.stem
+# ----------------------------------------------------------------------------- scoring
 
 
-def method_prediction_columns(rows: list[dict[str, str]]) -> list[str]:
-    if not rows:
-        return []
-    ignored = {
-        "text_prediction_raw",
-        "text_prediction_transformed",
-    }
-    columns = []
-    for column in rows[0].keys():
-        if column in ignored:
-            continue
-        if column.endswith("_prediction") or column == "prediction":
-            columns.append(column)
-    return columns
+def variable_metrics(pred: list[float], true: list[float], groups: list[str]) -> dict:
+    rho = spearman(pred, true)
+    by_state: dict[str, list[int]] = {}
+    for i, g in enumerate(groups):
+        by_state.setdefault(g, []).append(i)
+    num = den = 0
+    for idx in by_state.values():
+        if len(idx) >= MIN_STATE_COUNTIES:
+            num += len(idx) * spearman([pred[i] for i in idx], [true[i] for i in idx])
+            den += len(idx)
+    within = num / den if den else 0.0
+    med = median(true)
+    base = sum(abs(t - med) for t in true) / len(true)
+    err = sum(abs(p - t) for p, t in zip(pred, true)) / len(true)
+    nmae = min(NMAE_CAP, err / base) if base > 0 else NMAE_CAP
+    if not math.isfinite(nmae):
+        nmae = NMAE_CAP
+    return {"spearman": rho, "within_state_spearman": within, "normalized_abs_error": nmae}
 
 
-def score_prediction_file(path: Path) -> tuple[str, dict, dict | None]:
-    rows = read_rows(path)
-    if not rows:
-        raise ValueError(f"{path} contains no prediction rows")
-    required = {"variable", "group", "truth_transformed"}
-    missing = required.difference(rows[0].keys())
-    if missing:
-        raise ValueError(f"{path} is missing required columns: {sorted(missing)}")
-
-    groups = selected_groups(rows)
-    rows = [row for row in rows if row["group"] in groups]
-    if not rows:
-        raise ValueError(f"{path} has no rows in the {SLICE_NAME} split")
-
-    prediction_columns = method_prediction_columns(rows)
-    if not prediction_columns:
-        raise ValueError(f"{path} has no method prediction columns")
-    if len(prediction_columns) > 1:
-        raise ValueError(
-            f"{path} has multiple method prediction columns {prediction_columns}; "
-            "use one predictions.csv per method variant"
-        )
-    prediction_column = prediction_columns[0]
-    method_name = method_name_for_path(path, prediction_column)
-
-    by_variable: dict[str, list[dict[str, str]]] = {}
-    for row in rows:
-        by_variable.setdefault(row["variable"], []).append(row)
-
-    per_variable = {}
-    for variable, variable_rows in sorted(by_variable.items()):
-        truth = [parse_float(row.get("truth_transformed")) for row in variable_rows]
-        method_pred = [parse_float(row.get(prediction_column)) for row in variable_rows]
-        text_pred = [parse_float(row.get("text_prediction_transformed")) for row in variable_rows]
-        per_variable[variable] = {
-            "method_spearman": spearman(truth, method_pred),
-            "text_spearman": spearman(truth, text_pred),
-            "method_mean_abs_error": mean_absolute_error(truth, method_pred),
-            "text_mean_abs_error": mean_absolute_error(truth, text_pred),
-            "text_response_rate": sum(finite(value) for value in text_pred) / len(text_pred),
-            "n_rows": len(variable_rows),
+def score(preds: dict | None, entities, group, truth, text_rho: dict[str, float]) -> tuple[dict, dict]:
+    """(per-variable metrics, per-experiment results). preds=None means a failed run."""
+    per_var = {}
+    for v, kind in TRANSFORMS.items():
+        if preds is None:
+            m = {"spearman": WORST_RHO, "within_state_spearman": WORST_RHO, "normalized_abs_error": NMAE_CAP}
+        else:
+            m = variable_metrics(
+                [transform(preds[(e, v)], kind) for e in entities],
+                [truth[v][e] for e in entities],
+                [group[e] for e in entities],
+            )
+        m["spearman_gain_vs_text"] = m["spearman"] - text_rho.get(v, m["spearman"])
+        per_var[v] = m
+    results = {}
+    for exp, spec in EXPERIMENTS.items():
+        vs = spec["variables"]
+        results[exp] = {
+            spec["names"][k]: sum(per_var[v][k] for v in vs) / len(vs)
+            for k in ("spearman", "within_state_spearman", "normalized_abs_error", "spearman_gain_vs_text")
         }
-
-    method_values = [row["method_spearman"] for row in per_variable.values()]
-    text_values = [row["text_spearman"] for row in per_variable.values()]
-    method_errors = [row["method_mean_abs_error"] for row in per_variable.values()]
-    text_errors = [row["text_mean_abs_error"] for row in per_variable.values()]
-    response_rates = [row["text_response_rate"] for row in per_variable.values()]
-    core = {
-        "method": {
-            "mean_spearman": mean(method_values),
-            "spearman_gain_vs_text": mean(method_values) - mean(text_values),
-            "mean_abs_error": mean(method_errors),
-            "mae_gain_vs_text": mean(text_errors) - mean(method_errors),
-            "text_response_rate": mean(response_rates),
-        },
-        "text": {
-            "mean_spearman": mean(text_values),
-            "mean_abs_error": mean(text_errors),
-            "text_response_rate": mean(response_rates),
-        },
-        "per_variable": per_variable,
-    }
-
-    business = None
-    if BUSINESS_VARIABLE in per_variable:
-        row = per_variable[BUSINESS_VARIABLE]
-        business = {
-            "method": {
-                "spearman": row["method_spearman"],
-                "spearman_gain_vs_text": row["method_spearman"] - row["text_spearman"],
-                "mean_abs_error": row["method_mean_abs_error"],
-                "mae_gain_vs_text": row["text_mean_abs_error"] - row["method_mean_abs_error"],
-                "text_response_rate": row["text_response_rate"],
-            },
-            "text": {
-                "spearman": row["text_spearman"],
-                "mean_abs_error": row["text_mean_abs_error"],
-                "text_response_rate": row["text_response_rate"],
-            },
-        }
-    return method_name, core, business
+    return per_var, results
 
 
-def merge_scores(prediction_files: list[Path]) -> dict:
-    if not prediction_files:
-        raise ValueError("No predictions.csv files found to score")
-
-    scores = {
-        "metadata": {
-            "slice": SLICE_NAME,
-            "split_seed": SPLIT_SEED,
-            "split_rule": "deterministic 50/50 partition over state groups",
-            "prediction_sources": {},
-        },
-        "experiments": {
-            "compact_county_statistics_core": {
-                "results": {},
-                "per_variable": {},
-            }
-        },
-    }
-    business_results = {}
-
-    wrote_text_baseline = False
-    for path in prediction_files:
-        method_name, core, business = score_prediction_file(path)
-        if method_name in scores["experiments"]["compact_county_statistics_core"]["results"]:
-            raise ValueError(f"Duplicate method name discovered: {method_name}")
-        scores["metadata"]["prediction_sources"][method_name] = str(path)
-
-        core_exp = scores["experiments"]["compact_county_statistics_core"]
-        if not wrote_text_baseline:
-            core_exp["results"]["text_output"] = core["text"]
-            core_exp["per_variable"]["text_output"] = {
-                variable: {
-                    "text_spearman": values["text_spearman"],
-                    "text_mean_abs_error": values["text_mean_abs_error"],
-                    "text_response_rate": values["text_response_rate"],
-                    "n_rows": values["n_rows"],
-                }
-                for variable, values in core["per_variable"].items()
-            }
-        core_exp["results"][method_name] = core["method"]
-        core_exp["per_variable"][method_name] = core["per_variable"]
-
-        if business is not None:
-            if not wrote_text_baseline:
-                business_results["text_output"] = business["text"]
-            business_results[method_name] = business["method"]
-        wrote_text_baseline = True
-
-    if business_results:
-        scores["experiments"]["compact_county_business_establishments"] = {
-            "results": business_results
-        }
-    return scores
+def discover(root: Path) -> dict[str, Path]:
+    found = {}
+    if not root.is_dir():
+        return found
+    for path in sorted(root.glob("**/predictions.csv")):
+        rel = path.parent.relative_to(root)
+        name = "__".join(rel.parts) or root.name
+        if name == TEXT_METHOD:
+            name = f"method__{name}"
+        found[name] = path
+    return found
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--predictions", type=Path, default=Path("method/outputs"))
-    parser.add_argument("--output", type=Path, default=Path("scoring/scores_train.json"))
-    args = parser.parse_args()
+    p = argparse.ArgumentParser()
+    p.add_argument("--methods-root", type=Path, default=WS / "method/outputs")
+    p.add_argument("--output", type=Path, default=WS / "scoring/scores_train.json")
+    a = p.parse_args()
 
-    prediction_files = discover_prediction_files(args.predictions)
-    scores = merge_scores(prediction_files)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    with args.output.open("w") as f:
-        json.dump(scores, f, indent=2, allow_nan=True)
-        f.write("\n")
-    print(json.dumps(scores, indent=2, allow_nan=True))
+    entities, group, truth = load_truth()
+    wanted = {(e, v) for e in entities for v in TRANSFORMS}
+
+    text_preds = load_predictions(TEXT_BASELINE, wanted, column="text_prediction")
+    if validate(text_preds, entities):
+        raise SystemExit("eval/train/text_baseline.csv is incomplete")
+    text_per_var, _ = score(text_preds, entities, group, truth, {})
+    text_rho = {v: m["spearman"] for v, m in text_per_var.items()}
+
+    methods = {TEXT_METHOD: TEXT_BASELINE, **discover(a.methods_root)}
+    scores = {
+        "metadata": {
+            "slice": SLICE,
+            "n_counties": len(entities),
+            "n_states": len(set(group.values())),
+            "within_state_min_counties": MIN_STATE_COUNTIES,
+            "methods": {},
+        },
+        "experiments": {exp: {"results": {}, "per_variable": {}} for exp in EXPERIMENTS},
+    }
+    for name, path in methods.items():
+        status = {"source": str(path.relative_to(WS)) if path.is_relative_to(WS) else str(path)}
+        try:
+            preds = text_preds if name == TEXT_METHOD else load_predictions(path, wanted)
+            problem = validate(preds, entities)
+            if problem:
+                raise ValueError(problem)
+            status["status"] = "ok"
+        except Exception as exc:  # any unreadable or incomplete artifact is a failed run
+            preds = None
+            status["status"] = "failed"
+            status["reason"] = str(exc)[:500]
+        per_var, results = score(preds, entities, group, truth, text_rho)
+        for exp, spec in EXPERIMENTS.items():
+            scores["experiments"][exp]["results"][name] = results[exp]
+            scores["experiments"][exp]["per_variable"][name] = {v: per_var[v] for v in spec["variables"]}
+        scores["metadata"]["methods"][name] = status
+        print(f"{name}: {status['status']} " + json.dumps(results["county_statistics_core"]))
+
+    a.output.parent.mkdir(parents=True, exist_ok=True)
+    a.output.write_text(json.dumps(scores, indent=2, allow_nan=False) + "\n")
+    print(f"wrote {a.output}")
 
 
 if __name__ == "__main__":

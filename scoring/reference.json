@@ -1,111 +1,39 @@
 {
   "experiments": {
     "county_statistics_core": {
-      "description": "US county statistics, grouped cross-validation, mean Spearman correlation across the paper's nine US county variables from Table AIII.",
-      "reference_kind": "paper_reported",
-      "weight": 0.001,
+      "description": "Held-out US states: estimate nine county statistics for every county of 20 states whose labels are hidden, from a language model, using labels of the other 31 states for training. Mean over the nine variables.",
+      "reference_kind": "gym_reference_run",
+      "weight": 0.7,
       "primary_metric": "mean_spearman",
       "metrics": {
-        "mean_spearman": {"higher_is_better": true, "coefficient": 0.0, "description": "Mean rank correlation between predicted and observed county statistics across the paper-reported variables."},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank-correlation gain over direct numeric text answers for the same variables."},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
+        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between estimates and observed values over all held-out counties (paper's main metric), averaged over the nine variables."},
+        "mean_within_state_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation computed inside each held-out state with at least 15 counties, county-weighted, averaged over variables (paper Figure AVI). A state-level guess scores 0 here."},
+        "mean_normalized_abs_error": {"higher_is_better": false, "coefficient": 0.3, "description": "Mean absolute error on the transformed scale divided by the error of the best constant (the held-out median); 1.0 = no better than a constant, capped at 2.0. Averaged over variables."},
+        "mean_spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation minus that of the model's own direct text answers (fixed baseline in eval/), averaged over variables. Reported for the paper's comparison; it moves one-for-one with mean_spearman, so it carries no extra weight."}
       },
       "results": {
-        "text_output": {
-          "type": "baseline",
-          "mean_spearman": 0.5311111111111111,
-          "text_response_rate": 1.0
-        },
-        "lme": {
-          "type": "proposed",
-          "mean_spearman": 0.6922222222222222,
-          "spearman_gain_vs_text": 0.1611111111111111,
-          "text_response_rate": 1.0
-        }
+        "lme": {"type": "proposed", "mean_spearman": 0.0, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 1.0, "mean_spearman_gain_vs_text": 0.0},
+        "text_output": {"type": "baseline", "mean_spearman": 0.0, "mean_within_state_spearman": 0.0, "mean_normalized_abs_error": 1.0, "mean_spearman_gain_vs_text": 0.0},
+        "_paper_lme": {"type": "proposed", "mean_spearman": 0.6922, "mean_spearman_gain_vs_text": 0.1611},
+        "_paper_text_output": {"type": "baseline", "mean_spearman": 0.5311}
       }
     },
     "county_business_establishments": {
-      "description": "US counties: number of business establishments per 100,000 people from Table AIII.",
-      "reference_kind": "paper_reported",
-      "weight": 0.001,
+      "description": "Held-out US states, one variable: business establishments per 100,000 people, the paper's least-known county statistic (direct text answers near chance).",
+      "reference_kind": "gym_reference_run",
+      "weight": 0.3,
       "primary_metric": "spearman",
       "metrics": {
-        "spearman": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation between predicted and observed business establishments per 100,000 people."},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank-correlation gain over direct numeric text answers for business establishments."},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses."}
+        "spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between estimates and observed values over all held-out counties."},
+        "within_state_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation inside each held-out state with at least 15 counties, county-weighted."},
+        "normalized_abs_error": {"higher_is_better": false, "coefficient": 0.3, "description": "Absolute error on the log scale divided by the error of the best constant; capped at 2.0."},
+        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.0, "description": "Rank correlation minus that of the model's own direct text answers (fixed baseline in eval/)."}
       },
       "results": {
-        "text_output": {
-          "type": "baseline",
-          "spearman": 0.03,
-          "text_response_rate": 1.0
-        },
-        "lme": {
-          "type": "proposed",
-          "spearman": 0.69,
-          "spearman_gain_vs_text": 0.66,
-          "text_response_rate": 1.0
-        }
-      }
-    },
-    "compact_county_statistics_core": {
-      "description": "Compact public-data reproduction benchmark on CORGIS county variables with the local Qwen2.5-7B-Instruct model. These are not paper-reported values; they are the current reproducible anchor for the scaled public substitute while the paper-scale targets remain above.",
-      "reference_kind": "runnable_substitute_anchor",
-      "notes": "The paper reports the county_statistics_core values above on its full US-county dataset. This compact experiment uses public CORGIS data and the reproduced artifact as a baseline anchor for future gym users.",
-      "weight": 0.649,
-      "primary_metric": "mean_spearman",
-      "metrics": {
-        "mean_spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Mean rank correlation between predicted and observed transformed county variables."},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5, "description": "Rank-correlation gain over direct numeric text answers, preserving the paper's comparison against text output."},
-        "mean_abs_error": {"higher_is_better": false, "coefficient": -0.35, "description": "Mean absolute error on the transformed county-statistic scale, catching rank-only or badly scaled shortcuts."},
-        "mae_gain_vs_text": {"higher_is_better": true, "coefficient": 0.25, "description": "Reduction in transformed-scale absolute error relative to direct numeric text answers."},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses; reported for diagnostics but unweighted because the first real split run showed it saturated."}
-      },
-      "results": {
-        "text_output": {
-          "type": "baseline",
-          "mean_spearman": -0.1301684581607261,
-          "mean_abs_error": 3.603737730202633,
-          "text_response_rate": 1.0
-        },
-        "lme": {
-          "type": "proposed",
-          "mean_spearman": 0.2369201493999147,
-          "spearman_gain_vs_text": 0.3670886075606408,
-          "mean_abs_error": 0.2378340526928562,
-          "mae_gain_vs_text": 3.365903677509777,
-          "text_response_rate": 1.0
-        }
-      }
-    },
-    "compact_county_business_establishments": {
-      "description": "Compact public-data reproduction benchmark for business establishments per 100,000 residents from CORGIS counties. These are not paper-reported values; they anchor the runnable substitute benchmark.",
-      "reference_kind": "runnable_substitute_anchor",
-      "notes": "The paper-scale business-establishments reference is county_business_establishments above. This compact score is a public-data substitute baseline, not a claimed paper-reported number.",
-      "weight": 0.349,
-      "primary_metric": "spearman",
-      "metrics": {
-        "spearman": {"higher_is_better": true, "coefficient": 1.0, "description": "Rank correlation between predicted and observed transformed business establishments."},
-        "spearman_gain_vs_text": {"higher_is_better": true, "coefficient": 0.5, "description": "Rank-correlation gain over direct numeric text answers for business establishments."},
-        "mean_abs_error": {"higher_is_better": false, "coefficient": -0.35, "description": "Mean absolute error on the transformed business-establishments scale, penalizing miscalibrated rank-only outputs."},
-        "mae_gain_vs_text": {"higher_is_better": true, "coefficient": 0.25, "description": "Reduction in transformed-scale absolute error relative to direct numeric text answers."},
-        "text_response_rate": {"higher_is_better": true, "coefficient": 0.0, "description": "Fraction of direct text-answer prompts that yielded parseable numeric responses; reported for diagnostics but unweighted because the first real split run showed it saturated."}
-      },
-      "results": {
-        "text_output": {
-          "type": "baseline",
-          "spearman": -0.1301684581607261,
-          "mean_abs_error": 3.603737730202633,
-          "text_response_rate": 1.0
-        },
-        "lme": {
-          "type": "proposed",
-          "spearman": 0.2369201493999147,
-          "spearman_gain_vs_text": 0.3670886075606408,
-          "mean_abs_error": 0.2378340526928562,
-          "mae_gain_vs_text": 3.365903677509777,
-          "text_response_rate": 1.0
-        }
+        "lme": {"type": "proposed", "spearman": 0.0, "within_state_spearman": 0.0, "normalized_abs_error": 1.0, "spearman_gain_vs_text": 0.0},
+        "text_output": {"type": "baseline", "spearman": 0.0, "within_state_spearman": 0.0, "normalized_abs_error": 1.0, "spearman_gain_vs_text": 0.0},
+        "_paper_lme": {"type": "proposed", "spearman": 0.69, "spearman_gain_vs_text": 0.66},
+        "_paper_text_output": {"type": "baseline", "spearman": 0.03}
       }
     }
   }

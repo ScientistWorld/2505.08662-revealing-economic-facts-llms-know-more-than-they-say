@@ -1,32 +1,14 @@
 #!/bin/bash
-# Evaluation script — the standard way to evaluate work in this environment.
+# Standard evaluation available during development: the visible-label slice
+# (same evaluator as scripts/evaluate_train.sh), written to scoring/scores.json.
 #
-# This script must be SELF-CONTAINED using only code in eval/.
-# Do NOT import from method/ — evaluate.sh must work even when the
-# paper's method code is hidden from a scientist agent.
-#
-# Design it so that anyone following the same output format can run
-# this script to evaluate their results.
-#
-# OUTPUT CONTRACT: This script MUST write scoring/scores.json containing
-# a JSON dict nested by experiment, e.g.:
-#   {"imagenet_classification": {"top1_accuracy": 82.1, "top5_accuracy": 94.8}}
-# Experiment and metric names must match the keys in scoring/reference.json.
-# This file is read by the system for automated comparison.
-#
-# Example usage:
-#   ./evaluate.sh <method_and_run_name>                             # evaluate with defaults
-#   ./evaluate.sh <method_and_run_name> checkpoints/epoch_10.pt     # evaluate a specific checkpoint
-#
-# Called from run.sh after training, or independently.
-
+# Artifact contract: method/outputs/<name>/predictions.csv with columns
+#   entity, variable, prediction
+# one row per county in data/processed/county_train.csv and
+# data/processed/county_test_entities.csv and per variable in
+# data/processed/county_variables.csv, prediction in the variable's units.
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
-
 cd "$(dirname "$0")/.."
-
 mkdir -p scoring
-
-PREDICTIONS="${1:-method/outputs/core/predictions.csv}"
-OUTPUT="${2:-scoring/scores.json}"
-python3 eval/evaluate_county.py --predictions "$PREDICTIONS" --output "$OUTPUT"
+python3 eval/train/evaluate.py --output scoring/scores.json

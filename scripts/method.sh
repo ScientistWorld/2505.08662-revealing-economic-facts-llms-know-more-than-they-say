@@ -1,28 +1,12 @@
 #!/bin/bash
-# Run the paper's proposed method.
-#
-# This script trains/runs the paper's method using code in method/.
-#
-# Usage:
-#   bash scripts/method.sh
-
+# The paper's method (LME), reference configuration: Llama 3 8B-Instruct,
+# completion prompt, last-token hidden state of layer 25, all 4096 dimensions,
+# no PCA, standardised ridge with alpha chosen by grouped (state) 5-fold CV.
+# Step 1 needs a GPU; step 2 runs on the GPU when one is present.
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
-
 cd "$(dirname "$0")/.."
-
-if [ "$#" -eq 0 ]; then
-  MODEL_PATH="data/downloads/Qwen2.5-7B-Instruct"
-  test -f "${MODEL_PATH}/config.json"
-  echo "Running focused compact LME method with ${MODEL_PATH}"
-  python3 method/lme_county.py \
-    --model-path "${MODEL_PATH}" \
-    --limit-variables business_establishments_per_100k \
-    --layer-index -16 \
-    --pca-components 25 \
-    --batch-size 4 \
-    --max-new-tokens 10
-else
-  python3 method/lme_county.py "$@"
-fi
-bash scripts/evaluate.sh method/outputs/core/predictions.csv
+MODEL_PATH="${MODEL_PATH:-data/downloads/Meta-Llama-3-8B-Instruct}"
+test -f "${MODEL_PATH}/config.json"
+python3 method/extract.py --model-path "${MODEL_PATH}" --tag llama3_8b --layers 5 15 20 25 30
+python3 method/lme.py --tag llama3_8b --layers 25 --out method/outputs/lme "$@"
